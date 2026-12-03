@@ -13,17 +13,12 @@ The Deepthroat Trainer is open source, and the changelog for current firmware is
 
 ## Older entries
 
-<Update label="Version 2.0.53" description="Automated Changelog Updates">
+These notes cover one of the firmware versions released before the source code was published. They are not a complete list.
 
-## Automated Changelog Updates
-
-- **Automated changelog generation** — Version bumps now automatically generate changelog entries via CI pipeline
-- **Improved offline play support** — Unpaired devices can now load local settings and start sessions without requiring pairing first
-- **Simplified WiFi health check** — Streamlined connectivity verification for faster startup
-- **Memory management fix** — Increased memory threshold before API requests to improve stability
-- **API response handling fix** — Fixed issue where successful API responses weren't being properly captured
-- **Enhanced session parsing diagnostics** — Added comprehensive debug logging for session and segment parsing to aid troubleshooting
-- **Session statistics fix** — Fixed missing end time tracking for Bounce and Endurance training segments
-- **Training while charging** — Sessions can now start while the device is plugged in
-
-</Update>
+### v2.0.53
+- **Improved offline play** — An unpaired Trainer can load its local settings and start sessions without being paired first
+- **Faster startup** — The Wi-Fi check at startup is simpler
+- **Stability** — The Trainer makes sure more memory is free before it makes an online request
+- **Online requests** — Fixed a problem where a successful response was not always picked up
+- **Session statistics** — Fixed the missing end time for Bounce and Endurance training segments
+- **Training while charging** — Sessions can start while the Trainer is plugged in
