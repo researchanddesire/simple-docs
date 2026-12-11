@@ -1,0 +1,80 @@
+---
+title: "OSSM Hat"
+description: "The OSSM Hat is a small add-on board that force-limits the motor."
+---
+
+## What is the OSSM Hat?
+
+The OSSM Hat is a small add-on board that force-limits the motor. The Hat connects directly to the pins of the OSSM controller board.
+
+![Illustration of the OSSM Hat from above: a green board with the R+D logo, a green 4-way screw terminal in its top-right corner with a four-wire RS485 cable, and four rows of solder joints in front of it](../img/ossm-hat-top.png)
+
+![Illustration of the underside of the OSSM Hat: four rows of sockets beside the screw terminal, the 3-pin row first](../img/ossm-hat-underside.png)
+
+*This is an illustration and is not exact.*
+
+## Compatibility - OSSM reference board
+
+The OSSM Hat is compatible with the following OSSM reference board versions:
+
+- V2.0
+- V2.1
+- V2.2
+- V2.3
+
+## Compatibility - motor
+
+The OSSM Hat is compatible with a 57AIM30 servo motor.
+
+![Illustration: four wires run from the OSSM Hat's screw terminal, one from each wire entry, to the RS485 connector on an upright black 57AIM30 servo motor with a silver shaft](../img/ossm-hat-to-motor.png)
+
+*This is an illustration and is not exact.*
+
+## Installing the Hat
+
+For instructions on installing the OSSM Hat and routing its cable, see this build guide (coming soon).
+
+<Callout type="warning" title={"The OSSM Hat should be seated and its cable connected to the motor's white terminal before the device receives power."} />
+
+## What the Hat does during use
+
+The Hat's main job is to keep the motor's push under the force limit. The Hat tells the motor exactly where to go, then reads the motor's reports:
+
+| What the Hat reads | What the Hat tells the OSSM |
+| --- | --- |
+| Position | Exactly where the motor is |
+| Current | How hard the motor is working |
+| Speed | How fast the motor is turning |
+| Voltage | How much power is reaching the motor |
+| Temperature | How warm the motor is |
+| Alarm | Whether the motor is reporting a fault |
+
+If those reports go missing or fail, the OSSM stops motion. Without the Hat the OSSM's movement is not force-limited, so in this instance the machine is strictly controlled via input from one of the OSSM remotes.
+
+## Troubleshooting
+
+Start by checking the cable and whether the motor was powered at startup. Unplug the OSSM before touching anything inside.
+
+| Problem | Likely cause | What to do |
+| --- | --- | --- |
+| The Hat won't go onto the pins | It's shifted over by one pin, or check board compatibility | Lift it off and line up every pin with a socket. Never force it. V2.4 boards don't take a Hat. |
+| The OSSM doesn't seem to use the Hat | The motor was off or unplugged at startup | Unplug the OSSM, check the cable, connect the motor, then power up again. |
+| The OSSM stops in the middle of a session | The motor's reports dropped out, often from a loose cable | Unplug the OSSM. Reseat the Hat and both cable ends, then restart. |
+| The problem keeps coming back | A faulty cable, Hat, or motor port | Contact support with your firmware version and what happened. |
+
+## Safety and getting help
+
+The Hat adds a safety backstop, but it doesn't replace your usual safety habits:
+
+- Unplug the OSSM before fitting, removing or adjusting the Hat or its cable
+- Route the OSSM Hat cable so that it is clear of any moving parts
+- Keep liquids away from the machine
+- Always be able to stop the machine or move away from it, whether or not a Hat is fitted
+
+---
+
+Questions or problems: [support@researchanddesire.com](mailto:support@researchanddesire.com)
+
+General documentation: [docs.researchanddesire.com/ossm](https://docs.researchanddesire.com/ossm)
+
+Build guides: [ohai.researchanddesire.com/ossm/build-guides](https://ohai.researchanddesire.com/ossm/build-guides)
