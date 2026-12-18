@@ -1,0 +1,187 @@
+---
+title: "Coyote E-Stim (Beta)"
+description: "Connect a DG-LAB Coyote 3.0 to the R+D Dashboard, set your own strength limits, and let your Deepthroat Trainer's segment results play short pulses."
+---
+
+<FeatureFlag flag="estim-coyote" show="off">
+
+<Callout type="info" title={"Coming soon"}>
+
+Coyote support in the R+D Dashboard isn't open yet. We're still testing it, and this guide will appear here when it opens.
+
+</Callout>
+
+</FeatureFlag>
+
+<FeatureFlag flag="estim-coyote">
+
+The R+D Dashboard can drive a DG-LAB Coyote 3.0 e-stim box over Bluetooth. You set the strongest each channel may ever go, control the Coyote yourself, and can let your Deepthroat Trainer play a short pulse when you finish a segment, for example when you miss a goal.
+
+<Callout type="info" title={"Beta"}>
+
+Coyote support is in beta. We're still testing how it feels with a real Coyote and Trainer, so start low and tell us what you find.
+
+</Callout>
+
+<Callout type="warning" title={"Before you use e-stim"}>
+
+- Never place electrodes above the waist, across the chest, near the heart, or on the head or neck.
+- Don't use e-stim with a pacemaker or other implanted device, with a heart condition or epilepsy, or while pregnant.
+- Start low and raise the strength slowly. Stop at once if anything hurts or feels wrong.
+- **STOP** on the dashboard ends output at once. The Coyote's own buttons and power switch always work too, so keep it within reach.
+
+</Callout>
+
+## Before you begin
+
+- **A DG-LAB Coyote 3.0**, charged. The dashboard works with the Coyote 3.0 only.
+- **Chrome or Edge on a computer, or Chrome on an Android phone**, with Bluetooth switched on. Safari, Firefox, iPhone and iPad can't connect to the Coyote from the dashboard.
+- **Your own R+D Dashboard account.** Only the person wearing the electrodes sets e-stim limits, from their own account. If you're managing a partner's account, switch back to your own first.
+- **For Trainer rules:** a Deepthroat Trainer [paired to the same account](/dtt/quick-start/pairing/pairing-guide) and connected to Wi-Fi, so it uploads each segment as you train.
+
+## Open the e-stim page
+
+1. Sign in to the [R+D Dashboard](https://dashboard.researchanddesire.com) and go to [dashboard.researchanddesire.com/app/estim](https://dashboard.researchanddesire.com/app/estim). The page is called **E-stim safety**. It isn't in the sidebar yet, so bookmark it.
+2. The first time, read the **Before you use e-stim** points, tick **I have read this and use e-stim at my own risk**, and select **Accept and continue**. Output can't start until you have. The dashboard remembers your answer.
+
+## Set your maximum strength
+
+Under **Maximum strength**, enter the most **Channel A** and **Channel B** may ever reach, then select **Save limits**.
+
+- Use a number from 0 to 200, the Coyote's own range. **0 keeps a channel off.**
+- At least one channel needs a maximum above 0 before output can start.
+- Only you can change your limits, from your own account. Partners with access to your account can't set or raise them.
+- Lowering a maximum takes effect at once, even while the Coyote is playing. Raising one never raises the strength by itself.
+- While your Coyote is connected, the dashboard also stores your maximums on the Coyote, so its own wheels can't go above them either.
+
+## Connect your Coyote
+
+1. Switch the Coyote on and keep it close to your computer or phone.
+2. Under **Coyote 3.0**, select **Connect Coyote**.
+3. Your browser lists nearby devices. The Coyote is listed by its Bluetooth name, which starts with **47L121**. Select it, then select **Pair**.
+4. The card shows **Connected:** with the Coyote's name, the strength the Coyote reports on each channel (**Coyote reports**) and its **Battery** level.
+
+To end the connection, select **Disconnect**. The dashboard sets both channels to 0 first. Leaving or closing the page disconnects the Coyote too.
+
+<Callout type="info" title={"Balance settings"}>
+
+Connecting sets the Coyote's frequency balance and intensity balance to their middle values on both channels, and the Coyote keeps them. If you've tuned them in the DG-LAB app, set them again there afterwards.
+
+</Callout>
+
+## Control the Coyote yourself
+
+The **Controls** card has the same settings for each channel. Without a Coyote connected it's called **Try the controls** and only shows what a connected Coyote would receive, so you can practice first.
+
+- **Strength slider (0 to 200):** what you ask for. Beside it you see **Requested**, the **Output** the Coyote actually gets, and your maximum. A request above your maximum is capped at your maximum.
+- **Ramp:** strength rises by at most 1 every 0.1 seconds, so going from 0 to 50 takes 5 seconds. It falls at once.
+- **Waveform:** the shape of the pulses. A waveform plays inside the channel's strength and never raises it.
+
+| Waveform | What it does |
+| --- | --- |
+| **Steady** | The same pulse all the time |
+| **Breath** | Rises for 2 seconds, holds, falls for 2 seconds and rests |
+| **Waves** | Swells between 30% and 100% of the strength every 2 seconds |
+| **Bursts** | 0.3 seconds on, 0.3 seconds off |
+| **Heartbeat** | Two beats a second, the second softer |
+| **Climb** | Builds from 20% to 100% over 4 seconds, then starts again |
+| **Custom pulse** | One steady pulse you set with **Pulse frequency** (10 to 1000, the same scale as the DG-LAB app) and **Pulse intensity** (0 to 100%) |
+
+When you're ready, select **Start**. Output begins at 0 and rises to where your sliders are. The line next to **Start** shows **Not started.**, **Running.** or why output stopped.
+
+You can still turn the Coyote's own wheels while it's connected. They can't go above your maximum, the dashboard's next strength change replaces what a wheel set, and a channel the dashboard has at 0 stays silent.
+
+## Stop
+
+The large red **STOP** button stays at the bottom of the page the whole time it's open. Pressing **Esc** on a keyboard does the same.
+
+**STOP** drops both channels to 0 at once, ends a Trainer rule pulse that is playing, and switches **Follow my Trainer** off. Output stays at 0 until you select **Start** again.
+
+Output also stops by itself, the same way, when:
+
+- **The page goes to the background:** you switch tabs or apps, minimize the browser, or your phone locks. The page says **Stopped: the page went to the background.**
+- **The Coyote disconnects**, or you select **Disconnect**. The page says **Stopped: the device disconnected.**
+- **You close the tab or leave the page.** The Coyote disconnects as well, so connect it again when you come back.
+
+Keep the dashboard in front on your screen for the whole session.
+
+<Callout type="idea" title={"Starting again"}>
+
+Your sliders keep their positions after a stop, and **Start** ramps back up to them. Lower the sliders first if you want to begin from zero. After a disconnect, select **Connect Coyote** again before **Start**.
+
+</Callout>
+
+## Let your Trainer play pulses
+
+Trainer rules let your Deepthroat Trainer's results play the Coyote. When your Trainer finishes a segment, the first rule that matches plays one pulse.
+
+### Add a rule
+
+1. Under **Trainer rules**, select **Add rule**. A new rule starts as a 2-second pulse on Channel A at 30% of your maximum when a segment goal is missed.
+2. Under **When**, choose one of:
+   - **A segment goal is missed**
+   - **A segment goal is met**
+   - **A segment's grade is below a threshold**, then enter the grade in **Grade below (%)**, from 1 to 100.
+3. Under **Pulse**, choose **Channel A**, **Channel B** or **Both channels**.
+4. Enter **Strength (% of your maximum)**, from 1 to 100.
+5. Enter **Seconds (1 to 10)**: how long the pulse holds once it has reached its strength.
+6. Select **Save rules**. Changes only play once they're saved.
+
+Each rule shows what it plays on your limits in real numbers. For example, with a Channel A maximum of 60, a rule at 30% for 2 seconds reads: *Plays Channel A at 18 of your 60 for 2 s, after rising for up to 2 s.*
+
+- You can keep up to 5 rules. Select **Remove rule** to delete one.
+- Rules are checked from the top, and only the first match plays. To change the order, remove rules and add them again in the order you want.
+- The goal rules only match segments that have a pass/fail goal. A segment without one can only match a grade rule.
+
+### How strong a pulse is
+
+- A pulse's strength is a share of your maximum on that channel, so it can never go above it. A channel whose maximum is 0 plays nothing, and the rule says so.
+- A pulse rises at the same ramp as your own controls (1 every 0.1 seconds), holds for its seconds, then returns to where your own sliders are.
+- A pulse never lowers a stronger level you're already playing.
+
+### Turn your rules on
+
+Switch on **Follow my Trainer**. Rules play only while all of these are true:
+
+- This page stays open and in front, with your Coyote connected.
+- Output is started with **Start**.
+- **Follow my Trainer** is on. You need at least one saved rule to switch it on. It's off each time you open the page, and any stop switches it off.
+
+The line under the switch tells you what's missing, for example **Press Start to let rules play.**, or **Waiting for your Trainer.** when everything is ready.
+
+- Only results your Trainer uploads after you switch the rules on can play a pulse. Earlier results never do.
+- One pulse at a time: while a pulse plays, and for 10 seconds after it, new results play nothing. If your Trainer uploads several results at once, for example after training offline, they play one pulse at most.
+- The dashboard checks for new results every few seconds, so a pulse can start a few seconds after a segment ends.
+- Only your own Trainer's results play your rules. Partners who can see your account can't add results or change your rules.
+
+### Recent results
+
+Under **Recent results**, the card lists your last 5 results with the time, whether the goal was met or missed, the grade, and what played. When nothing played, it says why:
+
+| The list says | What it means |
+| --- | --- |
+| **no rule matched** | None of your rules fit that result |
+| **not played: output was not started** | Select **Start** |
+| **not played: no Coyote was connected** | Connect your Coyote |
+| **not played: that channel's maximum is 0** | Raise that channel's maximum, or point the rule at the other channel |
+| **not played: waiting after the last pulse** | It arrived during a pulse or the 10 seconds after one |
+| **ended early** | A stop, or switching the rules off, cut that pulse short |
+
+## Troubleshooting
+
+| Problem | Likely cause | What to do |
+| --- | --- | --- |
+| **This browser cannot use Bluetooth** | Safari, Firefox, or an iPhone or iPad | Use Chrome or Edge on a computer, or Chrome on an Android phone |
+| The Coyote isn't in the list | It's off, too far away, or connected to the DG-LAB app or another device | Switch it on, bring it close, disconnect it from other apps, then select **Connect Coyote** again |
+| **Could not connect** | The connection didn't finish | Check that the Coyote is on and close by, then try again |
+| **Start** says **Accept the warning first.** | The first-use warning hasn't been accepted | Tick the box and select **Accept and continue** |
+| **Start** says **Save a maximum above 0 for at least one channel first.** | Both maximums are 0, or not saved | Enter a maximum and select **Save limits** |
+| Output stopped on its own | A stop, the page going to the background, or a disconnect | Read the line next to **Start**, reconnect if needed, keep the page in front, and select **Start** again |
+| A rule didn't play | See **Recent results** | Check the reason in the list. Make sure the segment had a pass/fail goal if the rule is a goal rule, and that your Trainer is online |
+| The page says only the wearer can set e-stim limits | You're managing someone else's account | Switch back to your own account |
+
+---
+
+Questions or problems: [support@researchanddesire.com](mailto:support@researchanddesire.com)
+
+</FeatureFlag>
