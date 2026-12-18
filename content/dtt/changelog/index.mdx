@@ -3,17 +3,22 @@ title: "Overview"
 description: "Stay up to date with the latest changes to the Deepthroat Trainer. This changelog documents all releases, including new features, improvements, and bug fixes."
 ---
 
-<Update label="Version 2.0.53" description="Automated Changelog Updates">
+## Current firmware
 
-## Automated Changelog Updates
+The Deepthroat Trainer is open source, and the changelog for current firmware is kept with its source code on GitHub.
 
-- **Automated changelog generation** — Version bumps now automatically generate changelog entries via CI pipeline
-- **Improved offline play support** — Unpaired devices can now load local settings and start sessions without requiring pairing first
-- **Simplified WiFi health check** — Streamlined connectivity verification for faster startup
-- **Memory management fix** — Increased memory threshold before API requests to improve stability
-- **API response handling fix** — Fixed issue where successful API responses weren't being properly captured
-- **Enhanced session parsing diagnostics** — Added comprehensive debug logging for session and segment parsing to aid troubleshooting
-- **Session statistics fix** — Fixed missing end time tracking for Bounce and Endurance training segments
-- **Training while charging** — Sessions can now start while the device is plugged in
+- **[Firmware changelog](https://github.com/researchanddesire/dtt/blob/main/CHANGELOG.md)** — what changed in each firmware version
+- **[Source code and hardware files](https://github.com/researchanddesire/dtt)** — the firmware, circuit board and enclosure designs
+- **[Issues](https://github.com/researchanddesire/dtt/issues)** — report a firmware problem or suggest a change
 
-</Update>
+## Older entries
+
+These notes cover one of the firmware versions released before the source code was published. They are not a complete list.
+
+### v2.0.53
+- **Improved offline play** — An unpaired Trainer can load its local settings and start sessions without being paired first
+- **Faster startup** — The Wi-Fi check at startup is simpler
+- **Stability** — The Trainer makes sure more memory is free before it makes an online request
+- **Online requests** — Fixed a problem where a successful response was not always picked up
+- **Session statistics** — Fixed the missing end time for Bounce and Endurance training segments
+- **Training while charging** — Sessions can start while the Trainer is plugged in
