@@ -348,7 +348,7 @@ Detailed steps for network connectivity issues.
 <Callout type="info" title={"The training won't start"}>
 
 - **Press the button.** The Trainer shows the training, the toy and the exercise in turn until you do. Hold the button to start right away.
-- **Move the toy into the green zone.** The exercise waits until you are there.
+- **Look at the light.** While it is blue, the exercise waits for you. Go back to the start of a Repetition, or down to the zone of an Endurance.
 - **Turn the Trainer off and on again** if the screen doesn't change at all.
 
 </Callout>
@@ -365,7 +365,7 @@ Without Wi-Fi, it can't load another training or an update. See [Training withou
 
 When your Trainer is connected to Wi‑Fi, it automatically checks for available updates each time you power it on. If an update is available, you'll see an "Updating" screen with progress information—the device downloads and installs the new firmware automatically, then restarts.
 
-**If you don't see an update screen during startup, your Trainer is already running the latest firmware for your stream.**
+**If you don't see an update screen when it starts, your Trainer already has the newest version for you.** In the dashboard, you can choose to [get new versions early](/dtt/technical/firmware-updates#get-new-versions-early).
 
 Your current firmware version displays briefly during the startup sequence. Note this information if you need to contact support.
 **[Firmware Updates](/dtt/technical/firmware-updates)**
@@ -511,7 +511,7 @@ To take control back, open **Settings** → **Privacy and display**. What you se
 
 - **Whenever I want**: you can take it back at once.
 - **72 hours after I ask**: you get it back three days after you ask.
-- **Never**: only a partner can give it back.
+- **Never**: you gave it up for good, and nobody can give it back.
 
 See [Give up control](/dashboard/partners#give-up-control).
 
@@ -627,9 +627,9 @@ Do not attempt to open the device or repair the port yourself—this will void a
 
 <Callout type="info" title={"How does the Trainer appear on my WiFi network?"}>
 
-The Trainer identifies itself as **"Trainer Setup"** on your home WiFi network. This is the name that appears in your router's connected devices list and in network scanning tools.
+It has the name of its chip, such as **esp32-A1B2C3**. Your router and network scanning tools show this name, and nothing in it says what the device is.
 
-This discreet, generic name avoids revealing what the device actually is to others who might see your network's device list (roommates, family members, IT administrators, etc.).
+**Trainer Setup** is the name of the network that the Trainer opens for its Wi-Fi setup. People nearby can see it while it is open, which is about five minutes at most.
 
 <Callout type="idea" title={"Tip"}>
 
@@ -644,16 +644,7 @@ For information about discreet packaging and shipping, see our [shipping policy]
 
 <Callout type="info" title={"Is there an open API for the Deepthroat Trainer?"}>
 
-There is no public API specification for the Deepthroat Trainer, OSSM, or dashboard at this time. The devices communicate with R+D servers over proprietary protocols, and there is no documented way to integrate them with third-party applications or AI agents.
-
-This is something we're considering for the future, but there is no timeline for availability.
-
-<Callout type="idea" title={"Tip"}>
-
-If developer access is important to you, let us know at [support@researchanddesire.com](mailto:support@researchanddesire.com)—user feedback helps prioritize the roadmap.
-
-</Callout>
-
+Yes. With the R+D API, your own software can read your sessions, and read and change your trainings. It's free. Make a key under **Settings** → **API keys** in the dashboard, then follow the [developer documentation](https://dev.researchanddesire.com/dashboard/api/introduction).
 
 </Callout>
 

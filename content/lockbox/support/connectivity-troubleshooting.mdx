@@ -13,9 +13,9 @@ Your Lockbox shows a green dot when it has both WiFi and MQTT broker connectivit
 2. **Hard reboot with resync** — Force the device to re-establish its connection and pull the latest lock state from the server.
 **[Hard Reboot Procedure](/lockbox/technical/button-controls#hard-reboot-with-resync)**
 
-Press and hold the Enter/Lock button for 10 seconds to force a full resync.
+Press and hold the Lock/Enter button for 10 seconds to force a full resync.
 
-3. **Check for alpha firmware** — If you're enrolled in the alpha program, alpha firmware can occasionally cause sync issues. Consider [returning to stable firmware](/lockbox/support/alpha-updates#leaving-the-alpha-program) using the web flasher.
+3. **Go back to the tested version** — If you chose **Beta** or **Alpha** under **Settings** → **Device updates** in the dashboard, choose **Production** again. See [Go back to the tested version](/lockbox/support/alpha-updates#leaving-the-alpha-program).
 4. **Remove and re-pair** — As a last resort, remove the device from your account (**Settings → My Devices → Unpair**), then re-pair it using the pairing code on your Lockbox.
 
 <Callout type="info" title={"Note"}>
@@ -33,11 +33,11 @@ If your Lockbox unlocks unexpectedly or lock commands from the dashboard aren't 
 **Common causes:**
 - A temporary network interruption caused the device to miss a state update
 - The device woke from deep sleep and loaded stale local state before syncing
-- Alpha firmware introduced a sync regression
+- A Beta or Alpha version has a fault that we haven't fixed yet
 
 **How to fix:**
 
-Perform a [hard reboot with resync](/lockbox/technical/button-controls#hard-reboot-with-resync) by pressing and holding the **Enter/Lock** button for 10 seconds. This forces the device to restart, reconnect to WiFi, and pull the latest lock state from the server.
+Perform a [hard reboot with resync](/lockbox/technical/button-controls#hard-reboot-with-resync) by pressing and holding the **Lock/Enter** button for 10 seconds. This forces the device to restart, reconnect to WiFi, and pull the latest lock state from the server.
 
 <Callout type="info" title={"Note"}>
 
@@ -47,16 +47,17 @@ If the issue persists after resyncing, contact [support@researchanddesire.com](m
 
 ---
 
-## Alpha firmware sync issues
+## Problems with a Beta or Alpha version [#alpha-firmware-sync-issues]
 
-Alpha firmware receives early-access features that may occasionally introduce sync regressions. If you're experiencing connectivity or sync problems while enrolled in the alpha program:
+New versions that you get early can have faults. If the connection or a lock gives you trouble since you chose **Beta** or **Alpha**:
 
-1. **Hard reboot with resync** — Press and hold the **Enter/Lock** button for 10 seconds to [force a resync](/lockbox/technical/button-controls#hard-reboot-with-resync)
-2. **End and restart the lock** — If your keyholder can access the dashboard, have them end the stuck lock so you can start a new one
-3. **Reflash to stable firmware** — If issues persist, use the web flasher to [return to stable firmware](/lockbox/support/alpha-updates#leaving-the-alpha-program). After flashing, you may need to remove the device from your account (**Settings → My Devices → Unpair**) and re-pair it
-**[Alpha Updates](/lockbox/support/alpha-updates)**
+1. **Hard reboot with resync** — Press and hold the **Lock/Enter** button for 10 seconds to [force a resync](/lockbox/technical/button-controls#hard-reboot-with-resync)
+2. **End the lock and start a new one** — If your lock is stuck, ask your keyholder to end it in the dashboard
+3. **Go back to the tested version** — Choose **Production** again in the dashboard, see [Go back to the tested version](/lockbox/support/alpha-updates#leaving-the-alpha-program)
 
-How to enroll in or leave the alpha program.
+**[Get New Versions Early](/lockbox/support/alpha-updates)**
+
+Choose how early your Lockbox gets new versions, or go back to the tested one.
 
 **[Firmware Flashing](/lockbox/support/flashing)**
 
