@@ -1,15 +1,15 @@
 ---
 title: "Chaster FAQ"
-description: "Answers about Chaster account linking, Lockbox sessions, time changes, temporary openings, and sync troubleshooting."
+description: "Answers about locks from Chaster on your Lockbox: starting, breaks, frozen timers, Pull from Chaster, voting, and your accounts."
 ---
 
 Find an answer: [Locking and openings](#locking-and-openings) · [Sync and Pull](#sync-and-pull) · [Voting](#voting) · [Accounts](#accounts) · [Connection loss and emergency access](#connection-loss-and-emergency-access).
 
-For first-time instructions, follow [Chaster Setup](/lockbox/chaster/setup). See [Integration limitations](/lockbox/chaster/limitations) for a quick list of boundaries.
+For first-time instructions, follow [Chaster Setup](/lockbox/chaster/setup). [Integration limitations](/lockbox/chaster/limitations) lists what each side can't do.
 
 <Callout type="warning" title="Check the physical box">
 
-A ready message or running timer does not prove that the drawer has locked or opened. Check the intended Lockbox's screen and drawer.
+A ready message or a running timer doesn't prove that the box has locked or opened. Look at the screen of your Lockbox and check the box itself.
 
 </Callout>
 
@@ -17,64 +17,91 @@ A ready message or running timer does not prove that the drawer has locked or op
 
 ### When does the Lockbox lock?
 
-**Start the lock** sends the session to the box. Follow any device prompts and confirm that the intended drawer has locked. A delay is possible; no fixed response time is verified. Follow [Setup](/lockbox/chaster/setup) before using keys.
+When you accept the lock on it. After **Start the lock** on Chaster, your Lockbox shows **New Lock Session**. Put the key inside, close the box and choose **Accept**. Nothing is locked before that, and the time on Chaster stands still.
 
-### Does the ready confirmation mean my Lockbox is physically locked?
+Without an answer, the box cancels the lock after 5 minutes.
 
-No. It confirms a linked account and paired box, not connectivity, drawer closure, or physical locking.
+### Why is my lock from Chaster not on my Lockbox?
+
+It usually takes a moment. If nothing happens, look for the reason here. **Pull from Chaster** is in the dashboard under **Settings** → **Chaster**.
+
+| Reason | What to do |
+| --- | --- |
+| Your Lockbox is asleep or offline | Press a button to wake it, and check its Wi-Fi. The lock waits for it. |
+| Another lock is on your Lockbox | Nothing. The new lock waits, and your Lockbox offers it to you once the other one has ended. |
+| The timer of the lock is hidden | Your Lockbox has to know when the lock ends. Create the lock with a visible timer, or ask the keyholder to show it and select **Pull from Chaster**. After you have accepted the lock, the timer can be hidden again. |
+| There is more than one Lockbox in your account | Select **Pull from Chaster**. The lock goes to the Lockbox that was online last. |
+| You declined the lock, or didn't answer within 5 minutes | A lock that you had just created has ended on Chaster too, so create a new one. A lock that was already running goes on there: select **Pull from Chaster** to get it again. |
+| You used Emergency Unlock on your Lockbox | It takes no new lock for 24 hours. |
+
+### Does "Your Lockbox is ready" on Chaster mean that it's locked?
+
+No. It means that your accounts are connected and that there is a Lockbox in your account. The box locks when you accept the lock on it.
 
 ### Why will the Lockbox not open when the timer reaches zero?
 
-Check Chaster for a freeze, unmet extension requirements, or a minimum duration. Zero alone does not complete the session. Use Chaster's available unlock controls, follow device prompts, and confirm that the drawer opens and both sessions have ended.
+Something on Chaster still holds the lock: it's frozen, a task isn't done, votes are missing, a break is still running there, or its minimum time isn't over. Your Lockbox shows **WAITING for Chaster**, and the card in the dashboard says **Waiting for Chaster** and why. When nothing holds the lock anymore, open it on the box, on Chaster or in the dashboard.
+
+Does the box say **Can't Reach Chaster**? Then it couldn't ask, and stays locked. Check its Wi-Fi and try again.
 
 ### Why is my timer frozen?
 
-Check Chaster's freeze status. A keyholder or extension can pause the countdown. The integration may also freeze a new session while it waits for device acceptance; acceptance releases only that approval freeze, when applicable.
+A keyholder or an extension on Chaster has stopped the time. Your Lockbox shows **FROZEN by Chaster**, and the card in the dashboard says **Frozen by Chaster**. The time goes on when the lock is unfrozen on Chaster.
+
+A new lock is also frozen on Chaster until you accept it on your Lockbox. That freeze ends by itself. A freeze from your keyholder stays.
 
 ### How do I take a temporary opening or hygiene break?
 
-Configure **Temporary opening** in Chaster, then start an opening there. If it is keyholder-only, ask your keyholder to start it. Follow the device prompts while the opening has time remaining.
+The lock needs Chaster's [Hygiene opening](https://docs.chaster.app/extensions/hygiene-opening/) extension. Your keyholder can add it while the lock is running. Then you can start a break in three places:
 
-The cooldown can block the first opening too. A device control alone does not start a Chaster opening.
+- on Chaster
+- in the dashboard: select **Take a break** on the card
+- on your Lockbox: press Enter and choose **Take A Break**
+
+Chaster decides each time. If it allows the break, the box opens. If not, the box stays locked and says why, for example because only your keyholder may start a break. Chaster also makes you wait before the first one.
 
 ### Why is the Lockbox waiting after I end a break in Chaster?
 
-Return the key, close the drawer, and follow the Lockbox's confirmation prompts. It may be waiting to confirm key return and relocking. If the timer stays paused, check Chaster for a separate freeze.
+It wants you to put the key back first. Put the key inside, close the box and choose **Accept** under **End break requested**. If the time still stands still after that, check on Chaster whether the lock is frozen.
 
 ### Where can I see my Lockbox during the session?
 
-Open **Actions → Research And Desire Lockbox** in Chaster. Its card shows reported status and may lag behind changes. Select **Open lockbox page** for Dashboard controls. Chaster's timer visibility rules still apply.
+On Chaster, open **Actions → Research And Desire Lockbox**. **Open it on your dashboard** takes you to the page of your Lockbox. If the time left is hidden on Chaster, it's hidden there too.
+
+### I started a lock in the dashboard. Why is it on Chaster too?
+
+While your Chaster account is connected, a lock that you start in the dashboard is also created on Chaster, and changes on one side reach the other. If you don't want that, [disconnect Chaster](#can-i-disconnect-chaster-during-a-session) before you start the lock.
 
 ## Sync and Pull
 
 ### Do time changes stay in sync?
 
-Supported time changes sync in both directions. After an error, check both deadlines before retrying: Dashboard may have changed even if Chaster rejected the adjustment.
+Yes, in both directions. If you see an error, compare the end of the lock in both places before you try again: the dashboard may have changed although Chaster refused.
 
 ### What does Pull from Chaster do?
 
-It previews the Chaster changes before applying them. Check the selected lock, current Dashboard session, and proposed action; Pull can start, update, replace, or end a session. Opening the preview applies nothing.
+It gets the current state of your lock from Chaster, in case something didn't arrive by itself. You see first what would change: a lock can start, change, be replaced or end. Nothing happens until you confirm.
 
 ### Why does Pull offer to override or end my current session?
 
-- **Override current session** replaces the Dashboard session with the selected Chaster lock.
-- **End** means Chaster reports no active locked session while Dashboard still has one.
+- **Override current session**: there is a different lock on Chaster. It replaces the one in the dashboard.
+- **End current session**: there is no active lock on Chaster anymore, but the dashboard still has one.
 
-Check both platforms before confirming. If anything changes, refresh the preview. With several Chaster locks, Pull uses the linked lock when possible or asks you to choose.
+Check both places before you confirm. If you have several locks on Chaster and none of them is on your Lockbox yet, Pull asks you to choose one.
 
 ### Who can apply changes through Pull?
 
-The R+D account owner or a keyholder assigned to the current R+D session. An owner who has [given up control](/dashboard/partners#give-up-control) can't apply changes. Only the owner can connect their Chaster account.
+You, and a partner who holds the key of the lock that is on your Lockbox. If you have [given up control](/dashboard/partners#give-up-control), you can only get a lock while your Lockbox is free, and can't change one that is on it. Only you can connect your Chaster account.
 
 ### Why can Pull not use my Chaster lock?
 
-Check that the lock uses **Research And Desire Lockbox** and has an available integration session. Creating or replacing a session may also require timing information.
-
-Reconnect with **Connect Chaster** if authorization expired. For an expired state token, return to **Settings → Chaster** and start a fresh connection attempt.
+- The lock needs **Research And Desire Lockbox** as its locking method.
+- Chaster has to say when the lock ends, so its timer must be visible until it's on your Lockbox.
+- Our access to your Chaster account may have ended. Open **Settings** → **Chaster** and select **Connect Chaster** again.
 
 ### Why does Pull say already in sync when timers differ?
 
-Pull checks only supported session state and settings. Refresh both pages and compare matching time values and time zones. Chaster's maximum deadline may differ from its current countdown. See [Integration limitations](/lockbox/chaster/limitations).
+Pull compares the lock and its rules, not every number on the screen. Reload both pages and compare the same value, in the same time zone. The latest possible end on Chaster can differ from the end of the countdown. See [Integration limitations](/lockbox/chaster/limitations).
 
 ## Voting
 
@@ -82,64 +109,64 @@ Follow [Voting with Chaster](/lockbox/chaster/voting) for setup and link-sharing
 
 ### Does Chaster voting enable Dashboard voting?
 
-No. New Chaster sessions start with Dashboard voting **off**; existing sessions keep their settings. Pull does not copy the voting switch or vote sizes. Users with **Modify session** access can configure Dashboard voting separately.
+No. A lock from Chaster starts with voting in the dashboard **off**, and Pull doesn't copy the setting. Whoever may change the [rules of the lock](/lockbox/chaster/voting#enable-dashboard-voting) can turn it on.
 
 ### Do Dashboard votes count toward Chaster's required visits?
 
-No. Use Chaster's **Share links** link for required visits. Dashboard sends time adjustments, and each platform keeps its own vote records.
+No. For required visits, use the link from Chaster's **Share links**. The dashboard only passes the time on to Chaster, and each side keeps its own votes.
 
 ### What if a Dashboard vote reports an error?
 
-Check both deadlines before retrying. The vote and Dashboard deadline change may remain recorded even if Chaster rejects the adjustment.
+Compare the end of the lock in both places before you try again. The vote and the new end can stay in the dashboard even if Chaster refuses the change.
 
 ### Does hiding the public listing stop voting?
 
-No. Turning off **Show it to other members** only hides the directory entry. To restrict ordinary public access, turn off **Let others vote on the time** in the current session and save. Chaster Share links remain separate.
+No. Turning off **Show it to other members** only takes the lock off the list. To stop the votes, turn off **Let others vote on the time** in the [rules of the lock](/lockbox/chaster/voting#turn-voting-off). Chaster's Share links are separate.
 
 ## Accounts
 
-### Why is the account check green in Chaster but the dashboard says Not connected?
+### Chaster says that the Lockbox can't open at the end. What now?
 
-Complete **Connect Chaster** in Dashboard and check **Linked Account**. Chaster's account check recognizes the account association; Dashboard also checks authorization. Reload Chaster's **Locking method** panel if its checks have not updated.
+Your Chaster account isn't connected anymore, for example because the access has ended. Without it, your Lockbox can't open when the lock ends. In the dashboard, open **Settings** → **Chaster** and select **Connect Chaster**.
 
-### Why does Chaster say no Lockbox is linked?
+### Why does Chaster say there is no Lockbox in my account?
 
-Pair the box to the R+D account linked to Chaster. Follow the [pairing guide](/lockbox/quick-start/pairing), then return to Chaster setup.
+Your Chaster account is connected with an account here that has no Lockbox. [Pair your Lockbox](/lockbox/quick-start/pairing) with that account, then come back to Chaster. The name under **Settings** → **Profile** shows you which account you are using in the dashboard.
 
 ### Which Lockbox is used if I own more than one?
 
-Chaster setup has no box picker. Run an empty-box test to identify which box receives the session before storing keys. Choosing a Chaster lock in Pull does not select a physical box.
+None by itself, because Chaster can't tell which one you want. Restart the Lockbox you want to use, so that it's the last one online: on the box, open **Settings** and choose **Restart Device**. Then open **Settings** → **Chaster** in the dashboard and select **Pull from Chaster**. Before you use keys, try it with an empty box.
 
 ### Why can I not create another Chaster lock after unlocking?
 
-An unlocked lock may still use a lock slot. If you reach Chaster's limit, review and archive a completed lock you no longer need. Archiving is separate from physical unlocking.
+A lock that has ended still counts on Chaster until you archive it. If you have reached Chaster's limit, archive the ended locks you no longer need. This has nothing to do with opening the box.
 
 ### Can I disconnect Chaster during a session?
 
-Finish the session first. **Disconnect** is blocked while the linked session is active, on a break, or waiting for device confirmation. It clears stored authorization and retains history; it does not unlock the box or end the Chaster lock.
+No, only once its lock on your Lockbox has ended. Then open **Settings** → **Chaster** and select **Disconnect Chaster**. After that, locks from Chaster don't reach your Lockbox until you connect it again.
+
+### Do I need to connect my accounts every time?
+
+No. The connection stays until you disconnect it or take the access back on Chaster. If the dashboard asks you to connect again, select **Connect Chaster** once more.
+
+### What access does Connect Chaster request?
+
+Profile, locks, shared locks, keyholder features, and messaging. Read the whole screen before you select **Allow**.
 
 ## Connection loss and emergency access
 
 <Callout type="warning" title="Keep an independent way to access your keys">
 
-Do not rely on an outage to release them. Read the [emergency unlock guide](/lockbox/using/emergency-unlock) and [emergency backplate guide](/lockbox/support/emergency-backplate) before a session with keys.
+An outage doesn't open the box. Read the [emergency unlock guide](/lockbox/using/emergency-unlock) and [emergency backplate guide](/lockbox/support/emergency-backplate) before you lock keys away.
 
 </Callout>
 
 ### What if Wi-Fi or Chaster is unavailable?
 
-Restore connectivity, wake the Lockbox, follow its prompts, and check both platforms and the drawer. Dashboard may show a session before the device catches up.
+Your Lockbox stays locked, even when the time is up, because Chaster decides when it opens. The box says **Can't Reach Chaster**. Once it's online again, choose **Unlock now** on the box again.
 
 ### What happens to Chaster after a software emergency unlock?
 
-Once the server receives the device event, it marks the Dashboard session abandoned and attempts to archive the Chaster lock. Check Chaster afterward: failed sync can leave it running. A hardware emergency opening is not reported automatically.
+The lock ends in the dashboard and on Chaster as soon as your Lockbox is online. Check on Chaster that it's really gone. Your Lockbox then takes no new lock for 24 hours, not even from Chaster. If you open the box with the emergency backplate, nobody is told, so end the lock on Chaster yourself.
 
-## Optional account permissions
-
-### Do I need to connect my accounts every time?
-
-No. Authorization refreshes automatically when possible. Use **Connect Chaster** again if it cannot refresh or access has been revoked.
-
-### What access does Connect Chaster request?
-
-Profile, locks, shared locks, keyholder features, and messaging. Review the full permission screen before selecting **Allow**.
+Chaster has an emergency unlock of its own. If you use that one, your Lockbox opens too, and you can start a new lock right away.

@@ -1,6 +1,6 @@
 ---
 title: "Voting with Chaster"
-description: "Choose a voting link and set up Dashboard voting for a Chaster-linked session."
+description: "Choose a voting link, and let others vote in the dashboard on a lock from Chaster."
 ---
 
 ## Choose your voting link
@@ -15,7 +15,10 @@ flowchart TD
 
 For required visits, visitor sign-in, or random time changes, use [Chaster Share links](https://docs.chaster.app/features/shared-links/).
 
-While you show the Share link on your Chaster profile, your Lockbox has it too. Press Enter on the locked box and select **Vote Link**: others can scan the QR code on its screen and vote.
+While you show the Share link on your Chaster profile, your Lockbox and the dashboard have it too. Others can scan the QR code and vote:
+
+- On the locked box, press Enter and select **Vote Link**.
+- In the dashboard, select **More** on the card of your Lockbox, then **Chaster voting link**. There you can also copy the link.
 
 <Callout type="warning" title="Dashboard votes do not count as Chaster visits">
 
@@ -25,33 +28,29 @@ A Dashboard vote can change Chaster's time, but it does not count toward require
 
 ## Enable Dashboard voting
 
-<Callout type="info" title="Check the current session">
+A lock from Chaster starts with voting in the dashboard **off**. The voting switch of a saved lock doesn't change that.
 
-As of October 7, 2026, new sessions created from Chaster start with Dashboard voting **off**. Existing sessions keep their setting. The voting switch of a saved lock does not enable voting on an imported session.
-
-</Callout>
-
-1. On the Lockbox page, select the arrow next to the button on the card, then **Modify session**.
-2. Under **Rules**, open **Votes from others** and turn on **Let others vote on the time**.
+1. On the card of the Lockbox, select **More**, then **Rules of this lock**.
+2. Open **Votes from others** and turn on **Let others vote on the time**.
 3. Choose whether to turn on **Show it to other members**.
-4. Set how much a vote for more time adds and how much a vote for less time takes away. Each is at least **15 minutes**. Below that, you can limit how long and how short votes can make the lock.
-5. Save. Go back to the card, select the arrow and **Copy public voting link**, and share it.
+4. Set how much a vote for more time adds and how much a vote for less time takes away. Each is at least **15 minutes**. You can also limit how long and how short votes can make the lock.
+5. Save. Go back to the card, select **More**, then **Copy the voting link**, and share it.
 
-<Callout type="info" title="No Modify session option?">
+<Callout type="info" title={"No “Rules of this lock” under More?"}>
 
-Only a keyholder on the R+D session can change its rules, or you on a practice lock and on a lock that still waits for the box to accept it. Otherwise you can only add time.
+You can only change the rules until you accept the lock on your Lockbox, and on a practice lock at any time. After that, only a partner who holds the key in the dashboard can. A keyholder on Chaster changes the lock there.
 
 </Callout>
 
 <Callout type="warning" title="An unlisted link can still be shared">
 
-Leaving **Show it to other members** off hides the directory listing. Anyone with the direct link can still vote while Dashboard public voting is on.
+With **Show it to other members** off, the lock isn't on the public list. Anyone with the link can still vote while **Let others vote on the time** is on.
 
 </Callout>
 
 ## Turn voting off
 
-In **Modify session**, turn off **Let others vote on the time** and save. This restricts ordinary public access. Hiding the directory listing alone does not stop direct-link voting.
+Select **More** on the card, then **Rules of this lock**. Turn off **Let others vote on the time** and save. Turning off only **Show it to other members** doesn't stop votes with the link.
 
 To change Chaster voting, edit its **Share links** extension separately.
 
@@ -59,21 +58,17 @@ To change Chaster voting, edit its **Share links** extension separately.
 
 | Problem | What to do |
 | --- | --- |
-| Voting is unavailable | Check that the session is active and has an end time. Pending and ended sessions cannot receive votes. |
-| You are voting on your own session | The signed-in owner cannot vote on their own lock. |
-| You already voted | Wait until the voting page allows another vote. |
-| A duration limit is reached | Review the two limits under **Votes from others**. |
-| A downvote fails during an opening | A vote cannot move the deadline before that opening ends. |
-| Native-app downvotes are unavailable | The reviewed native app disables downvotes for Chaster-linked sessions. Website controls differ; Chaster may still reject a time change. |
-| A sync error appears | Check both deadlines before retrying. Dashboard may already have recorded the vote and changed its deadline. |
+| The page takes no votes | The lock has to be running. A lock that you haven't accepted yet, or that has ended, takes none. |
+| It's your own lock | You can't vote on it yourself. |
+| You already voted | Wait until the page lets you vote again. |
+| The time can't change any further | Look at the two limits under **Votes from others**. |
+| A vote for less time fails during a break | A vote can't end the lock before the break is over. |
+| The phone app has no vote for less time | It doesn't offer one for a lock from Chaster. The website does, but Chaster can still refuse the change. |
+| You see a sync error | Compare the end of the lock in both places before you try again. The dashboard may already have counted the vote and changed the end. |
 
-<Callout type="warning" title="Zero does not confirm the drawer is open">
+Votes can bring the timer to zero, but Chaster still decides when the lock opens. See [why the Lockbox stays closed](/lockbox/chaster/faq#why-will-the-lockbox-not-open-when-the-timer-reaches-zero).
 
-Chaster's other unlock conditions still apply. Finish through the available Chaster controls and confirm that the drawer opens.
-
-</Callout>
-
-## Optional how votes sync
+## How votes sync
 
 <Mermaid chart={`
 sequenceDiagram
@@ -91,8 +86,8 @@ sequenceDiagram
     end
 `} />
 
-Dashboard sends a time adjustment to Chaster, not a Share links vote. Chaster Share links votes can also change the Dashboard deadline, but appear there as session edits. Each system keeps its own voting totals.
+The dashboard passes the time on to Chaster, not the vote. Votes with Chaster's Share link change the time in the dashboard too, but its history doesn't list them as votes. Each side keeps its own count.
 
-**Pull from Chaster** does not copy the voting switch or vote sizes. Configure each system separately.
+**Pull from Chaster** doesn't copy the voting switch or how much a vote counts. Set them on each side.
 
 For setup, see [Chaster Setup](/lockbox/chaster/setup). For timer and control differences, see [Integration limitations](/lockbox/chaster/limitations).
