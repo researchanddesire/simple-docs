@@ -10,12 +10,7 @@ Your Lockbox shows a green dot when it has both WiFi and MQTT broker connectivit
 **Try these steps in order:**
 
 1. **Wait up to 60 seconds** — The dashboard polls for device status periodically and may lag behind the actual connection state.
-2. **Hard reboot with resync** — Force the device to re-establish its connection and pull the latest lock state from the server.
-
-**[Hard Reboot Procedure](/lockbox/technical/button-controls#hard-reboot-with-resync)**
-
-Press and hold the Lock/Enter button for 10 seconds to force a full resync.
-
+2. **Restart the Lockbox from its menu** — It connects again and gets the latest lock state from the server. See [Restart with resync](/lockbox/technical/button-controls#hard-reboot-with-resync).
 3. **Go back to the tested version** — If you chose **Beta** or **Alpha** under **Settings** → **Device updates** in the dashboard, choose **Production** again. See [Go back to the tested version](/lockbox/support/alpha-updates#leaving-the-alpha-program).
 4. **Remove and re-pair** — As a last resort, remove the device from your account (**Settings → My Devices → Unpair**), then re-pair it using the pairing code on your Lockbox.
 
@@ -38,7 +33,7 @@ If your Lockbox unlocks unexpectedly or lock commands from the dashboard aren't 
 
 **How to fix:**
 
-Perform a [hard reboot with resync](/lockbox/technical/button-controls#hard-reboot-with-resync) by pressing and holding the **Lock/Enter** button for 10 seconds. This forces the device to restart, reconnect to WiFi, and pull the latest lock state from the server.
+[Restart the Lockbox from its menu](/lockbox/technical/button-controls#hard-reboot-with-resync). It then reconnects to WiFi and gets the latest lock state from the server.
 
 <Callout type="info" title={"Note"}>
 
@@ -52,7 +47,7 @@ If the issue persists after resyncing, contact [support@researchanddesire.com](m
 
 New versions that you get early can have faults. If the connection or a lock gives you trouble since you chose **Beta** or **Alpha**:
 
-1. **Hard reboot with resync** — Press and hold the **Lock/Enter** button for 10 seconds to [force a resync](/lockbox/technical/button-controls#hard-reboot-with-resync)
+1. **Restart the Lockbox from its menu** — This [forces a resync](/lockbox/technical/button-controls#hard-reboot-with-resync)
 2. **End the lock and start a new one** — If your lock is stuck, ask your keyholder to end it in the dashboard
 3. **Go back to the tested version** — Choose **Production** again in the dashboard, see [Go back to the tested version](/lockbox/support/alpha-updates#leaving-the-alpha-program)
 
@@ -88,7 +83,7 @@ For Wi-Fi errors such as "E-LOCK-10: Wi-Fi Login Failed", see [E-LOCK-10: Could 
 
 Contact [support@researchanddesire.com](mailto:support@researchanddesire.com) if:
 
-- A hard reboot does not resolve the sync issue
+- A restart does not resolve the sync issue
 - Your lock is stuck and your keyholder cannot end it
 - You removed your keyholder while a lock was running and it is stuck (support can end it for you)
 - The dashboard consistently shows incorrect lock state after multiple resync attempts
