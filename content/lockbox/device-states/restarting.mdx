@@ -13,7 +13,7 @@ Do not restart your device during firmware updates unless support instructs you 
 
 <Callout type="info" title={"Note"}>
 
-Restarting does not cancel active timers or clear your session settings. Your device preserves its locked/unlocked state across restarts. If you need extended battery savings instead, see <a href="/lockbox/device-states/sleep-mode">Sleep Mode</a>.
+A restart from the menu doesn't cancel a running timer or clear your session settings, and a locked device stays locked. If you need extended battery savings instead, see <a href="/lockbox/device-states/sleep-mode">Sleep Mode</a>.
 
 </Callout>
 
@@ -21,7 +21,7 @@ Restarting does not cancel active timers or clear your session settings. Your de
 
 ### Step 1: Use the menu (recommended)
 
-On the device, navigate to <strong>Settings → Restart Device</strong>, then confirm when prompted. The device will restart automatically.
+Select <strong>Settings → Restart Device</strong>. While the device is locked, press <strong>Enter/Lock</strong> to open the menu and select <strong>Restart Device</strong> there. The device restarts right away.
 
 <Callout type="success" title={"Success"}>
 
@@ -31,7 +31,7 @@ You should see the device power cycle and return to the appropriate screen (lock
 
 ### Step 2: Use the hard reset (for unresponsive devices)
 
-If your device is unresponsive, press and hold the <strong>Enter/Lock</strong> button for <strong>10 seconds</strong>. The screen will go blank and the device will reboot automatically.
+If your device doesn't react any more, press and hold the <strong>Enter/Lock</strong> button until the screen goes dark, then let go. This can take up to <strong>10 seconds</strong>. The device starts again by itself. If the screen is already dark, hold the button for 10 seconds.
 
 <Callout type="success" title={"Success"}>
 
@@ -41,9 +41,11 @@ After the reboot, confirm one of the following:
 
 </Callout>
 
-<Callout type="warning" title={"Warning"}>
+<Callout type="warning" title={"If a timer is running that you set on the Lockbox itself"}>
 
-Use the hard reset only when the device is unresponsive. For normal restarts, use the menu option.
+Restart from the menu as long as it still works. The hard reset cuts the power for a moment, and the Lockbox can forget what time it is. A timer that you set on the Lockbox itself, with **Lock** in its menu, then never ends, and only [Emergency Unlock](/lockbox/device-states/emergency-unlock) opens the box.
+
+If the Lockbox doesn't react at all, use the hard reset anyway. You can choose Emergency Unlock only when the menu works again.
 
 </Callout>
 
@@ -52,7 +54,21 @@ Use the hard reset only when the device is unresponsive. For normal restarts, us
 - Your lock state is preserved
 - If locked before restarting — the device automatically attempts to re‑engage the lock
 - If unlocked before restarting — you return to the main menu
-- Timers and session settings continue without reset
+- After a restart from the menu, timers and session settings go on as before
+
+## After a hard reset or an empty battery
+
+A locked Lockbox stays locked when it loses its power. But it can forget what time it is. What happens then depends on the lock:
+
+| What was running | What happens |
+| --- | --- |
+| A lock from the dashboard | It goes on with the right time as soon as the Lockbox has started with Wi-Fi. |
+| A timer you set on the Lockbox itself | It never ends. The screen shows "Connect Wi-Fi to see time remaining" or a time of many years. Only [Emergency Unlock](/lockbox/device-states/emergency-unlock) opens the box, and after that no new lock can start for 24 hours. |
+| The 24 hours after an Emergency Unlock | They end once the Lockbox knows the time again. |
+
+The Lockbox gets the time from the internet while it starts. If it started without Wi-Fi, [connect it](/lockbox/quick-start/wifi-setup) and then restart it from the menu.
+
+Charge the Lockbox before its battery runs empty, above all while a timer is running that you set on the box itself.
 
 ## Troubleshooting
 
@@ -80,6 +96,7 @@ Use the hard reset only when the device is unresponsive. For normal restarts, us
 <Callout type="info" title={"Device appears offline after restart"}>
 
 - Reconnect to Wi‑Fi (2.4 GHz only) using the setup flow in <a href="/lockbox/quick-start/">Quick Start</a>
+- If it stays offline, restart it once more from the menu
 
 </Callout>
 

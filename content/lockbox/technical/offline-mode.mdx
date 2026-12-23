@@ -19,7 +19,7 @@ These features function fully without any internet connection:
 
 <Callout type="idea" title={"Tip"}>
 
-If you're going somewhere without WiFi, your lock will continue working. The timer runs on the device itself, not on a server.
+If you're going somewhere without WiFi, your lock will continue working. The timer runs on the device itself, not on a server. Keep the device charged: [after an empty battery](/lockbox/device-states/restarting#after-a-hard-reset-or-an-empty-battery), a timer that you set on it never ends.
 
 </Callout>
 
@@ -45,7 +45,7 @@ When your device isn't connected to WiFi and hasn't synchronized time, the lock 
 
 <Callout type="warning" title={"Warning"}>
 
-Without time sync, the device cannot display accurate remaining time. However, the lock timer itself still runs correctly based on the configured duration.
+Without time sync, the device cannot display accurate remaining time. A timer that you start now still runs for the duration you set. A timer that you set on the device before it lost its power [never ends](/lockbox/device-states/restarting#after-a-hard-reset-or-an-empty-battery).
 
 </Callout>
 
@@ -56,7 +56,7 @@ The device needs to know the current time to calculate "time remaining." Without
 - The device doesn't know what time it is now
 - Therefore, it can't calculate remaining time
 
-Once WiFi connects and time syncs, the display updates to show accurate remaining time.
+The device gets the time while it starts. Connect it to WiFi, then restart it from its menu, and the display shows accurate remaining time.
 
 ## Local play mode
 
@@ -103,7 +103,7 @@ The following data persists:
 
 <Callout type="info" title={"Note"}>
 
-Even if your device loses power completely, it will return to its locked state when powered on.
+Even if your device loses power completely, it will return to its locked state when powered on. But it can forget what time it is, and a timer that you set on the device itself then never ends. See [After a hard reset or an empty battery](/lockbox/device-states/restarting#after-a-hard-reset-or-an-empty-battery).
 
 </Callout>
 
@@ -163,7 +163,7 @@ When online, your device keeps in sync with the dashboard—sending updates such
 
 <Callout type="info" title={"Time remaining not showing"}>
 
-Connect to WiFi to sync time. The lock is still running—you just can't see the countdown until time syncs.
+Connect to WiFi, then restart the device from its menu: it gets the time while it starts. If you then see a time of many years, read [what that means for your lock](/lockbox/device-states/restarting#after-a-hard-reset-or-an-empty-battery).
 
 </Callout>
 
