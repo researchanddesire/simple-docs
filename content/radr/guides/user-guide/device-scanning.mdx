@@ -5,7 +5,7 @@ description: "This guide explains how RADR discovers nearby Bluetooth devices an
 
 ## Automatic Scanning
 
-When you power on RADR, it automatically scans for nearby supported Bluetooth devices.
+When you power on RADR, it automatically scans for nearby supported Bluetooth devices. It does not connect by itself: you pick your device from the list, every time.
 
 ### Scan Behavior
 
@@ -14,7 +14,7 @@ When you power on RADR, it automatically scans for nearby supported Bluetooth de
 - **Status Message:** "Searching for nearby devices..."
 
 During the scan:
-1. RADR broadcasts as "OSSM-REMOTE" with high transmit power (9 dBm)
+1. RADR broadcasts as "RADR" with high transmit power (9 dBm)
 2. It searches for devices advertising supported service UUIDs
 3. Discovered devices are added to the device list
 
@@ -39,6 +39,7 @@ After scanning, the device list shows all discovered devices:
 - Devices are shown by their advertised Bluetooth name
 - If a device has no name, it appears as "Unknown Device"
 - The list is scrollable if multiple devices are found
+- If nothing was found, the list says "No devices found"
 
 ### Navigating the Device List
 
@@ -46,6 +47,7 @@ After scanning, the device list shows all discovered devices:
 |---------|--------|
 | Right Encoder | Scroll through devices |
 | Right Button | Connect to selected device |
+| Middle Button | Search again (**Retry**) |
 | Left Button | Cancel and return to main menu |
 
 ## Connecting to a Device
@@ -95,7 +97,7 @@ If connection fails, you'll see:
 - Ensure no other app or controller is connected
 - Power-cycle the target device
 - Move closer to reduce interference
-- For OSSM: Ensure firmware is 2.0.0 or higher
+- For OSSM: Install the current firmware
 
 </Callout>
 
@@ -111,15 +113,17 @@ If connection fails, you'll see:
 
 <Callout type="warning" title={"Warning"}>
 
-RADR can only connect to **one device at a time**. To switch to a different device, you must first disconnect from the current device.
+RADR can only connect to **one device at a time**. When you connect to another device, RADR lets go of the first one.
 
 </Callout>
 
-To disconnect and switch devices:
+To switch devices:
 
-1. From the control screen, press left button to access the menu (when paused)
-2. Navigate back to the main menu
-3. Start a new device search
+1. Go to the main menu:
+   - On an OSSM control screen, press the middle button to pause, then the left button (**Menu**). If a list opens first, select **Main Menu**
+   - On the control screen of a toy, press and hold the middle button until "Device Stopped" appears, then press the right button (**Home**)
+2. If the **OSSM** tab is open, press a bumper to switch to the **RADR** tab
+3. Select **Device Search** and pick the other device
 
 ## Supported Devices
 
@@ -133,19 +137,13 @@ RADR automatically recognizes supported devices by their Bluetooth identifiers, 
 | Lovense (experimental) | Vibration-only control (0–16 levels) |
 | Buttplug.io devices | Varies by device capabilities |
 
-## Reconnection Behavior
+## If the Connection Drops
 
 If RADR loses connection to a device:
 
-1. RADR automatically attempts to reconnect within 2–5 seconds
-2. For OSSM: The machine gradually ramps down for safety
-3. If reconnection fails, return to the main menu and rescan
-
-<Callout type="info" title={"Info"}>
-
-RADR remembers recently connected devices and attempts fast reconnection when possible.
-
-</Callout>
+1. RADR plays a sound and goes back to the main menu
+2. For OSSM: The machine stops by itself
+3. Select **Device Search** and pick the device again. RADR does not reconnect by itself
 
 ## Tips
 

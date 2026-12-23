@@ -81,6 +81,8 @@ You have two ways to switch between Depth, Sensation, and Stroke:
 
 The mode order is: Depth → Sensation → Stroke → Depth...
 
+If your OSSM has an [OSSM Hat](/ossm/hat), there is a fourth mode after Depth: **Force**, the force limit.
+
 ### Visual Feedback
 When you switch modes:
 - The corresponding tab at the top becomes highlighted
@@ -100,11 +102,11 @@ A single press pauses the OSSM:
 - Speed is set to 0%
 - The pattern name changes to "Paused" in red
 - The middle LED turns red
-- The Pause button changes to "STOP" (red)
+- The Pause button changes to "Resume"
 
 <Callout type="info" title={"Info"}>
 
-To resume from pause, simply increase the speed with the left encoder. The OSSM will resume automatically.
+To resume from pause, simply increase the speed with the left encoder. The OSSM will resume automatically. Pressing **Resume** alone does not start it, because the speed is still 0.
 
 </Callout>
 
@@ -159,11 +161,19 @@ The linear rail graph in the center of the screen provides a visual representati
 
 ## Menu Button
 
-The **left button (Menu)** is reserved for future OSSM device settings.
+The **left button (Menu)** takes you to the main menu. It works when the OSSM is paused or the speed is 0. While the OSSM moves, the button says "Pause First".
 
-<Callout type="info" title={"Note"}>
+If a list opens first, select **Main Menu** at the top of it.
 
-The Menu button is currently disabled and has no function. The button styling changes when paused (appearing enabled), but pressing it has no effect. Future firmware updates will enable device-specific settings through this button.
+RADR stays connected while you are in the main menu. Press the left button there to return to the controls. See [the main menu](/radr/guides/user-guide/navigation-and-controls#main-menu) for everything you find in it.
+
+## Streaming
+
+In **Streaming**, an app moves the OSSM and RADR shows "Streaming Active". The speed knob and the middle button do not control the motion on this screen.
+
+<Callout type="warning" title={"To stop, press the left button (Menu)"}>
+
+The OSSM stops and goes back to its menu.
 
 </Callout>
 
@@ -186,7 +196,7 @@ The Menu button is currently disabled and has no function. The button styling ch
 | Right Encoder | Adjust active mode (0–100%) |
 | Left Bumper | Previous mode (Depth ← Sensation ← Stroke) |
 | Right Bumper | Next mode (Depth → Sensation → Stroke) |
-| Left Button | Menu (disabled) |
+| Left Button | Menu (when paused or at speed 0) |
 | Middle Button | Press: Pause / Hold: Device Stopped (Stroke Engine screen) |
 | Right Button | Open Pattern Mode |
 

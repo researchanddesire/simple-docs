@@ -12,6 +12,12 @@ description: "Quick Start"
   allowFullScreen
 ></iframe>
 
+<Callout type="info" title={"The video shows older firmware"}>
+
+In the video, RADR connects by itself. Today it shows a list of the devices it found, and you pick yours.
+
+</Callout>
+
 RADR started as a wireless, user-friendly controller for the OSSM (Open Source Sex Machine), created in partnership with The Kinkymakers. It has since evolved into a versatile wireless controller for a range of Bluetooth-enabled devices using the Buttplug.io protocol.
 
 This guide helps you pair your RADR with the OSSM and get playing in minutes. The same process applies to other devices, such as Lovense toys (experimental; see [Device Support](/radr/guides/reference/device-support)).
@@ -24,7 +30,7 @@ See [Device Support](/radr/guides/reference/device-support) for the complete lis
 
 - RADR charged (USB‑C)
 - Supported device powered on nearby (OSSM, or an experimental device such as a Lovense toy)
-- OSSM firmware version 2.0.0 or later
+- OSSM on the current firmware
 - No other apps or controllers currently connected to the Bluetooth device
 
 <Callout type="info" title={"Note"}>
@@ -50,9 +56,9 @@ The RADR provides tactile, glanceable controls you can operate without looking a
 - Front face
   - Full‑color LCD centered on the device
   - Three buttons below the screen
-    - Left button — Home / Back
+    - Left button — Back, or **Menu** on the Play Controls screen
     - Middle button — Pause / Stop
-    - Right button — Menu / OK
+    - Right button — Select, or **Patterns** on the Play Controls screen
 - Sides
   - Left knob (encoder) — Speed
   - Right knob (encoder) — Depth, Sensation, or Stroke (based on the current mode)
@@ -96,7 +102,7 @@ Check [Device Support](/radr/guides/reference/device-support) to confirm which d
 
 ### Step 4: Update your OSSM firmware
 
-Ensure your OSSM is running firmware 2.0.0 or higher.
+Ensure your OSSM is running the current firmware.
 **[Flashing your OSSM](/ossm/tools)**
 
 Follow our firmware update guide if you need to update your OSSM.
@@ -118,6 +124,8 @@ You can also start a manual scan from the main menu by selecting **Device Search
 ### Step 7: Select your device
 
 After scanning, RADR displays a list of discovered devices. Use the right knob to scroll through the list, then press the right button to connect to your OSSM.
+
+RADR does not connect by itself: you pick your device every time you turn it on. If the list says "No devices found", press the middle button (**Retry**) to search again.
 
 <Callout type="success" title={"Success"}>
 
@@ -150,7 +158,7 @@ When RADR is paired, you'll see the Play Controls screen.
 | Left knob | Adjust speed (0–100%) |
 | Right knob | Adjust the active mode (Depth, Sensation, or Stroke) |
 | Left/Right bumper | Cycle through adjustment modes |
-| Left button | Reserved for future device settings (currently disabled) |
+| Left button | **Menu** — works when the OSSM is paused or the speed is 0. While it moves, the button says "Pause First" |
 | Middle button | **Press:** Pause — sets speed to 0, displays red "Paused" text, middle LED turns red. **Hold** (on the Stroke Engine screen): Device Stopped — sets speed to 0 and keeps your other settings. On Simple Penetration, holding does nothing: press to pause or turn the left knob to 0. |
 | Right button | Open Pattern Mode |
 
@@ -182,7 +190,7 @@ Press the right button to enter Pattern Mode and choose from built‑in motion p
 | Right knob | Scroll through patterns |
 | Left/Right bumper | No action |
 | Left button | Exit to Play Controls without applying |
-| Middle button | Pause and exit to Play Controls |
+| Middle button | No action. To stop, turn the left knob to 0, or press the left button and then pause |
 | Right button | Select the highlighted pattern |
 
 <Callout type="idea" title={"Tip"}>
@@ -197,7 +205,7 @@ To conserve battery when not in use, RADR offers a deep sleep mode accessible fr
 
 ### Step 9: Access the main menu
 
-From the Play Controls screen, press the left button to return to the main menu (when paused) or disconnect your device first.
+From the Play Controls screen, pause and press the left button (**Menu**). If a list opens first, select **Main Menu**. Then press a bumper to switch to the **RADR** tab.
 
 ### Step 10: Select Sleep
 
@@ -205,23 +213,23 @@ Navigate to **Sleep** using the right knob and press the right button. RADR play
 
 ### Step 11: Wake up
 
-Press any of the three under-screen buttons to wake RADR. The device restarts and returns to the main menu.
+Press any of the three under-screen buttons to wake RADR. The device restarts and searches for nearby devices, just as when you switch it on.
 
 ## Connection recovery
 
-If RADR loses connection—due to distance, power loss, or Bluetooth interference—it automatically attempts to reconnect within 2–5 seconds.
+If RADR loses connection—due to distance, power loss, or Bluetooth interference—it plays a sound and goes back to the main menu. The OSSM stops by itself.
 
-<Callout type="warning" title={"Warning"}>
+<Callout type="warning" title={"RADR does not reconnect by itself"}>
 
-If reconnection doesn't happen quickly, OSSM gradually ramps down and pauses for safety.
+Select **Device Search** and pick your device again. Then turn the speed up from 0.
 
 </Callout>
 
-If reconnection fails, power‑cycle both the RADR and your device. They will pair automatically on restart.
+If your device isn't in the list, power‑cycle both the RADR and your device and search again.
 
 ## Power saving
 
-To extend battery life, RADR automatically dims the screen after 30 seconds of inactivity. After 2 minutes without interaction, the screen enters a deeper power-saving mode, and after 10 minutes of inactivity, the screen turns off completely.
+To extend battery life, RADR automatically dims the screen after 30 seconds of inactivity. After 10 minutes of inactivity, the screen turns off completely.
 
 Any button press or encoder rotation will instantly restore the screen to full brightness.
 
@@ -233,14 +241,14 @@ Any button press or encoder rotation will instantly restore the screen to full b
 - Move within 1–2 meters for initial pairing
 - Close vendor phone apps (Lovense, etc.) so RADR can take the connection
 - Power‑cycle RADR and the device, then retry
-- For OSSM, confirm firmware ≥ 2.0.0
+- For OSSM, install the current firmware
 
 </Callout>
 
 <Callout type="info" title={"OSSM isn't moving after I press Pause/Stop"}>
 
 - Increase speed with the left knob to resume from Pause
-- If you double‑pressed Stop, defaults are restored—re‑set your mode and adjustments
+- If the screen says "Device Stopped", press **Back** (left button) or the middle button first, then increase the speed. Your other settings are kept
 - Verify the OSSM completed homing and is not physically obstructed
 
 </Callout>
@@ -248,7 +256,7 @@ Any button press or encoder rotation will instantly restore the screen to full b
 <Callout type="info" title={"Patterns don't start"}>
 
 - Ensure speed is set above 0
-- Select a pattern with the right button (Menu/OK)
+- Select a pattern with the right button
 - Exit Pattern Mode (left button) and re‑enter if the screen appears unresponsive
 
 </Callout>

@@ -95,9 +95,12 @@ The Wireless Remote has a Bluetooth connectivity indicator, a WiFi connectivity 
 
   ![](../img/bt-wifi-battery-indicators.png)
 
-<Callout type="error" title={"If you are unable to connect your Wireless Remote to your OSSM, see our troubleshooting guide here."} />
+<Callout type="error" title={"Something doesn't connect?"}>
 
-<Callout type="error" title={"If you are unable to connect your Wireless Remote to WiFi, see our troubleshooting guide here."} />
+- The Wireless Remote doesn't connect to your OSSM: see [connection failures](/radr/guides/user-guide/device-scanning#connection-failures)
+- The Wireless Remote doesn't connect to WiFi: see [WiFi troubleshooting](/radr/guides/user-guide/connecting-to-wifi#troubleshooting)
+
+</Callout>
 
 ### Web Controller
 
@@ -159,30 +162,7 @@ If you select **Pairing** or **Update** while the OSSM is not connected to WiFi,
 
 </Callout>
 
-### WiFi Setup Option #2 (Wireless Remote)
-
-The Wireless Remote's own "WiFi Settings" menu and its "RADR Setup" network connect the remote itself to WiFi, not the OSSM. Once the remote is connected to WiFi, it shares that network with your OSSM over Bluetooth whenever they connect and the OSSM is not already on WiFi.
-
-1. Connect your OSSM to power and let it home
-2. Connect your Wireless Remote to your WiFi network (see [Connecting to WiFi](/radr/guides/user-guide/connecting-to-wifi) for the full guide):
-   1. Press the left button to open the Wireless Remote's main menu, then select "Settings" ![](../img/wireless_remote_wifi_connectivity_settings_unannotated.png)
-   2. Select "WiFi Settings" ![](../img/wireless-remote-wifi-connectivity-wifi-settings-unannotated.png)
-   3. Using your phone camera, scan the QR code that appears on the remote screen ![](../img/wireless_remote_wifi_connectivity_wifi_QR_code_unannotated.png)
-   4. On your phone or computer, connect to the WiFi network named "RADR Setup" ![](../img/RADR-wifi-setup-annotated.png)
-   5. Select "Configure WiFi" ![](../img/WiFi-manager-annotated.png)
-   6. Select your WiFi network (this will auto-fill the SSID info), enter your WiFi password, and click save ![](../img/RADR-WiFi-network-selection-annotated.png)
-3. [Connect your Wireless Remote to your OSSM](#connecting-your-wireless-remote-to-the-ossm). The remote sends its WiFi network name and password to the OSSM when they connect
-4. Wait about 30 seconds for the OSSM to join your network
-
-<Callout type="success" title={"Yay! Your OSSM is connected to WiFi."} />
-
-<Callout type="info" title={"WiFi Required"}>
-
-If you select **Pairing** or **Update OSSM** from the Wireless Remote's OSSM menu while the OSSM is not on WiFi, the remote shows **WiFi Required**. Press **Share Wi-Fi**, wait about 30 seconds, then try again. If the OSSM still does not connect, use Option #1.
-
-</Callout>
-
-### WiFi Setup Option #3 (R+D Dashboard)
+### WiFi Setup Option #2 (R+D Dashboard)
 
 If you are pairing your OSSM with your R+D Dashboard account using Chrome or Edge, the Dashboard can send your WiFi details to the OSSM over Bluetooth:
 
@@ -192,6 +172,18 @@ If you are pairing your OSSM with your R+D Dashboard account using Chrome or Edg
 4. Choose your WiFi network or enter it manually, then select "Pair & Send WiFi"
 
 If your OSSM does not appear in the Bluetooth device list, use Option #1.
+
+### The Wireless Remote does not connect your OSSM to WiFi
+
+The Wireless Remote's own "WiFi Settings" menu and its "RADR Setup" network connect the remote itself to WiFi, not the OSSM. The remote needs WiFi only for its own updates: see [Connecting to WiFi](/radr/guides/user-guide/connecting-to-wifi).
+
+<Callout type="info" title={"WiFi Required"}>
+
+If you select **Pairing** or **Update OSSM** from the Wireless Remote's OSSM menu while the OSSM is not on WiFi, the remote shows **WiFi Required**. Connect the OSSM with Option #1 or #2, then try again.
+
+If that page offers a **Share Wi-Fi** button and the remote itself is on WiFi, you can press the button instead and wait about 30 seconds. Remotes with older firmware have it. With current firmware, the remote does not pass its WiFi password on to your OSSM.
+
+</Callout>
 
 # Pre-play Safety Checklist
 
