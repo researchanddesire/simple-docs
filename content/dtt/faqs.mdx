@@ -156,6 +156,7 @@ The effective usable sensing range is approximately 20.8 cm (8.2 inches).
 <Callout type="info" title={"How do I recalibrate my toy's depth setting?"}>
 
 You can reset calibration from the dashboard and recalibrate on your next session. Go to **Toybox**, select your toy, and click **Reset Calibration**.
+
 **[Calibration Guide](/dtt/technical/calibration#how-to-reset-calibration-for-a-toy)**
 
 Step-by-step reset and recalibration instructions.
@@ -183,10 +184,12 @@ The Trainer remembers your previous calibration until you explicitly reset it. I
 
 <Callout type="info" title={"Training requires depths that are physically impossible to reach"}>
 
-If your Trainer is asking you to go deeper than you can physically reach, your calibration minimum position is likely set too close to the sensor. Adjust the minimum to **5 cm** or further in your Toybox to keep targets achievable and outside the sensor's 1.7 cm dead zone.
-**[Calibration Troubleshooting](/dtt/technical/calibration#training-requires-depths-i-cant-physically-reach)**
+There are two possible reasons:
 
-Full explanation and step-by-step fix.
+- **Depth increase.** The target gets deeper with every rep, and goes past the depth that was measured with you. Open your template and set **Depth increase** to **Easy**.
+- **The measured depth is too deep.** [Reset the calibration](/dtt/technical/calibration#how-to-reset-calibration-for-a-toy), and stop at a depth that you can reach every time when the Trainer measures again.
+
+Never force yourself to reach a target.
 
 </Callout>
 
@@ -211,19 +214,13 @@ See how to review your session data on the dashboard.
 
 <Callout type="info" title={"What are Training Points and how are they calculated?"}>
 
-Training Points measure your session performance. You earn points from depth, duration, rhythm, and consistency across modes.
-**[Learn about Points](https://dashboard.researchanddesire.com/leaderboards/points)**
-
-See the complete breakdown of how Training Points are calculated.
+You get points for every segment you finish. A higher grade, more reps or a longer time, and a longer toy bring more points. See [how points are counted](/dtt/quick-start/checking-results#leaderboards-and-points).
 
 </Callout>
 
 <Callout type="info" title={"How does the leaderboard work?"}>
 
-Leaderboards rank you based on accumulated Training Points, with weekly, monthly, and all‑time views.
-**[Leaderboard Guide](https://dashboard.researchanddesire.com/leaderboards)**
-
-How matches, ranks, promotions, and demotions work.
+Your first points of the week put you in a group of up to ten people. The leaderboard shows this group, and on Monday everybody starts again from zero. Those with the most points move up a league, and those with the fewest move down. See [the weekly leaderboard](/dtt/quick-start/checking-results#the-weekly-leaderboard).
 
 </Callout>
 
@@ -339,7 +336,7 @@ Trainers purchased before July 1st, 2025 cannot be manually flashed via USB. If 
 
 <Callout type="info" title={"Wi-Fi shows connected but device says offline"}>
 
-If your trainer displays full Wi-Fi bars but still shows "You're offline, your training won't be saved" when starting a session, the device has connected to your network but cannot reach the R+D server.
+If your Trainer joined your network but shows **No internet. Check firewall and router.** or says that you're offline when a session starts, it can't reach our server.
 
 **Common causes:**
 
@@ -436,26 +433,9 @@ If you've never connected the trainer to Wi‑Fi, it won't have any session data
 
 <Callout type="info" title={"Can I use my Trainer offline?"}>
 
-For the best experience, connect your Trainer to Wi‑Fi. When offline, the Trainer cannot:
+Yes. Without Wi-Fi, the Trainer repeats the last training it loaded. It keeps your results, and sends them the next time you turn it on with Wi-Fi. Then you also get the points.
 
-- Receive software updates
-- Download new training schedules
-- Upload or record session data for Training Points
-
-<Callout type="warning" title={"Warning"}>
-
-Offline sessions are not saved and do not contribute to Training Points or leaderboard rank.
-
-</Callout>
-
-<Callout type="info" title={"Note"}>
-
-Firmware 2.0.0 (Beta) adds offline playback of the last downloaded training settings. Offline session syncing is planned, but until it’s released, offline work won’t earn or upload points.
-**[Software 2.0.0 Beta Preview](/dtt/software-2.0-preview)**
-
-</Callout>
-
-What’s new now and what’s coming next.
+It needs Wi-Fi to load another template and to update itself. See [Offline Mode](/dtt/technical/offline-mode).
 
 </Callout>
 
@@ -588,158 +568,41 @@ If the dildo looks and feels normal after cleaning, it should be safe to continu
 
 </Callout>
 
-## Ultra Subscription Features
+## What a Template Can Do [#ultra-subscription-features]
 
-<Callout type="info" title={"Why are so many features marked as Ultra-only?"}>
+<Callout type="info" title={"Do I need a paid plan for any of this?"}>
 
-When we release new features, Ultra subscribers get early access while we collect feedback and refine the experience. Many features you see labeled "Ultra" today are in this early access phase—not behind a permanent paywall.
-
-Our development process works like this:
-
-1. **New feature launches** → Available to Ultra subscribers first
-2. **Feedback and iteration** → We refine based on real-world use
-3. **General release** → Feature becomes available to all users
-
-Core functionality—training, device pairing, session tracking, and day-to-day use—remains free for everyone. Ultra unlocks early access to new capabilities, customization options, and power-user features while supporting ongoing development.
-
-<Callout type="idea" title={"Tip"}>
-
-If you're unsure whether a specific feature will eventually become free, email [support@researchanddesire.com](mailto:support@researchanddesire.com) or ask in our Discord community.
-**[Subscription Plans](https://dashboard.researchanddesire.com/subscription)**
+No. Everything is free, for you and for your keyholder. The former Ultra subscription no longer exists, and everybody has its features: up to 100 segments, segment repeat, Pass/Fail, Hands-Free Mode and the AI Schedule. If you are still charged for it, contact [support@researchanddesire.com](mailto:support@researchanddesire.com).
 
 </Callout>
 
-Compare tiers and see what's included.
+<Callout type="info" title={"How does the AI Schedule work?"}>
+
+An AI makes new trainings that fit how your last ones went. On the **Training** page of your Trainer, choose **AI Schedule** in the list at the top, then pick a **Training focus**.
 
 </Callout>
 
-<Callout type="info" title={"How does the AI Training Schedule work?"}>
+<Callout type="info" title={"How many segments can a template have?"}>
 
-AI Training generates optimized programs based on your selected focus. Choose a focus in the AI Schedule dropdown when editing a Deepthroat Trainer template.
-
-<Callout type="info" title={"Info"}>
-
-Requires an active Ultra subscription.
-**[Subscription Plans](https://dashboard.researchanddesire.com/subscription)**
+Up to 100. To do a segment several times in a row, you don't have to add it again: open the segment and raise **Repeat**. Each repeat counts as a segment.
 
 </Callout>
 
-Compare subscription tiers and features.
+### What is Pass/Fail Mode? [#what-is-passfail-mode]
 
-</Callout>
+A segment can ask for a minimum grade. Open the segment in the template, turn on **Pass/Fail** and set the **Pass Grade (%)**.
 
-<Callout type="info" title={"How do I subscribe to Ultra?"}>
+- If you reach the grade, the next segment begins.
+- If you stay below it, you do the segment again.
+- After the third miss in a row, the whole training starts over.
 
-To subscribe:
+You can also write a **Failure Message** that the Trainer shows after a miss.
 
-### Step 1: Open Subscription settings
+### What is Hands-Free Mode? [#what-is-hands-free-mode]
 
-In the dashboard, go to Settings → Subscription.
+The next segment starts without a press of the button. Open the template and turn on **Hands-free mode**. You turn it on for each template.
 
-### Step 2: Choose your plan
-
-Select your preferred tier and complete checkout.
-**[View Subscription Options](https://dashboard.researchanddesire.com/subscription)**
-
-See all tiers and benefits.
-
-</Callout>
-
-<Callout type="info" title={"What is the segment repeat feature?"}>
-
-Segment repeat lets you loop any segment up to 100 times without manually duplicating it, keeping templates clean while enabling longer sessions.
-
-<Callout type="info" title={"Info"}>
-
-Example: Instead of adding 10 identical endurance segments, add one segment and set its repeat value to 10.
-
-</Callout>
-
-| Plan  | Maximum Effective Segments |
-| ----- | -------------------------- |
-| Free  | 3 (no repeats)             |
-| Ultra | 100 (including repeats)    |
-
-</Callout>
-
-<Callout type="info" title={"What is Pass/Fail Mode?"}>
-
-Pass/Fail Mode adds accountability by requiring a minimum performance threshold per segment.
-
-- Set a passing grade percentage (0–100%) per segment
-- Meet or exceed the threshold to advance
-- Fall below the threshold and the segment restarts
-
-**Three‑Strike Rule:** Failing the same segment three times consecutively restarts the entire session.
-
-**Custom Failure Messages:** Show a personalized message (up to 80 characters) on the device when a segment fails.
-
-<Callout type="idea" title={"Tip"}>
-
-Use Pass/Fail to build consistency and hold yourself accountable across all segments.
-
-</Callout>
-
-
-</Callout>
-
-<Callout type="info" title={"What is Hands‑Free Mode?"}>
-
-Hands‑Free Mode lets training progress automatically without pressing device buttons. Enable it per template in the dashboard.
-
-<Callout type="info" title={"Info"}>
-
-Ultra‑exclusive; must be enabled on each template individually.
-
-</Callout>
-
-
-</Callout>
-
-<Callout type="info" title={"Does my keyholder need Ultra to create advanced templates for me?"}>
-
-Yes. When a keyholder creates or edits templates on your behalf, their subscription tier determines which features are available—not yours.
-
-If your keyholder wants to:
-
-- Add more than 3 segments to a template
-- Use segment repeat
-- Enable Pass/Fail mode or Hands‑Free Mode
-
-They need an active Ultra subscription on their own account.
-
-<Callout type="idea" title={"Tip"}>
-
-If you have Ultra but your keyholder does not, consider creating the template yourself and then transferring control, or have your keyholder subscribe to Ultra.
-
-</Callout>
-
-
-</Callout>
-
-<Callout type="info" title={"I get an error when adding more than 3 segments to my partner's template"}>
-
-When editing templates for a partner, the subscription tier that matters is **your** subscription (as the keyholder), not your partner's.
-
-**Common causes:**
-
-- You're editing a template on your partner's account but don't have an active Ultra subscription on your own account
-- Your subscription recently expired or wasn't renewed
-
-**Quick fixes:**
-
-1. **Check which account you're editing** — use the account dropdown in the top-left to confirm you're editing your partner's template, not your own
-2. **Verify your subscription status** — go to **Settings → Subscription** on your own account (not your partner's) to confirm you have an active Ultra subscription
-3. **Refresh and retry** — if you recently subscribed, refresh the dashboard and try adding segments again
-
-<Callout type="info" title={"Note"}>
-
-Your partner's subscription tier doesn't grant you additional features when editing their templates. If you need to create advanced templates for them, you must have Ultra on your own account.
-
-</Callout>
-
-
-</Callout>
+### Your devices and your keyholder
 
 <Callout type="info" title={"Can I give my keyholder control of the Trainer but not the Lockbox (or vice versa)?"}>
 
@@ -749,7 +612,7 @@ If you want to temporarily regain control of the Trainer (for example, to create
 
 <Callout type="idea" title={"Tip"}>
 
-Plan your templates before handing over control, or have your keyholder create templates on your behalf (their subscription tier determines available features).
+Plan your templates before handing over control, or have your keyholder create templates for you.
 **[Partner Connections](https://dashboard.researchanddesire.com/quick-start/connections)**
 
 </Callout>
@@ -855,7 +718,7 @@ The Deepthroat Trainer does not have a traditional settings menu on the device i
 **How to configure your trainer:**
 
 1. Sign in to your dashboard at [dashboard.researchanddesire.com](https://dashboard.researchanddesire.com)
-2. Go to **Templates** to create or modify training programs
+2. Go to **Training** to create or modify training programs
 3. Select which template is **Active**—this is what the device downloads when you start a session
 4. Power on your trainer and press the button to start—it will fetch your active template settings automatically
 
