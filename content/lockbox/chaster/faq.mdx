@@ -19,11 +19,11 @@ A ready message or a running timer doesn't prove that the box has locked or open
 
 When you accept the lock on it. After **Start the lock** on Chaster, your Lockbox shows **New Lock Session**. Put the key inside, close the box and choose **Accept**. Nothing is locked before that, and the time on Chaster stands still.
 
-Without an answer, the box cancels the lock after 5 minutes.
+Changed your mind? Choose **Decline** on the box, or **Cancel this lock** in the dashboard. Without an answer, the box cancels the lock after 5 minutes. A lock that you have only just created then ends on Chaster too. A lock that was already running there goes on without the Lockbox.
 
 ### Why is my lock from Chaster not on my Lockbox?
 
-It usually takes a moment. If nothing happens, look for the reason here. **Pull from Chaster** is in the dashboard under **Settings** → **Chaster**.
+It usually takes a moment. If nothing happens, look for the reason here. **Pull from Chaster** is in the dashboard, on the page of your Lockbox and under **Settings** → **Chaster**.
 
 | Reason | What to do |
 | --- | --- |
@@ -31,7 +31,7 @@ It usually takes a moment. If nothing happens, look for the reason here. **Pull 
 | Another lock is on your Lockbox | Nothing. The new lock waits, and your Lockbox offers it to you once the other one has ended. |
 | The timer of the lock is hidden | Your Lockbox has to know when the lock ends. Create the lock with a visible timer. Or ask the keyholder to show the timer, then select **Pull from Chaster**. After you have accepted the lock, the timer can be hidden again. |
 | There is more than one Lockbox in your account | Select **Pull from Chaster**. The lock goes to the Lockbox that was online last. |
-| You declined the lock, or didn't answer within 5 minutes | A lock that you had just created has ended on Chaster too, so create a new one. A lock that was already running goes on there: select **Pull from Chaster** to get it again. |
+| You declined or cancelled the lock, or didn't answer within 5 minutes | A lock that you had just created has ended on Chaster too, so create a new one. A lock that was already running goes on there: select **Pull from Chaster** to get it again. |
 | You used Emergency Unlock on your Lockbox | It takes no new lock for 24 hours. |
 
 ### Does "Your Lockbox is ready" on Chaster mean that it's locked?
@@ -56,7 +56,7 @@ The lock needs Chaster's [Hygiene opening](https://docs.chaster.app/extensions/h
 
 - on Chaster
 - in the dashboard: select **Take a break** on the card
-- on your Lockbox: press Enter and choose **Take A Break**
+- on your Lockbox: press **Lock/Enter** and choose **Take A Break**
 
 Chaster decides each time. If it allows the break, the box opens. If not, the box stays locked and says why, for example because only your keyholder may start a break. Chaster also makes you wait before the first one.
 
@@ -80,28 +80,33 @@ Yes, in both directions. If you see an error, compare the end of the lock in bot
 
 ### What does Pull from Chaster do?
 
-It gets the current state of your lock from Chaster, in case something didn't arrive by itself. You see first what would change: a lock can start, change, be replaced or end. Nothing happens until you confirm.
+It compares Chaster with your Lockbox, in case something didn't arrive by itself. You first see what is different, and nothing changes until you confirm it. If more than one lock is running on Chaster, you choose the one for your Lockbox.
 
-### Why does Pull offer to override or end my current session?
+If your Lockbox is asleep or offline, it gets the change as soon as it's back online.
 
-- **Override current session**: there is a different lock on Chaster. It replaces the one in the dashboard.
-- **End current session**: there is no active lock on Chaster anymore, but the dashboard still has one.
+### Why does Pull from Chaster want to replace or end my lock? [#why-does-pull-offer-to-override-or-end-my-current-session]
 
-Check both places before you confirm. If you have several locks on Chaster and none of them is on your Lockbox yet, Pull asks you to choose one.
+- **Replace the lock**: Chaster and your Lockbox have different locks. The one on your Lockbox ends, and the box opens. Then accept the one from Chaster on the box.
+- **End the lock**: the lock has ended on Chaster, but not on your Lockbox. It ends there too, and the box opens.
 
-### Who can apply changes through Pull?
+You can only do this if you may open the lock on your Lockbox yourself. Otherwise it has to end first: when its time is up, or when whoever holds the key ends it.
 
-You, and a partner who holds the key of the lock that is on your Lockbox. If you have [given up control](/dashboard/partners#give-up-control), you can only get a lock while your Lockbox is free, and can't change one that is on it. Only you can connect your Chaster account.
+A lock that wasn't started on Chaster stays as it is while no lock is running there.
 
-### Why can Pull not use my Chaster lock?
+### Who can use Pull from Chaster? [#who-can-apply-changes-through-pull]
 
-- The lock needs **Research And Desire Lockbox** as its locking method.
+You, and a partner who holds the key of the lock that is on your Lockbox. Your partner finds it on the page of your Lockbox. If you have [given up control](/dashboard/partners#give-up-control), you can only get a lock while your Lockbox is free, and can't change one that is on it. Only you can connect your Chaster account.
+
+### Why can't Pull from Chaster use my lock? [#why-can-pull-not-use-my-chaster-lock]
+
+- The lock needs **Research And Desire Lockbox** as its locking method. You choose it on Chaster when you start a lock.
+- If the dashboard says that this method isn't active for the lock, check it on Chaster, then try again.
 - Chaster has to say when the lock ends, so its timer must be visible until it's on your Lockbox.
 - Our access to your Chaster account may have ended. Open **Settings** → **Chaster** and select **Connect Chaster** again.
 
-### Why does Pull say already in sync when timers differ?
+### Why does the dashboard say that the Lockbox matches Chaster when the times differ? [#why-does-pull-say-already-in-sync-when-timers-differ]
 
-Pull compares the lock and its rules, not every number on the screen. Reload both pages and compare the same value, in the same time zone. The latest possible end on Chaster can differ from the end of the countdown. See [Integration limitations](/lockbox/chaster/limitations).
+It compares when the lock ends and what its rules are, not the numbers on the two screens. Reload both pages and compare the same thing, in the same time zone: the latest possible end on Chaster isn't the end of the countdown. While the timer is hidden on Chaster, the times can't be compared at all. See [Integration limitations](/lockbox/chaster/limitations).
 
 ## Voting
 
