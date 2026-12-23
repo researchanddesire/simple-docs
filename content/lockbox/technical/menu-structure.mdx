@@ -22,7 +22,7 @@ The main menu appears when your device is unlocked and ready for use.
 | Option | Icon | Description |
 |--------|------|-------------|
 | Lock | Clock | Start a timed lock (you set the duration) |
-| Lock Forever | Padlock | Start an indefinite lock (keyholder controls release) |
+| Lock Forever | Padlock | Start a lock without an end (only Emergency Unlock opens it) |
 | Settings | Gear | Access device settings |
 | Sleep | Moon | Enter manual deep sleep mode |
 
@@ -32,7 +32,7 @@ Opens the timer configuration screen where you can set a duration from 30 second
 
 ### Lock Forever
 
-Displays a confirmation screen before engaging permalock mode. The device locks indefinitely until your keyholder unlocks it or you use emergency unlock. See [Permalock Mode](/lockbox/device-states/permalock).
+Displays a confirmation screen before engaging permalock mode. The device stays locked until you use Emergency Unlock. The dashboard doesn't know about this lock, so a keyholder can't open it. See [Permalock Mode](/lockbox/device-states/permalock).
 
 ### Settings
 
@@ -89,7 +89,7 @@ Immediately restarts the device. Lock state is preserved through restarts.
 
 ## Lock menu (while locked)
 
-When your device is locked (timed or permanent), press the Enter button to open the lock menu. The available options depend on your session settings configured by your keyholder.
+When your device is locked (timed or permanent), press the Enter button to open the lock menu. The available options depend on the rules of the lock.
 
 ### Full lock menu
 
@@ -106,7 +106,7 @@ When all options are enabled:
 
 ### Menu variations
 
-Your keyholder can disable certain options through the dashboard. The menu adapts accordingly:
+Breaks and Emergency Unlock can be turned off for a lock in the dashboard. The menu adapts accordingly:
 
 #### If Emergency Unlock is disabled
 
