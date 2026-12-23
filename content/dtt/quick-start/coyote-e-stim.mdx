@@ -1,6 +1,6 @@
 ---
 title: "Coyote E-Stim (Beta)"
-description: "Connect a DG-LAB Coyote 3.0 to the R+D Dashboard, set your own strength limits, and let your Deepthroat Trainer's segment results play short pulses."
+description: "Connect a DG-LAB Coyote 3.0 to the R+D Dashboard, set your own strength limits, and let a game on your Deepthroat Trainer drive it."
 ---
 
 <FeatureFlag flag="estim-coyote" show="off">
@@ -15,7 +15,11 @@ Coyote support in the R+D Dashboard isn't open yet. We're still testing it, and 
 
 <FeatureFlag flag="estim-coyote">
 
-The R+D Dashboard can drive a DG-LAB Coyote 3.0 e-stim box over Bluetooth. You set the strongest each channel may ever go, control the Coyote yourself, and can let your Deepthroat Trainer play a short pulse when you finish a segment, for example when you miss a goal.
+The R+D Dashboard can drive a DG-LAB Coyote 3.0 e-stim box over Bluetooth. You set the strongest each channel may ever go. Then you can:
+
+- [control the Coyote yourself](#control-the-coyote-yourself),
+- [play a game on your Deepthroat Trainer](#play-a-trainer-session) that drives it live: a reward that builds while you stay on target, and a short jolt when you fall off it,
+- or [let your Trainer play a pulse](#let-your-trainer-play-pulses) when you finish a segment, for example when you miss a goal.
 
 <Callout type="info" title={"Beta"}>
 
@@ -37,6 +41,7 @@ Coyote support is in beta. We're still testing how it feels with a real Coyote a
 - **A DG-LAB Coyote 3.0**, charged. The dashboard works with the Coyote 3.0 only.
 - **Chrome or Edge on a computer, or Chrome on an Android phone**, with Bluetooth switched on. Safari, Firefox, iPhone and iPad can't connect to the Coyote from the dashboard.
 - **Your own R+D Dashboard account.** Only the person wearing the electrodes sets e-stim limits, from their own account. If you're managing a partner's account, switch back to your own first.
+- **For a Trainer session:** a Deepthroat Trainer with the latest firmware, close to your computer or phone. The dashboard talks to it over Bluetooth.
 - **For Trainer rules:** a Deepthroat Trainer [paired to the same account](/dtt/quick-start/pairing/pairing-guide) and connected to Wi-Fi, so it uploads each segment as you train.
 
 ## Open the e-stim page
@@ -65,7 +70,7 @@ To end the connection, select **Disconnect**. The dashboard sets both channels t
 
 <Callout type="info" title={"Balance settings"}>
 
-Connecting sets the Coyote's frequency balance and intensity balance to their middle values on both channels, and the Coyote keeps them. If you've tuned them in the DG-LAB app, set them again there afterwards.
+Connecting sets the Coyote's frequency balance and intensity balance to the values the DG-LAB app starts with, on both channels. If you've tuned them in the DG-LAB app, set them again there afterwards.
 
 </Callout>
 
@@ -87,29 +92,86 @@ The **Controls** card has the same settings for each channel. Without a Coyote c
 | **Climb** | Builds from 20% to 100% over 4 seconds, then starts again |
 | **Custom pulse** | One steady pulse you set with **Pulse frequency** (10 to 1000, the same scale as the DG-LAB app) and **Pulse intensity** (0 to 100%) |
 
-When you're ready, select **Start**. Output begins at 0 and rises to where your sliders are. The line next to **Start** shows **Not started.**, **Running.** or why output stopped.
+When you're ready, select **Start**. Output begins at 0 and rises to where your sliders are. The line next to **Start** shows **Not started.**, **Running.** or why output stopped. Your screen stays on while output is on.
 
-You can still turn the Coyote's own wheels while it's connected. They can't go above your maximum, the dashboard's next strength change replaces what a wheel set, and a channel the dashboard has at 0 stays silent.
+The Coyote's own wheels still work. Turn one **down** and the channel stays there, with its slider following. Turn one **up** and the dashboard sets it back, so only the dashboard raises the strength.
+
+If you connect a Coyote while you're trying the controls, everything goes back to 0. Select **Start** when you're ready.
 
 ## Stop
 
 The large red **STOP** button stays at the bottom of the page the whole time it's open. Pressing **Esc** on a keyboard does the same.
 
-**STOP** drops both channels to 0 at once, ends a Trainer rule pulse that is playing, and switches **Follow my Trainer** off. Output stays at 0 until you select **Start** again.
+**STOP** drops both channels to 0 at once. It also ends a Trainer session, on your Trainer too, ends a rule's pulse, and switches **Follow my Trainer** off. Output stays at 0 until you start again.
 
 Output also stops by itself, the same way, when:
 
 - **The page goes to the background:** you switch tabs or apps, minimize the browser, or your phone locks. The page says **Stopped: the page went to the background.**
 - **The Coyote disconnects**, or you select **Disconnect**. The page says **Stopped: the device disconnected.**
-- **You close the tab or leave the page.** The Coyote disconnects as well, so connect it again when you come back.
+- **The page stops responding** for a second and a half.
+- **You close the tab or leave the page.** The Coyote and the Trainer disconnect as well, so connect them again when you come back.
 
 Keep the dashboard in front on your screen for the whole session.
 
 <Callout type="idea" title={"Starting again"}>
 
-Your sliders keep their positions after a stop, and **Start** ramps back up to them. Lower the sliders first if you want to begin from zero. After a disconnect, select **Connect Coyote** again before **Start**.
+Every stop puts your sliders back to 0, so **Start** never climbs back by itself. Raise them again to go on. After a disconnect, select **Connect Coyote** again first.
 
 </Callout>
+
+## Play a Trainer session
+
+In a Trainer session you play a game on your Deepthroat Trainer, and the Coyote answers while you play. You choose the game and what each channel does on the dashboard. The Trainer shows the game on its own screen as usual.
+
+### Connect your Trainer
+
+1. Switch your Trainer on and keep it close.
+2. The first time, press the Trainer's button twice on its welcome screen. It shows a code.
+3. On the e-stim page, under **Trainer session**, select **Connect Trainer** and choose your Trainer in the browser's list.
+4. When your browser or computer asks for the code, type the one on the Trainer's screen. You only do this once for each computer or phone.
+5. If the Trainer needs your two positions first, the page says so. Follow the Trainer's screen: press its button once at the tip and once as deep as you go.
+
+### Choose your game
+
+| Game | What you do |
+| --- | --- |
+| **Freeform** | Keep up the pace you choose, any way you like |
+| **Repetition** | Follow the block as it slides deeper, then come back up |
+| **Bounce** | Follow the block down and back up, at its speed both ways |
+| **Endurance** | Hold inside the block at depth. Only the time inside it counts |
+
+- **Length:** 1 to 60 minutes.
+- **Pace** (Freeform): 10 to 120 repetitions a minute.
+- **One way takes** (Repetition and Bounce): 1 to 20 seconds for the block to cross your range.
+- **More options** has the **Block height** (2 to 10 cm), the **Depth** of the game (30% to 100% of your range), and the timing of the jolts.
+
+The page remembers your choices in this browser.
+
+### Choose what each channel does
+
+Set **Plays** for each channel:
+
+- **Reward** builds over about 45 seconds while you stay on target, and eases off within 8 seconds when you slip.
+- **Jolts** stays silent until you fall off target, then plays a short jolt, and another after each pause. **First jolt after** and **Pause between jolts** are under **More options**.
+- **Off** plays nothing.
+
+**Strongest** is the most that channel may reach in this session. It starts at half of your maximum and can never go above it.
+
+<Callout type="info" title={"The first jolts are practice"}>
+
+While a jolt channel climbs to its strength, it plays one short jolt a second, so you feel how strong it gets. After that, a jolt only comes when you fall off target, and never before you've been on target once. Raising the strength plays the practice jolts again.
+
+</Callout>
+
+### Start and play
+
+Select **Start session**. The Trainer counts down on its screen, then the game begins. The page shows the time left, whether you're on target, a chart of your depth and the block over the last 8 seconds, and what each channel plays.
+
+While you play you can change both strengths, the pace and, in Repetition and Bounce, the block height. A higher strength still rises by at most 1 every 0.1 seconds, and a lower one applies at once. If you turn a Coyote wheel down, that becomes the channel's strength for the rest of the session.
+
+The controls and the Trainer rules wait until the session is over. The session ends when the time is up, when you end the game on the Trainer, or when you press **STOP** or **Esc**. If the Trainer switches off or goes out of range, output stops within a second and a half.
+
+Without a Coyote connected, the same session runs as a preview: the page shows what it would play.
 
 ## Let your Trainer play pulses
 
@@ -145,7 +207,7 @@ Switch on **Follow my Trainer**. Rules play only while all of these are true:
 
 - This page stays open and in front, with your Coyote connected.
 - Output is started with **Start**.
-- **Follow my Trainer** is on. You need at least one saved rule to switch it on. It's off each time you open the page, and any stop switches it off.
+- **Follow my Trainer** is on. You need at least one saved rule to switch it on. It's off each time you open the page, and any stop switches it off. Starting a Trainer session switches it off too.
 
 The line under the switch tells you what's missing, for example **Press Start to let rules play.**, or **Waiting for your Trainer.** when everything is ready.
 
@@ -173,8 +235,15 @@ Under **Recent results**, the card lists your last 5 results with the time, whet
 | --- | --- | --- |
 | **This browser cannot use Bluetooth** | Safari, Firefox, or an iPhone or iPad | Use Chrome or Edge on a computer, or Chrome on an Android phone |
 | The Coyote isn't in the list | It's off, too far away, or connected to the DG-LAB app or another device | Switch it on, bring it close, disconnect it from other apps, then select **Connect Coyote** again |
-| **Could not connect** | The connection didn't finish | Check that the Coyote is on and close by, then try again |
-| **Start** says **Accept the warning first.** | The first-use warning hasn't been accepted | Tick the box and select **Accept and continue** |
+| **Could not connect** | The connection didn't finish | Check that the Coyote or Trainer is on and close by, then try again |
+| **Bluetooth is off or missing here** | Bluetooth is switched off | Switch it on, then try again |
+| **The browser may not use Bluetooth for this page** | The browser has no permission | Allow Bluetooth for the site, and for the browser in your device's settings |
+| The Trainer isn't in the list | It's off, too far away, or its firmware has no Bluetooth yet | Switch it on, bring it close, and update it to the latest firmware |
+| **Not paired** | The code wasn't typed in time, or it was wrong | Press the Trainer's button twice on its welcome screen, then connect again and type the code it shows |
+| **Your Trainer no longer knows this device** | The Trainer has forgotten its pairings | Remove the Trainer in your computer's or phone's Bluetooth settings, then pair again |
+| **Another app is using your Trainer** | Another dashboard tab or app holds it | Close the other one and try again |
+| **Your Trainer is playing a game of its own** | You started a game on the Trainer | Finish it, or select **End that game** |
+| **Start** or **Start session** says **Accept the warning first.** | The first-use warning hasn't been accepted | Tick the box and select **Accept and continue** |
 | **Start** says **Save a maximum above 0 for at least one channel first.** | Both maximums are 0, or not saved | Enter a maximum and select **Save limits** |
 | Output stopped on its own | A stop, the page going to the background, or a disconnect | Read the line next to **Start**, reconnect if needed, keep the page in front, and select **Start** again |
 | A rule didn't play | See **Recent results** | Check the reason in the list. Make sure the segment had a pass/fail goal if the rule is a goal rule, and that your Trainer is online |
