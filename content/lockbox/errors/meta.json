@@ -8,6 +8,7 @@
     "[E-LOCK-10: Could Not Connect to Wi-Fi](/lockbox/errors/e-lock-10)",
     "[E-LOCK-13: Too Many Requests](/lockbox/errors/e-lock-13)",
     "[E-LOCK-14: Dashboard Sign-In Failed](/lockbox/errors/e-lock-14)",
-    "[E-LOCK-20: Emergency Unlock Used](/lockbox/errors/e-lock-20)"
+    "[E-LOCK-20: Emergency Unlock Used](/lockbox/errors/e-lock-20)",
+    "[E-LOCK-999: Secure ID Not Saved](/lockbox/errors/e-lock-999)"
   ]
 }
