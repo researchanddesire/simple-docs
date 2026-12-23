@@ -13,6 +13,8 @@ Share a voting link so visitors can add or remove time from an active session.
 4. Save. For an active session, return to its actions menu and select **Copy public voting link**.
 5. Share the link with your visitors.
 
+To vote, visitors need an account in the Dashboard. It's free, and the page behind the link helps them create one.
+
 | Setting | Effect |
 | --- | --- |
 | **Increase Time Unit** | Time added by one upvote. |
@@ -54,7 +56,7 @@ flowchart TD
 
 <Callout type="warning" title="Hiding is not disabling">
 
-Anyone with the direct link can still vote while public voting is on. Past votes stay in your activity history after voting is turned off. Chaster Share links is configured separately.
+Anyone with the direct link can still vote while public voting is on. Your profile in the Dashboard shows the session too, to everybody who is signed in. Past votes stay in your activity history after voting is turned off. Chaster Share links is configured separately.
 
 </Callout>
 
@@ -65,6 +67,7 @@ Anyone with the direct link can still vote while public voting is on. Past votes
 | No voting switch or **Modify session** option | Open a template or a session you have permission to modify. Add-time access alone does not allow editing voting settings. |
 | No **Copy public voting link** option | Enable voting on the current active session and save. A template setting alone is not enough. |
 | The link is inactive | The session must be active. Ended or abandoned sessions cannot receive votes. |
+| A visitor cannot vote at all | They have to sign in first, or create a free account. Nobody can vote on their own session. |
 | A visitor cannot vote again | Wait until the next voting time shown on the page. |
 | Votes change too much time | Review both time units and the minimum and maximum duration. |
 | A Dashboard vote reports a Chaster sync error | Check both deadlines before retrying; Dashboard changes may remain. See [Voting with Chaster](/lockbox/chaster/voting). |
@@ -73,11 +76,11 @@ Anyone with the direct link can still vote while public voting is on. Past votes
 
 On the Lockbox page, **👍** counts votes to add time and **👎** counts votes to remove it. Counters appear when voting is enabled or a vote has been recorded.
 
-For individual votes, open **Session activity → View more**. Each entry shows the vote direction, voter, and time alongside other session events. Signed-in voters appear by username; visitors who are not signed in appear as **Anonymous**.
+For individual votes, open **Session activity → View more**. Each entry shows the vote direction, voter, and time alongside other session events. Voters appear by username.
 
 ## Optional voting limits and privacy
 
-- Repeat votes are limited by account and IP address. When both are detected, the stricter limit applies. Follow the next voting time shown on the page.
+- Each person can vote once every 24 hours on the same session. After a vote, the page shows how many hours are left until the next one.
 - The public link shows session details. Review its public view before sharing.
 
 ## Optional points and rewards
