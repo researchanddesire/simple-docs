@@ -5,40 +5,26 @@ description: "Your Deepthroat Trainer uses a strip of RGB LEDs to provide instan
 
 ## LED colors during training
 
-| Color | Meaning | Action |
-|-------|---------|--------|
-| **Green** | In the target zone | Hold this position — you're doing great |
-| **Yellow** | Ahead of target | Move deeper to reach the target zone |
-| **Red** | Behind target | You've gone too deep or lost position |
+| Color | Repetition | Endurance | Bounce | Freeform |
+|-------|------------|-----------|--------|----------|
+| **Green** | You're in the zone | You're deep enough | You're in the zone | You're fast enough |
+| **Red** | Go deeper | Go deeper | You've gone past the zone: wait for it | Go faster |
+| **Yellow** | You're too deep: pull back a little | — | The zone is ahead of you: catch up | — |
+| **Blue** | Go back to the start | Go down to the zone | — | — |
 
 <Callout type="idea" title={"Tip"}>
 
-Keep your focus on maintaining green. The LED provides faster feedback than reading the display, making it easier to stay in rhythm.
+Keep your eyes on the light rather than on the screen. It changes faster, so it's easier to stay in rhythm.
 
 </Callout>
 
-## Position states explained
+## What happens outside the zone
 
-The trainer continuously monitors your position and categorizes it into three states:
+Your [grade](/dtt/quick-start/checking-results#what-the-grade-means) is the share of the time that you spent in the zone. When you leave it:
 
-### In Window (Green)
-Your current position is within the target window defined by your training segment. This is where you want to be.
-
-- For **Repetition** and **Bounce** modes: You're matching the target movement pattern
-- For **Endurance** mode: You're holding at the correct depth
-- For **Freeform** mode: You're maintaining the target RPM range
-
-### Ahead (Yellow)
-You're shallower than the target position. The trainer is waiting for you to move deeper.
-
-- In paced modes, this often means you're moving faster than the target
-- Slow down and let the target catch up to your position
-
-### Behind (Red)
-You've moved past the target zone, typically too deep. 
-
-- In paced modes, this means you've moved ahead of the target timing
-- Pull back and re-sync with the target pattern
+- In **Repetition** and **Bounce**, the target slows down or stops until you're back.
+- In **Endurance**, the time you have to hold stops until you're back.
+- In **Freeform**, the time goes on.
 
 ## LED colors at other times
 
@@ -46,12 +32,12 @@ You've moved past the target zone, typically too deep.
 |---------|-------|---------|
 | Welcome/Idle | Blue | Device is ready and waiting |
 | Session Complete | Magenta | Training finished — well done! |
-| Failed Segment | Red | Segment failed (if Pass/Fail enabled) |
+| Missed grade | Red | Your grade was below the [minimum grade](/dtt/quick-start/templates#what-you-can-set-for-an-exercise) |
 | Grade Display | Green/Yellow/Red | Reflects your grade percentage |
 
 ## Grade screen colors
 
-After completing a segment, the LED color reflects your performance:
+After an exercise, the LED color reflects your grade:
 
 | Grade | LED Color |
 |-------|-----------|
@@ -68,13 +54,13 @@ A grade of exactly 69% shows green as a special case (Nice!).
 ## Using LED feedback effectively
 
 ### During Repetition Mode
-Watch for the LED to stay green throughout each rep. If it flickers to yellow or red, adjust your pace to better match the on-screen target.
+The LED should stay green while you go in. Then pull back quickly. It turns blue until you're back at the start.
 
 ### During Endurance Mode
-The LED should remain solid green while holding position. Any flicker indicates you're drifting out of the target zone.
+The LED should stay green while you hold the depth. If it turns red, you've come up too far.
 
 ### During Freeform Mode
-Green indicates you're maintaining the target RPM. Yellow or red means you need to adjust your pace.
+Green means that you're at your pace or faster. Red means that you're too slow.
 
 ### During Bounce Mode
 Since Bounce requires controlled movement in both directions, watch for the LED to stay green through both the insertion and withdrawal phases.
@@ -84,22 +70,21 @@ Since Bounce requires controlled movement in both directions, watch for the LED 
 <Callout type="info" title={"LED doesn't light up during training"}>
 
 - Check that the device is powered on and not in a menu screen
-- The LED only activates during active training segments
+- The LED only lights up in color during an exercise
 - Try power-cycling the device
 
 </Callout>
 
 <Callout type="info" title={"LED flickers rapidly between colors"}>
 
-You're moving near the boundary of the target zone. Try to settle into a more stable position well within the zone rather than at its edge.
+You're at the edge of the zone. Move a little further into it.
 
 </Callout>
 
 <Callout type="info" title={"LED stays one color regardless of movement"}>
 
-- Ensure calibration was completed correctly
 - The sensor may not be detecting movement — check toy positioning
-- Try recalibrating from the settings
+- Let the Trainer [measure your depth again](/dtt/technical/calibration#measure-your-depth-again)
 
 </Callout>
 

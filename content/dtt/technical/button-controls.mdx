@@ -28,7 +28,7 @@ Long-press during the welcome screen to enter Wi-Fi configuration mode. This is 
 
 <Callout type="info" title={"Note"}>
 
-The device screen may display "hold to launch settings page"—this refers specifically to Wi-Fi settings. There is no general settings menu on the device itself. Training configuration (templates, modes, toys) is managed through your [dashboard](https://dashboard.researchanddesire.com).
+The Trainer has no settings menu of its own. You choose your trainings and toys in the [dashboard](https://dashboard.researchanddesire.com).
 
 </Callout>
 
@@ -36,16 +36,17 @@ The device screen may display "hold to launch settings page"—this refers speci
 
 | Screen | Short Press | Long Press |
 |--------|-------------|------------|
-| **Fetch/Load Settings** | Continue when ready | Skip to training |
-| **Calibration Min** | Capture minimum position | — |
-| **Calibration Max** | Capture maximum position | — |
-| **Session Details** | Next screen | Skip to training |
-| **Toy Details** | Next screen | Skip to training |
-| **Segment Details** | Start the segment | Skip to training |
+| **You're offline** | Go on | Start right away |
+| **Put the tip in your mouth** | Measure this position | — |
+| **Go as deep as you can** | Measure this position | — |
+| **A measurement that didn't work** | Try again | Keep the former measurement, if there is one |
+| **SESSION** | Next screen | Start right away |
+| **TOY** | Next screen | Start right away |
+| **SEGMENT** | Start the exercise | Start right away |
 
 <Callout type="info" title={"Note"}>
 
-Long-press on detail screens lets you skip directly to training. Useful if you've already reviewed the session info.
+If you don't press the button, the Trainer goes through these screens again and again. It only starts by itself if the training is set to go on by itself.
 
 </Callout>
 
@@ -54,17 +55,17 @@ Long-press on detail screens lets you skip directly to training. Useful if you'v
 | Screen | Short Press | Long Press |
 |--------|-------------|------------|
 | **Countdown** | — | — |
-| **Active Training** | — | Skip segment (dev mode only) |
-| **Grade** | Continue to next segment | — |
+| **Active Training** | — | — |
+| **Grade** | Go on to the next exercise | — |
 
 During active training, the button is generally inactive to prevent accidental interruptions.
 
-### Pass/Fail Screens
+### After a miss
 
 | Screen | Short Press | Long Press |
 |--------|-------------|------------|
-| **Failed** | Retry the segment | — |
-| **Three Strikes** | Restart session | — |
+| **Attempt 1/3** | Try the exercise again | — |
+| **YOU FAIL** | Start the training over | — |
 
 ### Session Complete
 
@@ -72,19 +73,9 @@ During active training, the button is generally inactive to prevent accidental i
 |--------|-------------|------------|
 | **Final Page** | Start a new session | — |
 
-## Hands-Free Mode
+## Train without the button
 
-When Hands-Free Mode is enabled in your template (Ultra subscription), many screens advance automatically without button presses:
-
-- Detail screens timeout and advance automatically
-- Segments progress without manual confirmation
-- Grade screens advance after the timeout period
-
-<Callout type="info" title={"Info"}>
-
-Hands-Free Mode is ideal for longer sessions where you don't want to interrupt training to press buttons.
-
-</Callout>
+If you want your hands free, open the training in the dashboard, then **More options**, and turn on **Go on by itself**. Every screen then moves on after a few seconds, and the next exercise starts without a press.
 
 ## Wi-Fi Setup Mode
 
@@ -96,12 +87,9 @@ In Wi-Fi setup mode:
 | Action | Result |
 |--------|--------|
 | **Short Press** | Restart device (exits Wi-Fi setup) |
-| **Timeout (400s)** | Auto-restart device |
+| **After about five minutes** | The setup closes. Turn the Trainer off and on again to open it once more. |
 
 ## Special behaviors
-
-### Charging restriction
-In production firmware, the device won't start a training session while charging. Unplug the charger to begin training.
 
 ### Button disabled states
 The button is intentionally disabled during:
