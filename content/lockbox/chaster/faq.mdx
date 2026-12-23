@@ -17,7 +17,22 @@ A ready message or running timer does not prove that the drawer has locked or op
 
 ### When does the Lockbox lock?
 
-**Start the lock** sends the session to the box. Follow any device prompts and confirm that the intended drawer has locked. A delay is possible; no fixed response time is verified. Follow [Setup](/lockbox/chaster/setup) before using keys.
+When you accept the lock on it. After **Start the lock** in Chaster, your Lockbox shows **New Lock Session**. Put the key inside, close the drawer, and choose **Accept**. Nothing is locked before that, and the time in Chaster stands still.
+
+Without an answer, the box cancels the lock after 5 minutes. Follow [Setup](/lockbox/chaster/setup) before using keys.
+
+### Why is my lock from Chaster not on my Lockbox?
+
+It usually takes a moment. If nothing happens, look for the reason here. **Pull from Chaster** is in Dashboard under **Settings → Integrations**.
+
+| Reason | What to do |
+| --- | --- |
+| Your Lockbox is asleep or offline | Press a button to wake it, and check its Wi-Fi. The lock waits for it. |
+| Another lock is on your Lockbox | Nothing. The new lock waits, and your Lockbox offers it to you once the other one has ended. |
+| The timer of the lock is hidden | Your Lockbox has to know when the lock ends. Create the lock with a visible timer. Or ask the keyholder to show the timer, then select **Pull from Chaster**. After you have accepted the lock, the timer can be hidden again. |
+| There is more than one Lockbox in your account | Select **Pull from Chaster**. The lock goes to the Lockbox that was online last. |
+| You declined the lock, or didn't answer within 5 minutes | A lock that you had just created has ended in Chaster too, so create a new one. A lock that was already running goes on there: select **Pull from Chaster** to get it again. |
+| You used Emergency Unlock on your Lockbox | It takes no new lock for 24 hours. |
 
 ### Does the ready confirmation mean my Lockbox is physically locked?
 
@@ -33,9 +48,13 @@ Check Chaster's freeze status. A keyholder or extension can pause the countdown.
 
 ### How do I take a temporary opening or hygiene break?
 
-Configure **Temporary opening** in Chaster, then start an opening there. If it is keyholder-only, ask your keyholder to start it. Follow the device prompts while the opening has time remaining.
+The lock needs Chaster's [Hygiene opening](https://docs.chaster.app/extensions/hygiene-opening/) extension. Then you can start a break in three places:
 
-The cooldown can block the first opening too. A device control alone does not start a Chaster opening.
+- in Chaster
+- in Dashboard: open the menu next to the button on the card of your Lockbox and select **Take a break**
+- on your Lockbox: press Enter and choose **Take A Break**
+
+Chaster decides each time. If it allows the break, the box opens. If not, the box stays locked and says why, for example because only your keyholder may start one. The cooldown can block the first opening too.
 
 ### Why is the Lockbox waiting after I end a break in Chaster?
 
@@ -108,7 +127,7 @@ Pair the box to the R+D account linked to Chaster. Follow the [pairing guide](/l
 
 ### Which Lockbox is used if I own more than one?
 
-Chaster setup has no box picker. Run an empty-box test to identify which box receives the session before storing keys. Choosing a Chaster lock in Pull does not select a physical box.
+None by itself, because Chaster can't tell which one you want. Restart the Lockbox you want to use, so that it is the last one online: on the box, open **Settings** and choose **Restart Device**. Then open **Settings → Integrations** in Dashboard and select **Pull from Chaster**. Run an empty-box test before storing keys.
 
 ### Why can I not create another Chaster lock after unlocking?
 
@@ -128,11 +147,11 @@ Do not rely on an outage to release them. Read the [emergency unlock guide](/loc
 
 ### What if Wi-Fi or Chaster is unavailable?
 
-Restore connectivity, wake the Lockbox, follow its prompts, and check both platforms and the drawer. Dashboard may show a session before the device catches up.
+Your Lockbox stays locked, even when the time is up, because it has to ask Chaster first. The box then says **Can't Reach Chaster**. Restore the connection, wake the Lockbox, and choose **Unlock now** on it again.
 
 ### What happens to Chaster after a software emergency unlock?
 
-Once the server receives the device event, it marks the Dashboard session abandoned and attempts to archive the Chaster lock. Check Chaster afterward: failed sync can leave it running. A hardware emergency opening is not reported automatically.
+Once the server receives the device event, it marks the Dashboard session abandoned and attempts to archive the Chaster lock. Check Chaster afterward: failed sync can leave it running. Your Lockbox takes no new lock for 24 hours, not even from Chaster. A hardware emergency opening is not reported automatically.
 
 ## Optional account permissions
 
