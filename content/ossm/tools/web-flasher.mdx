@@ -1,20 +1,26 @@
 ---
-title: "OSSM Web Flasher"
-description: "Install the current stable OSSM firmware over USB or recover a control board that support has asked you to reflash."
+title: "Repair Your OSSM with a USB Cable"
+description: "Install the software of your OSSM again from a computer, for when it doesn't start or doesn't update over Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Use this tool to install or recover OSSM firmware directly from a desktop browser over USB.
+This tool, also called the web flasher, installs the software of your OSSM again. Use it when the OSSM doesn't start any more, when it doesn't update over Wi-Fi, or when our support asks you to.
 
-<Callout type="warn" title="Flash only when instructed by support">
+<Callout type="warn" title="Make the OSSM safe first">
 
-Use Chrome or Edge, a data-capable USB cable, and stable power. Stop the OSSM and disconnect its motor power before connecting USB.
+Stop the OSSM, take the toy off and move away from it. Then unplug its power supply, and leave it unplugged for as long as the USB cable is connected.
 
 </Callout>
 
-Flashing replaces the installed firmware and may require Wi-Fi or device settings to be entered again. Read [Flash or recover OSSM firmware](/ossm/tools) for preparation, success checks, and failure recovery before continuing.
+You need a computer with Chrome or Edge, and a USB cable that carries data. Many cables only charge. It doesn't work in Safari or Firefox, or on a phone.
 
-After you choose the USB device, the flasher measures its flash capacity and automatically selects the approved **4 MB (V1)** or **16 MB (V2)** firmware for your chosen channel. V1 omits Bluetooth to fit in 4 MB. If the capacity cannot be detected or a matching installer is unavailable, flashing stops before any firmware is written.
+Your OSSM keeps its Wi-Fi and its settings, and it stays in your account. You don't have to sign in here.
 
 <DeviceFlasher device="ossm" />
+
+Afterwards, [check your OSSM](/ossm/tools#verify-success) before you use it again.
+
+## If it doesn't work
+
+The tool tells you what usually helps. If that doesn't help either, write to [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Send us the message that the tool shows, and tell us which computer and which browser you use.

@@ -1,34 +1,37 @@
 ---
 title: "Public Voting"
-description: "Let visitors add or remove time from an active session using vote sizes and limits you choose."
+description: "Let other people add or take away time while your lock is running, within the limits you choose."
 ---
 
-Share a voting link so visitors can add or remove time from an active session.
+Give people a link, and they can vote for more or less time on your lock. You choose how much a vote counts.
 
 ## Enable and share
 
-1. On the Lockbox page, open the current session's actions menu and select **Modify session**. To configure a future session, edit or create a Lockbox template instead.
-2. Turn on **Enable public voting on lock duration**.
-3. Select the settings button beside the switch and review the settings below.
-4. Save. For an active session, return to its actions menu and select **Copy public voting link**.
-5. Share the link with your visitors.
+The quickest way is when you [start a lock](/lockbox/quick-start/start-a-lock):
 
-| Setting | Effect |
+1. Open **More options** and turn on **Let others vote on the time**. One vote then adds or takes away an hour.
+2. Start the lock and accept it on the Lockbox.
+3. On the card of the Lockbox, select **More**, then **Copy the voting link**.
+4. Give the link to the people who may vote.
+
+To vote, people need an account in the dashboard. It's free, and the page behind the link helps them create one.
+
+To choose the limits yourself, make a [saved lock](/lockbox/quick-start/start-a-lock#save-a-lock-you-use-often). Under **Rules**, open **Votes from others** and turn on **Let others vote on the time**. Then you can set:
+
+| Setting | What it does |
 | --- | --- |
-| **Increase Time Unit** | Time added by one upvote. |
-| **Decrease Time Unit** | Time removed by one downvote. |
-| **Minimum / Maximum Lock Duration** | Limits how far votes can change the session's duration. Without limits, votes can continue adding or removing time. |
-| **Show in Public Links** | Adds the session to the public directory. Leaving it off does not block the direct link. |
+| **Show it to other members** | Every member finds the lock under **Vote on locks** and on your profile. Turned off, only your partners and the people with the link find it. |
+| **A vote for more time adds** | How much time one vote adds, at least 15 minutes. |
+| **A vote for less time takes away** | How much time one vote takes away, at least 15 minutes. |
+| **Votes can't make the lock longer than** | Counted from the start of the lock. With **No limit**, votes can go on adding time. |
+| **Votes can't make the lock shorter than** | Counted from the start of the lock. With **No limit**, votes can go on taking time away. |
+| **Note for voters** | A few words that people read before they vote. You can leave it empty. |
 
-<Callout type="warning" title="Check vote sizes before sharing">
+Does your lock also take **Time off for training**? Then people can spend their own points to make it shorter, within the same limits.
 
-Votes change the session deadline. Each time unit must be at least **15 minutes** in the current form.
+<Callout type="info" title="Changing a lock that is running">
 
-</Callout>
-
-<Callout type="info" title="Session settings and templates are separate">
-
-Changing a template does not change the current session. **Modify session** is available to an R+D session keyholder, or for a test or pending session. A normal active-session wearer may only have add-time controls.
+Changing a saved lock doesn't change a lock that is already running. For that, select **More** on the card of the Lockbox, then **Rules of this lock**. Only the keyholder can do this, or you on a practice lock.
 
 </Callout>
 
@@ -40,21 +43,21 @@ New Chaster-created sessions start with Dashboard voting off; existing sessions 
 
 ## Turn voting off or hide the listing
 
-With full session-editing access, open **Modify session**, change the relevant switch, and save.
+Select **More** on the card of the Lockbox, then **Rules of this lock**. Open **Votes from others**, change the switch and save.
 
 <Mermaid chart={`
 flowchart TD
     A["What do you want to change?"] --> B["Remove the directory listing"]
     A --> C["Turn off public voting"]
-    B --> D["Turn off Show in Public Links"]
+    B --> D["Turn off Show it<br/>to other members"]
     D --> E["Direct-link voting remains available"]
-    C --> F["Turn off Enable public voting<br/>on lock duration"]
+    C --> F["Turn off Let others vote<br/>on the time"]
     F --> G["Ordinary public access is restricted"]
 `} />
 
 <Callout type="warning" title="Hiding is not disabling">
 
-Anyone with the direct link can still vote while public voting is on. Past votes stay in your activity history after voting is turned off. Chaster Share links is configured separately.
+Anyone with the direct link can still vote while public voting is on. Past votes stay in the lock's history after voting is turned off. Chaster Share links is configured separately.
 
 </Callout>
 
@@ -62,24 +65,30 @@ Anyone with the direct link can still vote while public voting is on. Past votes
 
 | Problem | What to check |
 | --- | --- |
-| No voting switch or **Modify session** option | Open a template or a session you have permission to modify. Add-time access alone does not allow editing voting settings. |
-| No **Copy public voting link** option | Enable voting on the current active session and save. A template setting alone is not enough. |
-| The link is inactive | The session must be active. Ended or abandoned sessions cannot receive votes. |
-| A visitor cannot vote again | Wait until the next voting time shown on the page. |
-| Votes change too much time | Review both time units and the minimum and maximum duration. |
+| There is no **Rules of this lock** under **More** | Only the keyholder can change a running lock, or you on a practice lock. For your next lock, change the saved lock before you start it. |
+| There is no **Copy the voting link** | Voting is off for the lock that is running. A saved lock counts only for the locks you start from it afterwards. |
+| The link is inactive | The lock must be running. Locks that have ended take no votes. |
+| Somebody can't vote at all | They have to sign in first, or create a free account. Nobody can vote on their own lock. |
+| Somebody can't vote again | Wait until the time that the page shows. |
+| A vote can't take time away | At least 15 minutes always stay on the lock, and a vote can't end it before a break is over. Or the lock has reached the limit you set. |
+| Votes change too much time | Look at how much one vote adds or takes away, and at the two limits below that. |
 | A Dashboard vote reports a Chaster sync error | Check both deadlines before retrying; Dashboard changes may remain. See [Voting with Chaster](/lockbox/chaster/voting). |
 
-## Optional vote activity
+## See who voted
 
-On the Lockbox page, **👍** counts votes to add time and **👎** counts votes to remove it. Counters appear when voting is enabled or a vote has been recorded.
+While the lock is running, the page of the Lockbox counts the votes under **Rules of this lock**: how many were for more time, and how many for less.
 
-For individual votes, open **Session activity → View more**. Each entry shows the vote direction, voter, and time alongside other session events. Signed-in voters appear by username; visitors who are not signed in appear as **Anonymous**.
+Every vote is also listed under **What happened** on that page, and later under **Lockbox** → **History**. You see when it came in, and the username of the voter.
 
 ## Optional voting limits and privacy
 
-- Repeat votes are limited by account and IP address. When both are detected, the stricter limit applies. Follow the next voting time shown on the page.
+- Everybody can vote once a day on the same lock. After a vote, the page shows when the next one is possible.
 - The public link shows session details. Review its public view before sharing.
 
-## Optional points and rewards
+## Vote on other people's locks
 
-Session owners and voters earn points from public voting. Point values decrease as more votes are cast throughout the day.
+Open **Lockbox** → **More** → **Vote on locks** to see the locks that members show to others. Without a Lockbox of your own, select **Leaderboard** on **Home**, then **Vote on locks**. You can vote on each lock once a day.
+
+Votes bring points, for you and for the person who wears the lock. The more votes there are on a day, the fewer points each one brings.
+
+If the lock also takes time off for training, its page has **Give points to this lock**. Choose how many of your points you want to spend, and the page says how much time they take off. At least 15 minutes always stay on the lock.

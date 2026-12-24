@@ -1,31 +1,26 @@
 ---
-title: "RADR-webflasher"
-description: "Installeer de huidige stabiele RADR-firmware via USB of herstel een afstandsbediening waarvan de ondersteuning u heeft gevraagd deze opnieuw te flashen."
+title: "Draadloze afstandsbediening repareren met een USB-kabel"
+description: "Installeer de software van uw draadloze afstandsbediening (RADR) opnieuw vanaf een computer, als hij niet start of niet via wifi wordt bijgewerkt."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Gebruik deze tool om RADR-firmware rechtstreeks vanuit een desktopbrowser via USB-C te installeren of te herstellen.
+Met deze tool, ook wel web flasher genoemd, installeert u de software van uw draadloze afstandsbediening (RADR) opnieuw. Gebruik hem als de afstandsbediening niet meer start, als hij niet via wifi wordt bijgewerkt of als onze support u erom vraagt.
 
-<Callout type="info" title="Gebruik Chrome of Edge op een desktopcomputer">
+Stop eerst het apparaat dat u met de afstandsbediening bedient, en zet het uit.
 
-Web Serial is niet beschikbaar in Safari, Firefox of mobiele browsers. Gebruik een data-compatibele USB-C-kabel en sluit elke andere app via de seriële poort.
+U hebt een computer met Chrome of Edge nodig, en een USB-C-kabel die ook gegevens doorgeeft. Veel kabels laden alleen op. Het werkt niet in Safari of Firefox, en ook niet op een telefoon.
 
-</Callout>
-
-## Voordat u verbinding maakt
-
-1. Stop en koppel elk bestuurd apparaat los.
-2. Noteer de huidige firmwareversie en instellingen als RADR nog steeds kan starten.
-3. Gebruik een USB-datakabel, geen oplaadkabel, en sluit indien mogelijk rechtstreeks aan op de computer.
-4. Houd het browsertabblad geopend en de kabel aangesloten totdat het hulpprogramma voltooiing meldt.
-
-Knipperen kan de apparaatfirmware vervangen en kan instellingen resetten. De versie die door de tool wordt weergegeven, is gezaghebbend voor die bewerking; deze pagina bevat geen harde code voor een huidige versie.
+De afstandsbediening houdt zijn wifi en zijn instellingen. U hoeft hier niet in te loggen.
 
 <DeviceFlasher device="radr" />
 
-## Verifiëren of herstellen
+## Na de installatie
 
-Na een geslaagde flits schakelt u de RADR uit en weer in, bevestigt u de opstartversie en controleert u de menu's voordat u een apparaat opnieuw aansluit. Sluit onbelast opnieuw aan en test de laagste output en Stop.
+De afstandsbediening start vanzelf opnieuw op en zoekt naar apparaten. Zijn versie toont hij niet. Is hij verbonden met wifi, dan staat er bij **Settings > Update Device** de melding **Up to Date** als u de nieuwste versie hebt.
 
-Als er geen serieel apparaat verschijnt, sluit u andere seriële tools, sluit u de kabel opnieuw aan, probeert u een andere datakabel of USB-poort en opent u Chrome of Edge opnieuw. Als het knipperen herhaaldelijk mislukt, stop dan met opnieuw proberen en stuur de browser, het besturingssysteem, de geselecteerde versie en het laatste toolbericht naar [support](https://www.researchanddesire.com/pages/contact-us).
+Verbind daarna uw OSSM of toy weer. Begin zonder opzetstuk op de laagste stand en controleer of u het apparaat kunt stoppen.
+
+## Als het niet lukt
+
+De tool zegt wat meestal helpt. Helpt dat ook niet, schrijf dan naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Stuur ons de melding die de tool toont en vertel ons welke computer en welke browser u gebruikt.

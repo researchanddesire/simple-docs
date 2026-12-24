@@ -5,7 +5,7 @@ description: "E-Lock 2: Could Not Unlock"
 
 ## What's happening?
 
-Your Chastity Lockbox is attempting to unlock but cannot confirm that the lock has fully disengaged. This error can occur when you:
+Your Chastity Lockbox tried to open but can't confirm that its paddle has moved out of the way. This error can occur when you:
 
 - End a lock session
 - Complete a timed lock session
@@ -14,27 +14,33 @@ Your Chastity Lockbox is attempting to unlock but cannot confirm that the lock h
 
 ## Understanding the issue
 
-The device uses three sensors (called TMRs) to verify the locking paddle's position. When all three sensors detect the paddle in the unlocked position, the device confirms it's open and accessible. 
+The Lockbox has three sensors that see where the locking paddle is. This error appears when at least two of them still see it in the locked position after the motor has moved. Either the paddle didn't move far enough, or the sensors can't see it properly.
 
-This error means one or more sensors isn't detecting the unlocked position correctly. When it appears, the Lockbox keeps the paddle in the locked position, so your key stays secured until the unlock succeeds.
+The Lockbox then moves the paddle back to the locked position, so your key stays secured until the box really opens.
 
 ## How to fix this
 
-### Step 1: Check the locking paddle
+### Step 1: Connect the Lockbox to power
 
-  Inspect the locking paddle for any obstructions. Gently move the paddle back and forth to ensure it moves freely and isn't stuck.
+  Plug in the charging cable. With a low battery, the motor can be too weak to open the box.
 
-### Step 2: Reseat the lid
+### Step 2: Try to open it again
 
-  The device uses two sensors to detect lid placement. Remove the lid completely, then place it back on the device, ensuring it's properly seated and aligned.
+  Press the right button (**Retry**) and wait until the Lockbox has started again. What comes next depends on its screen:
 
-### Step 3: Verify power levels
+  - **Ready to unlock**: Choose **Unlock now**.
+  - **The normal menu, but the box is still closed**: Start a short lock on the Lockbox itself. Select **Lock**, set 30 seconds and confirm. When the time is up, the Lockbox opens by itself.
+  - **E-LOCK-20**, after an Emergency Unlock: The Lockbox has tried to open once more while it was starting. Check whether the box is open now. If it isn't, see what to do in an urgent case at the end of this page.
 
-  Ensure your device has sufficient battery power or is properly connected to a power source. Low power can affect the unlocking mechanism's performance.
+  The left button (**Calibrate**) rarely helps here. Use it only if our support team asks you to.
 
-### Step 4: Attempt to unlock again
+### Step 3: Check the paddle while the box is open
 
-  After completing the steps above, try unlocking the device once more.
+  Take your key out first. Then look for anything that blocks the locking paddle, and gently move it back and forth to make sure that it moves freely and isn't stuck.
+
+### Step 4: Test it without your key
+
+  Start a lock of 30 seconds and leave your key outside. If the Lockbox opens properly afterwards, you can use it again.
 
 ### Step 5: Contact support if the issue persists
 

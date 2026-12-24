@@ -1,20 +1,26 @@
 ---
-title: "OSSM Webflitser"
-description: "Installeer de huidige stabiele OSSM-firmware via USB of herstel een besturingskaart waarvan de ondersteuning u heeft gevraagd om te reflashen."
+title: "OSSM repareren met een USB-kabel"
+description: "Installeer de software van uw OSSM opnieuw vanaf een computer, als hij niet start of niet via wifi wordt bijgewerkt."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Gebruik deze tool om OSSM-firmware rechtstreeks vanuit een desktopbrowser via USB te installeren of te herstellen.
+Met deze tool, ook wel web flasher genoemd, installeert u de software van uw OSSM opnieuw. Gebruik hem als de OSSM niet meer start, als hij niet via wifi wordt bijgewerkt of als onze support u erom vraagt.
 
-<Callout type="warn" title="Flits alleen als dit door de ondersteuning wordt aangegeven">
+<Callout type="warn" title="Maak de OSSM eerst veilig">
 
-Gebruik Chrome of Edge, een data-compatibele USB-kabel en stabiele voeding. Stop de OSSM en koppel de motorvoeding los voordat u USB aansluit.
+Stop de OSSM, haal de toy eraf en ga bij hem vandaan. Koppel dan zijn voeding los, en sluit die niet weer aan zolang de USB-kabel is aangesloten.
 
 </Callout>
 
-Knipperen vervangt de geïnstalleerde firmware en vereist mogelijk dat Wi-Fi of apparaatinstellingen opnieuw worden ingevoerd. Lees [Flash or recover OSSM firmware](/ossm/tools) voor voorbereiding, succescontroles en herstel van fouten voordat u doorgaat.
+U hebt een computer met Chrome of Edge nodig, en een USB-kabel die ook gegevens doorgeeft. Veel kabels laden alleen op. Het werkt niet in Safari of Firefox, en ook niet op een telefoon.
 
-Na het kiezen van het USB-apparaat meet de flasher de capaciteit van het flashgeheugen en kiest automatisch de goedgekeurde firmware voor **4 MB (V1)** of **16 MB (V2)** in het gekozen kanaal. V1 laat Bluetooth weg zodat de firmware in 4 MB past. Als de capaciteit niet kan worden gedetecteerd of er geen passend installatiepakket beschikbaar is, stopt het proces voordat firmware wordt geschreven.
+Uw OSSM houdt zijn wifi en zijn instellingen, en hij blijft in uw account. U hoeft hier niet in te loggen.
 
 <DeviceFlasher device="ossm" />
+
+[Controleer de OSSM daarna](/ossm/tools#verify-success) voordat u hem weer gebruikt.
+
+## Als het niet lukt
+
+De tool zegt wat meestal helpt. Helpt dat ook niet, schrijf dan naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Stuur ons de melding die de tool toont en vertel ons welke computer en welke browser u gebruikt.

@@ -1,32 +1,32 @@
 ---
-title: "DTT Webflitser"
-description: "Installeer of herstel stabiele Deep Throat Trainer-firmware via USB met een ondersteunde desktopbrowser."
+title: "Trainer repareren met een USB-kabel"
+description: "Installeer de software van uw Deep Throat Trainer opnieuw vanaf een computer, als hij niet start of niet via wifi wordt bijgewerkt."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Gebruik deze tool om Deep Throat Trainer-firmware rechtstreeks vanuit een desktopbrowser via USB te installeren of te herstellen. Beëindig de fysieke sessie en stel het speelgoed buiten gebruik voordat u de Trainer aansluit.
+Met deze tool, ook wel web flasher genoemd, installeert u de software van uw Trainer opnieuw. Gebruik hem als de Trainer niet meer start, als hij niet via wifi wordt bijgewerkt of als onze support u erom vraagt.
 
-<Callout type="info" title="Gebruik Chrome of Edge op een desktopcomputer">
+<Callout type="info" title="Dit hebt u nodig">
 
-Sluit de Trainer aan met een data-compatibele USB-kabel. Web Serial is niet beschikbaar in Safari, Firefox of mobiele browsers. Trainers die vóór 1 juli 2025 zijn aangeschaft, ondersteunen het knipperen van USB niet.
+- Een computer met Chrome of Edge. Het werkt niet in Safari of Firefox, en ook niet op een telefoon.
+- Een USB-C-kabel die ook gegevens doorgeeft. Veel kabels laden alleen op.
+- Een Trainer die op of na 1 juli 2025 is gekocht. Oudere kunt u zo niet repareren. [Schrijf ons](https://www.researchanddesire.com/pages/contact-us) in dat geval.
 
 </Callout>
 
-## Voordat je gaat knipperen
-
-- Gebruik Chrome of Edge op een desktopcomputer.
-- Gebruik een USB-C-kabel die geschikt is voor data; een alleen-oplaadkabel kan niet flitsen.
-- Selecteer **Productie (stabiel)** tenzij ondersteuning u een exacte ontwikkelingstak en commit geeft.
-- Laat alle opties voor **Wis apparaat** uitgeschakeld. De huidige dashboardflitser dwingt opzettelijk DTT-installaties af om de koppeling op het apparaat, Wi-Fi, kalibratie en opgeslagen instellingen te behouden.
-- Houd de computer wakker en de kabel aangesloten tot voltooiing.
-
-## Verifieer en herstel
-
-Na een succesvolle installatie koppelt u USB los, start u de Trainer opnieuw op en laat u de preflight voltooien. Bevestig koppeling, Wi-Fi, speelgoed, kalibratie en actieve sjabloon vóór een fysieke sessie.
-
-Als de browser het seriële apparaat niet kan vinden, probeer dan een andere datakabel of USB poort. Als de installatie herhaaldelijk mislukt of de Trainer niet meer opstart, stop dan en stuur een e-mail naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) met de aankoopdatum van de hardware, browser, besturingssysteem, geselecteerd kanaal en installatiebericht.
-
-Na het kiezen van het USB-apparaat meet de flasher de capaciteit van het flashgeheugen en kiest automatisch de goedgekeurde firmware voor **4 MB (V1)** of **16 MB (V2)** in het gekozen kanaal. Als de capaciteit niet kan worden gedetecteerd of er geen passend installatiepakket beschikbaar is, stopt het proces voordat firmware wordt geschreven.
+Stop eerst uw sessie en haal de toy eraf. Uw Trainer houdt zijn Trainer ID, zijn wifi, zijn kalibratie en zijn instellingen, en hij blijft in uw account. U hoeft hier niet in te loggen.
 
 <DeviceFlasher device="dtt" />
+
+## Na de installatie
+
+De Trainer start vanzelf opnieuw op en u kunt de kabel loskoppelen. Controleer voordat u weer traint of hij uw training en uw toy toont.
+
+## Als het niet lukt
+
+De tool zegt wat meestal helpt. Helpt dat ook niet, schrijf dan naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) en vertel ons:
+
+- welke melding de tool toont
+- wanneer u uw Trainer hebt gekocht
+- welke computer en welke browser u gebruikt

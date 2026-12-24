@@ -6,7 +6,7 @@ description: "Your Deepthroat Trainer moves through various screens during opera
 ## Startup screens
 
 ### Welcome Screen
-- Displays your **Trainer ID** (5-character alphanumeric code)
+- Displays your **Trainer ID** (five or six letters and numbers)
 - Shows Wi-Fi connection status
 - Advances on its own after a short pause
 
@@ -24,13 +24,14 @@ After the welcome screen, the device runs system checks and shows "Getting ready
 
 ## Wi-Fi Setup Screen
 Shown when entering Wi-Fi configuration mode (long press during the welcome screen):
-- Displays a QR code for easy connection
-- Shows "Connect to 'Trainer Setup'"
+- Displays a QR code that connects your phone to the network **Trainer Setup**
+- Shows the password of this network next to it
+- Says **Setup closed** when the Trainer has joined your network, or after about five minutes. Press the button to restart it
 
 ## Pairing Screen
 
 If your device isn't paired to a dashboard account:
-- Displays a QR code linking to dashboard settings
+- Displays your Trainer ID next to a QR code that opens the dashboard
 - Shows "Pair me for more settings and fun!"
 - Press the button to skip and continue offline
 
@@ -55,24 +56,25 @@ Do not power off the device during an update. Wait for it to complete and restar
 |--------|---------------|
 | **Preflight** | "Getting ready..." — checks connectivity and settings |
 | **Fetch Settings** | "I'm getting your settings from the dashboard." |
-| **Load Settings** | "You're offline, your grades may not be saved." (offline mode) |
+| **Offline** | "You're offline. Using your last session - grades won't save until you reconnect." The Trainer keeps your results and sends them later. |
+| **No answer** | "Couldn't refresh settings. Using your last session." |
 
 ### Calibration
 
 | Screen | What it means |
 |--------|---------------|
-| **Calibration Min** | Capture your minimum (closest) position — press the button when ready |
-| **Calibration Max** | Capture your maximum (rest) position — press the button when ready |
+| **Tip** | "Put the tip in your mouth and press the button" |
+| **Depth** | "Go as deep as you can and press the button" |
 
 <Callout type="info" title={"Note"}>
 
-Hold steady while pressing the button so the device can capture an accurate reading.
+Hold still while you press the button. See [Calibration](/dtt/technical/calibration).
 
 </Callout>
 
 ### Session details
 
-Before training begins, you'll see information screens for the **Session**, the **Toy**, and the current **Segment**. In Hands-Free Mode (Ultra) these advance automatically; otherwise, press the button to continue.
+Before an exercise begins, the screen shows the training (**SESSION**), your toy (**TOY**) and the exercise (**SEGMENT**). Press the button to go on, or hold it to start right away. If the training is set to [go on by itself](/dtt/quick-start/templates#what-you-can-set-for-every-exercise), it starts without a press.
 
 ### Training
 
@@ -82,30 +84,33 @@ Before training begins, you'll see information screens for the **Session**, the 
 | **Active Training** | Real-time display showing position, target, and progress |
 | **Grade** | Your score and performance feedback |
 
-### Pass/Fail (if enabled)
+### After a miss
+
+If the exercise asks for a [minimum grade](/dtt/quick-start/templates#what-you-can-set-for-an-exercise):
 
 | Screen | What it means |
 |--------|---------------|
-| **Failed** | Shows "Failed" with attempt count (e.g., "Attempt 1/3") — press to retry |
-| **Three Strikes** | "YOU FAIL - 3 failed attempts" — the session restarts |
+| **Miss** | Your grade and "Attempt 1/3". Press the button to try again. |
+| **Third miss** | "YOU FAIL" and "3 failed attempts". The training starts over from the beginning. |
 
 ### Session complete
 
-When you finish, the **Final Page** shows "Well done! You finished the session." and the LED turns magenta to celebrate.
+When you finish, the screen says "Session Complete!" with the words that were chosen for the end, and the light turns magenta.
 
 ## Error screens
 
 | Error | What you'll see |
 |-------|-----------------|
 | **E-DTT-1** | "No internet. Check firewall and router." |
-| **Segment Error** | "ERROR" header with a reset option |
 
 See the <a href="/dtt/technical/error-codes">Error Codes</a> guide for what each message means and how to resolve it.
 
 ## Related guides
+
 **[Button Controls](/dtt/technical/button-controls)**
 
 Complete guide to button interactions.
+
 **[Error Codes](/dtt/technical/error-codes)**
 
 Troubleshoot error messages.

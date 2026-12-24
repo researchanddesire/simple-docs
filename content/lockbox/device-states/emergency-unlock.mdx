@@ -38,11 +38,11 @@ Using Emergency Unlock triggers important consequences:
 
 1. **Immediate session end** — Your current lock session ends right away.
 2. **Partner notification** — If you have a Keyholder or partners linked to your account, they receive an alert via email and the dashboard.
-3. **24‑hour cooldown** — After an emergency unlock, the Lockbox cannot start a new lock for 24 hours. You may see "Emergency Mode" during this period. After the cooldown ends, locking becomes available again.
+3. **24‑hour cooldown** — After an emergency unlock, no new lock can start for 24 hours, neither on the Lockbox nor in the dashboard. The Lockbox shows [E-LOCK-20](/lockbox/errors/e-lock-20) during this time. After that, you can lock again.
 
 <Callout type="info" title={"Info"}>
 
-Activity related to Emergency Unlock appears in your device's activity history in the dashboard.
+The history of your Lockbox in the dashboard shows that the lock ended with Emergency Unlock.
 
 </Callout>
 
@@ -60,57 +60,29 @@ Consider these checks before proceeding:
 - Try contacting your Keyholder directly for a temporary break
 - Remember you may be asked to explain your reasons afterward
 
-## Disable Emergency Unlock (optional)
+## Turn Emergency Unlock off (optional)
 
-If you find Emergency Unlock too tempting, you can disable it from your dashboard so it cannot be used under any circumstances.
+If you find Emergency Unlock too tempting, you can turn it off in your dashboard for the locks you choose.
 
 <Callout type="warning" title={"Warning"}>
 
-When Emergency Unlock is disabled, the only way to access the device without your Keyholder is to physically break the backplate. Consider this carefully.
+When Emergency Unlock is off, the only way to get your key before the time is up without your Keyholder is to physically break the backplate. Consider this carefully.
 
 </Callout>
 
-### What to know
+You set this in a [saved lock](/lockbox/quick-start/start-a-lock#save-a-lock-you-use-often), before the lock starts:
 
-- You can change this setting only while the device is unlocked
-- Once disabled, Emergency Unlock cannot be used
-- The only way to unlock will be through your Keyholder
+1. Open **Lockbox** → **Saved locks** in the menu. Select **New saved lock**, or **Edit** next to one you have.
+2. Under **Rules**, open **Emergency Unlock** and turn off **Allow Emergency Unlock**. Then save.
+3. Select **Start** next to the saved lock.
 
-### How to disable it
-
-### Step 4: Open your dashboard
-
-Sign in and go to your Lockbox dashboard.
-
-### Step 5: Open the session settings
-
-Navigate to your current lock session settings.
-
-### Step 6: Locate Emergency Unlock
-
-Find the **Emergency Unlock** section.
-
-### Step 7: Toggle to disable
-
-Toggle **Disable Emergency Unlock** and confirm.
-
-<Callout type="success" title={"Success"}>
-
-Verify the toggle remains enabled after refresh.
-
-</Callout>
-
-<Callout type="info" title={"Note"}>
-
-Disabling adds commitment and security, but it also means you cannot access the device in a real emergency without your Keyholder's help.
-
-</Callout>
+It counts for every lock you start from this saved lock. Once such a lock is running, you can't turn Emergency Unlock back on yourself. Only your Keyholder can, under **Rules of this lock**.
 
 ## If the software menu isn't available
 
 <Callout type="info" title={"Emergency Unlock is disabled or blocked"}>
 
-If your Keyholder or lock template disabled Emergency Unlock, the software option won't appear. As a last resort, you can perform a hardware emergency unlock by breaking the backplate. See <a href="/lockbox/support/emergency-backplate">Emergency Unlock: Break the Backplate</a>.
+If Emergency Unlock is off for this lock, the option won't appear. As a last resort, you can perform a hardware emergency unlock by breaking the backplate. See <a href="/lockbox/support/emergency-backplate">Emergency Unlock: Break the Backplate</a>.
 
 </Callout>
 
@@ -127,6 +99,7 @@ Emergency Unlock works locally on the device and does not require an internet co
 </Callout>
 
 ## Related guides
+
 **[Quick Start](/lockbox/quick-start)**
 
 Connect, pair, and learn the basics, including emergency options.

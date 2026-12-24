@@ -1,16 +1,24 @@
 ---
-title: "Flasheur Web LKBX"
-description: "Installez ou récupérez le micrologiciel Lockbox pris en charge à partir de Chrome ou Edge via une connexion de données USB."
+title: "Réparer la Lockbox avec un câble USB"
+description: "Réinstallez le logiciel de votre Lockbox depuis un ordinateur, si elle ne démarre pas ou ne se met pas à jour par Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel Chastity Lockbox directement à partir d'un navigateur de bureau sur USB.
+Cet outil, aussi appelé « web flasher », réinstalle le logiciel de votre Lockbox. Utilisez-le si la Lockbox ne démarre plus, si elle se fige ou redémarre sans cesse, si elle ne se met pas à jour par Wi-Fi ou si notre support vous le demande.
 
-<Callout type="warn" title="Flash uniquement lorsque le support vous le demande">
+<Callout type="warn" title="Si vous devez vous libérer tout de suite">
 
-Utilisez Chrome ou Edge, un câble USB-C compatible données et une alimentation stable. Flashez uniquement le package et l’option d’effacement identifiés par le support. Séparez l’accès urgent de la récupération du micrologiciel.
+Ne commencez pas ici. [Safety & Emergency Access](/lockbox/safety) vous montre, en anglais, comment ouvrir rapidement la Lockbox.
 
 </Callout>
 
+Il vous faut un ordinateur avec Chrome ou Edge, et un câble USB-C qui transmet aussi les données. Beaucoup de câbles ne font que charger. Cela ne fonctionne ni avec Safari ou Firefox, ni sur un téléphone.
+
+Votre Lockbox garde son Wi-Fi et ses réglages, elle reste dans votre compte, et un verrou en cours continue. Vous n'avez pas besoin de vous connecter ici.
+
 <DeviceFlasher device="lkbx" />
+
+## Si cela ne fonctionne pas
+
+L'outil vous indique ce qui aide le plus souvent. Si cela ne suffit pas, écrivez à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Envoyez-nous le message que l'outil affiche et dites-nous quel ordinateur et quel navigateur vous utilisez.
