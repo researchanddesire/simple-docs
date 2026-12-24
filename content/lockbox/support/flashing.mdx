@@ -1,13 +1,50 @@
 ---
-title: "How to flash your Chastity Lockbox"
-description: "How to flash your Chastity Lockbox"
+title: "Install the Lockbox's Software Again"
+description: "Repair your Lockbox with a USB cable when it doesn't start, freezes or keeps restarting: what to try first, how to do it, and what to do if you erased everything on it."
 ---
 
-<Callout type="warning" title={"Warning"}>
+If your Lockbox doesn't start any more, freezes or keeps restarting, you can install its software again with a computer and a USB cable. This is also called flashing.
 
-Only flash your device if instructed to do so by Research and Desire support. If you're experiencing issues, contact [support@researchanddesire.com](mailto:support@researchanddesire.com) first.
+<Callout type="warn" title="If you need to get out now">
+
+Don't start here. [Safety & Emergency Access](/lockbox/safety) shows you how to open the Lockbox quickly.
 
 </Callout>
+
+## Try this first [#when-to-flash-your-device]
+
+- Restart the Lockbox from its menu: **Settings → Restart Device**. If it doesn't react any more, use the [hard reset](/lockbox/device-states/restarting).
+- If the screen stays dark, charge the Lockbox for at least 30 minutes. Then press the right button several times.
+- If the Lockbox works and only the connection gives you trouble, see [Connectivity Troubleshooting](/lockbox/support/connectivity-troubleshooting).
+
+If none of this helps, install the software again. If you aren't sure, ask [support@researchanddesire.com](mailto:support@researchanddesire.com) first.
+
+## What you need [#prerequisites]
+
+- A computer with Chrome or Edge
+- A USB-C cable that carries data. Many cables only charge. If the computer doesn't find your Lockbox, try another cable first.
+
+## Install the software [#flashing-instructions]
+
+1. On the computer, open [Repair Your Lockbox with a USB Cable](/lockbox/tools/web-flasher) in Chrome or Edge. You don't have to sign in.
+2. Follow the steps there. The tool finds out by itself which hardware your Lockbox has, and takes the version that everybody has.
+3. When it asks **Install the software now?**, leave **Erase everything on the device first** without a tick, unless support asked you to erase the Lockbox. Then select **Install**.
+4. Leave the cable in and keep the tab in front until the tool says **Done**. This takes about two minutes.
+
+The Lockbox restarts by itself. It keeps its Wi-Fi and its settings, and a lock that was running carries on.
+
+## If you erased everything on it [#after-erasing]
+
+Set the Lockbox up like a new one:
+
+1. [Calibrate it](/lockbox/device-states/calibration). It asks you to do this when it starts.
+2. [Connect it to Wi-Fi](/lockbox/quick-start/wifi-setup).
+
+It stays in your account. If it stops at **E‑LOCK‑14**, [link it to your account again](/lockbox/errors/e-lock-14#link-it-again).
+
+## Video
+
+This video shows an earlier version of the tool. Where the two differ, follow the tool.
 
 <iframe
   className="aspect-video w-full"
@@ -17,78 +54,3 @@ Only flash your device if instructed to do so by Research and Desire support. If
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
   allowFullScreen
 ></iframe>
-
-## When to flash your device
-
-Flashing reinstalls the firmware and can resolve:
-
-- Device continuously restarting on its own (power cycling or boot loop)
-- Device freezing when pressing menu buttons
-- Unresponsive screens or buttons after waking from sleep
-- Software glitches that persist after a restart
-
-<Callout type="idea" title={"Tip"}>
-
-Before flashing, restart the device from its menu: **Settings → Restart Device**. If it doesn't react any more, use the [hard reset](/lockbox/device-states/restarting). If the issue persists, proceed with flashing.
-
-</Callout>
-
-## Prerequisites
-
-Before you begin, ensure you have:
-
-- A USB-C cable that supports **data transfer** (not just charging)
-- A computer with an available USB-C port
-- Google Chrome or Microsoft Edge on a desktop computer
-
-<Callout type="info" title={"Note"}>
-
-Some USB-C cables only support charging. If your device isn't detected, try a different cable that supports data transfer.
-
-</Callout>
-
-## Flashing instructions
-
-### Step 1: Connect your device
-
-Plug the USB-C cable into your Chastity Lockbox and connect the other end to your computer.
-
-### Step 2: Open the web flasher
-
-Open the [LKBX Web Flasher](/lockbox/tools/web-flasher) in Chrome or Edge. No account or sign-in is needed. Under **Approved channel**, keep **Production (Stable)** unless support asked you to use a different channel.
-
-### Step 3: Connect to your device
-
-Click **Connect & Flash**, select the device labeled **USB JTAG Serial Debug** (or similar) from the list, and click **Connect**. The flasher detects your Lockbox hardware (R2 or R8) and selects the matching firmware automatically.
-
-<Callout type="warning" title={"Warning"}>
-
-If no device appears, verify your cable supports data transfer and try a different USB port.
-
-</Callout>
-
-In the window that opens, click **Install LKBX…**.
-
-### Step 4: Choose whether to erase device data
-
-When the **Erase device** screen appears:
-
-- **Do NOT check the box** if you want to keep your current settings and lock state. This reinstalls the firmware while preserving your data—ideal for fixing freezing issues.
-- **Check the box** if you want a full factory reset that erases all settings.
-
-<Callout type="info" title={"Info"}>
-
-Your Lockbox stays in your account either way. If you erase it, you set up its Wi-Fi again. If it then stops at **E‑LOCK‑14**, [link it to your account again](/lockbox/errors/e-lock-14#link-it-again).
-
-</Callout>
-
-### Step 5: Complete the flash
-
-Click **Next**, then click **Install** to confirm. Keep the cable connected and the page visible until the flasher shows **Installation complete!**
-
-<Callout type="success" title={"Success"}>
-
-Once complete, your device restarts. If you erased the device, it displays the calibration screen—see the calibration guide for next steps. If you didn't erase, the device returns to normal operation.
-
-</Callout>
-

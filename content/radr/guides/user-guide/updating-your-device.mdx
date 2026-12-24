@@ -21,7 +21,7 @@ Updates bring:
 
 ### Step 1: Connect to WiFi
 
-Updates are downloaded over WiFi. If you haven't connected your RADR to WiFi yet, do that first.
+Updates are downloaded over WiFi. If you haven't connected your RADR to WiFi yet, do that first. You can also go straight to **Update Device**: without WiFi it opens the WiFi setup, and the update starts once RADR is on your network.
 **[Connecting to WiFi](/radr/guides/user-guide/connecting-to-wifi)**
 
 Follow our WiFi setup guide.
@@ -32,7 +32,7 @@ Make sure your RADR has sufficient battery. We recommend at least 50% charge bef
 
 <Callout type="warning" title={"Warning"}>
 
-Don't turn off your RADR during an update. If the update is interrupted, you may need to use the Web Flasher to recover.
+Don't turn off your RADR during an update. If the update is interrupted and RADR doesn't start any more, [repair it with a USB cable](/radr/tools/web-flasher).
 
 </Callout>
 
@@ -72,41 +72,13 @@ When you update your RADR, two things are refreshed:
 
 <Callout type="idea" title={"Tip"}>
 
-The device library is updated separately from the firmware, so you can get support for new Bluetooth devices without waiting for a full firmware release.
+One update brings both. You don't have to install the device library by itself.
 
 </Callout>
 
 ## Having Trouble?
 
-If the over-the-air update doesn't work, you can update manually using the Web Flasher.
-
-### Using the Web Flasher
-
-The Web Flasher lets you update your RADR directly from your computer using a USB-C cable. This is useful if:
-
-- WiFi updates aren't working
-- You want to install a specific firmware version
-- Your RADR isn't responding normally
-
-### Web Flasher Instructions
-
-### Step 7: Connect RADR to your computer
-
-Use a USB-C cable to connect your RADR to your computer.
-
-### Step 8: Open the Web Flasher
-
-Go to the [RADR Web Flasher](/radr/guides/user-guide/web-flasher) in Chrome, Edge, or another compatible browser.
-
-<Callout type="warning" title={"Warning"}>
-
-Safari is not supported. Use Chrome, Edge, or another Chromium-based browser.
-
-</Callout>
-
-### Step 9: Follow the on-screen instructions
-
-The Web Flasher will guide you through selecting your device and installing the latest firmware.
+If the update over WiFi doesn't work, or if RADR doesn't start any more, install its software again with a computer and a USB cable. Open [Repair Your Wireless Remote with a USB Cable](/radr/tools/web-flasher) in Chrome or Edge on the computer, and follow the steps there. RADR keeps its WiFi and its settings.
 
 ## Troubleshooting
 
@@ -116,7 +88,7 @@ The Web Flasher will guide you through selecting your device and installing the 
 - Move closer to your router
 - Ensure RADR has sufficient battery (50%+)
 - Try restarting RADR and attempting the update again
-- If updates consistently fail, use the [Web Flasher](/radr/guides/user-guide/web-flasher)
+- If the update fails every time, [install the software again with a USB cable](/radr/tools/web-flasher)
 
 </Callout>
 
@@ -126,7 +98,7 @@ If your RADR becomes unresponsive after an update attempt:
 
 1. Connect it to power via USB-C
 2. Try the power switch (flip it off and on)
-3. Use the [Web Flasher](/radr/guides/user-guide/web-flasher) to reinstall firmware
+3. [Install the software again with a USB cable](/radr/tools/web-flasher)
 
 </Callout>
 
@@ -141,7 +113,7 @@ If your RADR becomes unresponsive after an update attempt:
 
 <Callout type="info" title={"How do I know what version I'm running?"}>
 
-The firmware version is displayed briefly on the startup screen when you power on your RADR.
+RADR doesn't show its version number. To find out whether you have the latest firmware, select **Settings > Update Device**. If there is nothing to install, the screen says **Up to Date** and RADR restarts.
 
 </Callout>
 

@@ -1,16 +1,24 @@
 ---
-title: „LKBX Web Flasher“
-description: „Installieren oder Wiederherstellen der unterstützten Lockbox-Firmware von Chrome oder Edge über eine USB-Datenverbindung.“
+title: "Lockbox mit einem USB-Kabel reparieren"
+description: "Installieren Sie die Software Ihrer Lockbox vom Computer aus neu, wenn sie nicht startet oder sich nicht über WLAN aktualisiert."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Verwenden Sie dieses Tool, um die Firmware von Chastity Lockbox direkt von einem Desktop-Browser über USB zu installieren oder wiederherzustellen.
+Mit diesem Tool, auch Web Flasher genannt, installieren Sie die Software Ihrer Lockbox neu. Das hilft, wenn die Lockbox nicht mehr startet, wenn sie einfriert oder immer wieder neu startet, wenn sie sich nicht über WLAN aktualisiert oder wenn unser Support Sie darum bittet.
 
-<Callout type="warn" title="Flash nur auf Anweisung des Supports">
+<Callout type="warn" title="Wenn Sie sich sofort befreien müssen">
 
-Verwenden Sie Chrome oder Edge, ein datenfähiges USB-C-Kabel und eine stabile Stromversorgung. Flashen Sie nur die vom Support angegebene Paket- und Löschoption. Halten Sie den dringenden Zugriff von der Firmware-Wiederherstellung getrennt.
+Fangen Sie nicht hier an. [Safety & Emergency Access](/lockbox/safety) zeigt Ihnen auf Englisch, wie Sie die Lockbox schnell öffnen.
 
 </Callout>
 
+Sie brauchen einen Computer mit Chrome oder Edge und ein USB-C-Kabel, das auch Daten überträgt. Viele Kabel laden nur. Mit Safari oder Firefox geht es nicht, und auch nicht auf einem Handy.
+
+Ihre Lockbox behält ihr WLAN und ihre Einstellungen, sie bleibt in Ihrem Konto, und ein laufendes Schloss läuft weiter. Sie müssen sich hier nicht anmelden.
+
 <DeviceFlasher device="lkbx" />
+
+## Wenn es nicht klappt
+
+Das Tool sagt Ihnen, was meistens hilft. Wenn auch das nicht hilft, schreiben Sie an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Schicken Sie uns die Meldung, die das Tool anzeigt, und sagen Sie uns, welchen Computer und welchen Browser Sie benutzen.

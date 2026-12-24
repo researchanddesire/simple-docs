@@ -1,55 +1,51 @@
 ---
-title: "Flash or Recover OSSM Firmware"
-description: "Prepare, install, verify, and recover OSSM or RADR firmware with the supported browser tools."
+title: "Tools for Your OSSM"
+description: "Control your OSSM from the browser, play funscripts, set up a Gold Motor, or repair your OSSM or wireless remote with a USB cable."
 ---
 
-Use firmware flashing to recover a device or when Research and Desire support directs you. Everyday control does not require flashing.
+These tools run in your browser. You don't need an account for them.
 
-## Choose the correct tool
+## Choose the right tool [#choose-the-correct-tool]
 
-- [OSSM web flasher](/ossm/tools/web-flasher) for the OSSM control board
-- [RADR web flasher](/radr/tools/web-flasher) for the wireless remote
-- [OSSM BLE controller](/ossm/tools/web-controller) for browser control without flashing
-- [OSSM Funscript Player](/ossm/tools/funscript-player) for local synchronized playback
-- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) only for supported motor configuration
+- [OSSM Web Controller](/ossm/tools/web-controller) to control the OSSM from the browser
+- [OSSM Funscript Player](/ossm/tools/funscript-player) to let the OSSM move along with a video or an audio file
+- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) to set up a Gold Motor, only for supported motors
+- [Repair your OSSM with a USB cable](/ossm/tools/web-flasher), also called the web flasher, to install its software again
+- [Repair your wireless remote with a USB cable](/radr/tools/web-flasher) to install the software of the remote again
 
-## Requirements
+You don't need a cable for new versions. The OSSM installs them over Wi-Fi: select **Update** in its menu.
 
-- Desktop Chrome or Edge with Web Serial support
-- A USB data cable, not a charge-only cable
-- Stable computer power and an uninterrupted USB connection
-- The exact device selected in the flasher
-- Time to re-enter Wi-Fi or device settings if the installed image resets them
+## Before a repair [#requirements]
 
-<Callout type="error" title="Make the machine safe before USB flashing">
+You need:
 
-Stop all motion, move people clear, disconnect OSSM motor power, and connect only the control board or remote by USB. Do not flash during a session.
+- A computer with Chrome or Edge
+- A USB cable that carries data. Many cables only charge.
+- The name and the password of your Wi-Fi, in case the device asks for them afterwards
+
+<Callout type="error" title="Make the OSSM safe first">
+
+Stop all motion, take the toy off and move everybody away from the OSSM. Then unplug its power supply, and leave it unplugged for as long as the USB cable is connected.
 
 </Callout>
 
-## Install stable firmware
+## Install the software [#install-stable-firmware]
 
-1. Open the flasher for the exact device.
-2. Leave **Mode** set to **Production (Stable)** unless support supplied a specific development link.
-3. Select **Connect & Flash** and choose the serial port that appears when the device is connected.
-4. Confirm the device and installation. Do not unplug, close the tab, or let the computer sleep.
-5. Wait for the installer to report completion.
+Open the page for your device. The tool there shows you every step. It finds out by itself which hardware your device has, and takes the version that we recommend. The installation takes about two minutes, and the device keeps its Wi-Fi, its pairing and its settings.
 
-The flasher installs the stable manifest available at the time you run it. The page does not promise a version number; record the version shown by the device after restart.
+Choose another version, or erase everything on the device, only if our support asks you to. A device that was erased has to be set up like a new one.
 
-## Verify success
+## Check your device afterwards [#verify-success]
 
-1. Disconnect USB, reconnect the normal power arrangement, and restart with the motion path empty.
-2. Confirm the device boots and shows a firmware version.
-3. Reconfigure Wi-Fi or pairing only if the device requests it.
-4. For OSSM, confirm unloaded homing, minimum motion, and Stop before use.
+1. Unplug the USB cable. Keep the way of the OSSM free, then plug its own power supply in again. It moves by itself to look for both ends of its travel.
+2. Check that the device starts. When it starts, the OSSM shows its version for a moment, in the bottom left corner of the Wired Remote's screen. The wireless remote doesn't show its version.
+3. Set up Wi-Fi or pairing again only if the device asks for it.
+4. Before you use the OSSM, try a slow stroke with nothing attached, and check that you can stop it.
 
-## If flashing fails
+## If it doesn't work [#if-flashing-fails]
 
-- Keep the installer open and reconnect the cable to identify the correct serial port.
-- Try another known data-capable cable or direct computer port; avoid an unpowered hub.
-- Close other tabs or programs using the serial port.
-- Retry the stable image once. Do not cycle through development branches.
-- If the device no longer boots or repeated stable flashing fails, stop and email [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) with device type, displayed version, browser, operating system, installer message, and whether settings were erased.
+The tool tells you what usually helps, for example another cable or another USB port. If an installation stopped halfway, the device may not start. Install the software again: that repairs it.
 
-**Applicability:** browser requirements and available manifests can change. Last reviewed 16 August 2026.
+If it still doesn't work, write to [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Tell us which device it is, what the tool says, which version you wanted to install, which computer and which browser you use, and whether you erased the device.
+
+Browsers and device software change. Last reviewed 24 December 2026.

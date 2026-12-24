@@ -1,55 +1,51 @@
 ---
-title: "Flashen of herstellen OSSM Firmware"
-description: "Bereid, installeer, verifieer en herstel OSSM- of RADR-firmware met de ondersteunde browsertools."
+title: "Tools voor uw OSSM"
+description: "De OSSM vanuit de browser bedienen, funscripts afspelen, een Gold Motor instellen, of de OSSM of de draadloze afstandsbediening repareren met een USB-kabel."
 ---
 
-Gebruik het flashen van firmware om een apparaat te herstellen of wanneer Research and Desire-ondersteuning u daartoe opdracht geeft. Bij dagelijkse bediening is knipperen niet nodig.
+Deze tools werken in uw browser. U hebt er geen account voor nodig.
 
-## Kies het juiste gereedschap
+## Kies de juiste tool
 
-- [OSSM web flasher](/ossm/tools/web-flasher) voor de OSSM besturingskaart
-- [RADR web flasher](/radr/tools/web-flasher) voor de draadloze afstandsbediening
-- [OSSM BLE controller](/ossm/tools/web-controller) voor browserbediening zonder knipperen
-- [OSSM Funscript Player](/ossm/tools/funscript-player) voor lokaal gesynchroniseerd afspelen
-- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) alleen voor ondersteunde motorconfiguratie
+- [OSSM Web Controller](/ossm/tools/web-controller) om de OSSM vanuit de browser te bedienen
+- [OSSM Funscript-speler](/ossm/tools/funscript-player) om de OSSM te laten meebewegen met een video of een audiobestand
+- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) om een Gold Motor in te stellen, alleen voor ondersteunde motoren
+- [OSSM repareren met een USB-kabel](/ossm/tools/web-flasher), ook wel web flasher genoemd, om zijn software opnieuw te installeren
+- [Draadloze afstandsbediening repareren met een USB-kabel](/radr/tools/web-flasher) om de software van de afstandsbediening opnieuw te installeren
 
-## Vereisten
+Voor nieuwe versies hebt u geen kabel nodig. De OSSM installeert ze via wifi: kies **Update** in zijn menu.
 
-- Desktop Chrome of Edge met Web Serial ondersteuning
-- Een USB datakabel, geen oplaadkabel
-- Stabiele computerkracht en een ononderbroken USB verbinding
-- Het exacte apparaat dat in de flitser is geselecteerd
-- Tijd om Wi-Fi of apparaatinstellingen opnieuw in te voeren als de geïnstalleerde image deze opnieuw instelt
+## Voor een reparatie
 
-<Callout type="error" title="Maak de machine veilig voordat u USB-flasht">
+U hebt nodig:
 
-Stop alle bewegingen, verplaats mensen, ontkoppel de motorvoeding van OSSM en sluit alleen de besturingskaart of de afstandsbediening aan via USB. Flits niet tijdens een sessie.
+- Een computer met Chrome of Edge
+- Een USB-kabel die ook gegevens doorgeeft. Veel kabels laden alleen op.
+- De naam en het wachtwoord van uw wifi, voor het geval dat het apparaat er daarna om vraagt
+
+<Callout type="error" title="Maak de OSSM eerst veilig">
+
+Stop alle beweging, haal de toy eraf en houd iedereen uit de buurt. Koppel dan de voeding van de OSSM los, en sluit die niet weer aan zolang de USB-kabel is aangesloten.
 
 </Callout>
 
-## Installeer stabiele firmware
+## Software installeren
 
-1. Open het knipperlicht voor het exacte apparaat.
-2. Laat **Modus** ingesteld op **Productie (stabiel)** tenzij ondersteuning een specifieke ontwikkelingslink heeft geleverd.
-3. Selecteer **Connect & Flash** en kies de seriële poort die verschijnt wanneer het apparaat is aangesloten.
-4. Bevestig het apparaat en de installatie. Koppel de computer niet los, sluit het tabblad niet en laat de computer niet in de sluimerstand staan.
-5. Wacht tot het installatieprogramma de voltooiing rapporteert.
+Open de pagina voor uw apparaat. De tool daar laat u elke stap zien. Hij zoekt zelf uit welke hardware in uw apparaat zit en neemt de versie die wij aanbevelen. De installatie duurt ongeveer twee minuten, en het apparaat houdt zijn wifi, zijn koppeling en zijn instellingen.
 
-De flasher installeert het stabiele manifest dat beschikbaar is op het moment dat u het uitvoert. De pagina belooft geen versienummer; registreer de versie die door het apparaat wordt weergegeven na het opnieuw opstarten.
+Kies alleen een andere versie als onze support u erom vraagt. Dat geldt ook voor alles op het apparaat wissen: daarna moet u het als een nieuw apparaat instellen.
 
-## Controleer succes
+## Controleer daarna het apparaat [#verify-success]
 
-1. Koppel USB los, sluit de normale stroomvoorziening weer aan en start opnieuw op terwijl het bewegingspad leeg is.
-2. Controleer of het apparaat opstart en een firmwareversie weergeeft.
-3. Configureer Wi-Fi opnieuw of koppel alleen als het apparaat daarom vraagt.
-4. Voor OSSM: bevestig vóór gebruik de onbelaste homing, minimale beweging en Stop.
+1. Koppel de USB-kabel los. Houd de baan van de OSSM vrij en sluit dan zijn voeding weer aan. Hij beweegt vanzelf om de twee uiteinden van zijn baan te zoeken.
+2. Controleer of het apparaat start. De OSSM toont bij het starten kort zijn versie, linksonder op het scherm van de bedrade afstandsbediening. De draadloze afstandsbediening toont zijn versie niet.
+3. Stel wifi of de koppeling alleen opnieuw in als het apparaat daarom vraagt.
+4. Probeer een langzame slag zonder opzetstuk en controleer of u de OSSM kunt stoppen voordat u hem gebruikt.
 
-## Als het knipperen mislukt
+## Als het niet lukt
 
-- Houd het installatieprogramma geopend en sluit de kabel opnieuw aan om de juiste seriële poort te identificeren.
-- Probeer een andere bekende datakabel of directe computerpoort; vermijd een hub zonder stroom.
-- Sluit andere tabbladen of programma's via de seriële poort.
-- Probeer het stabiele beeld één keer opnieuw. Fiets niet door ontwikkelingstakken.
-- Als het apparaat niet meer opstart of herhaaldelijk stabiel knipperen mislukt, stop dan en stuur een e-mail naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) met het apparaattype, de weergegeven versie, de browser, het besturingssysteem, het installatiebericht en of de instellingen zijn gewist.
+De tool zegt wat meestal helpt, bijvoorbeeld een andere kabel of een andere USB-poort. Stopt een installatie halverwege, dan start het apparaat misschien niet. Installeer de software dan opnieuw: dat herstelt het.
 
-**Toepasselijkheid:** browservereisten en beschikbare manifesten kunnen veranderen. Laatst beoordeeld op 16 augustus 2026.
+Lukt het nog steeds niet, schrijf dan naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Vermeld het apparaat, de melding van de tool, de versie die u wilde installeren, uw computer en uw browser, en vertel ons of u het apparaat hebt gewist.
+
+Browsers en de software van apparaten veranderen. Laatst gecontroleerd op 24 december 2026.

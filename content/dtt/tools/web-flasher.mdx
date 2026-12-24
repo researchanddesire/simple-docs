@@ -1,32 +1,32 @@
 ---
-title: "DTT Web Flasher"
-description: "Install or recover stable Deep Throat Trainer firmware over USB with a supported desktop browser."
+title: "Repair Your Trainer with a USB Cable"
+description: "Install the software of your Deep Throat Trainer again from a computer, for when it doesn't start or doesn't update over Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Use this tool to install or recover Deep Throat Trainer firmware directly from a desktop browser over USB. Finish the physical session and remove the toy from use before connecting the Trainer.
+This tool, also called the web flasher, installs the software of your Trainer again. Use it when the Trainer doesn't start any more, when it doesn't update over Wi-Fi, or when our support asks you to.
 
-<Callout type="info" title="Use Chrome or Edge on a desktop computer">
+<Callout type="info" title="What you need">
 
-Connect the Trainer with a data-capable USB cable. Web Serial is not available in Safari, Firefox, or mobile browsers. Trainers purchased before July 1, 2025 do not support USB flashing.
+- A computer with Chrome or Edge. It doesn't work in Safari or Firefox, or on a phone.
+- A USB-C cable that carries data. Many cables only charge.
+- A Trainer that was bought on or after July 1, 2025. Older ones can't be repaired this way, so [write to us](https://www.researchanddesire.com/pages/contact-us) instead.
 
 </Callout>
 
-## Before flashing
-
-- Use Chrome or Edge on a desktop computer.
-- Use a known-good data-capable USB-C cable; a charge-only cable cannot flash.
-- Select **Production (Stable)** unless support gives you an exact development branch and commit.
-- Leave any **Erase device** option unchecked. The current dashboard flasher deliberately forces DTT installs to preserve on-device pairing, Wi-Fi, calibration, and saved settings.
-- Keep the computer awake and the cable connected until completion.
-
-## Verify and recover
-
-After a successful install, disconnect USB, restart the Trainer, and let preflight finish. Check Wi-Fi, pairing, your toy, the calibration and the training before you train again.
-
-If the browser cannot find the serial device, try a different data cable or USB port. If installation fails repeatedly or the Trainer no longer boots, stop and email [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) with the hardware purchase date, browser, operating system, selected channel, and installer message.
-
-After you choose the USB device, the flasher measures its flash capacity and automatically selects the approved **4 MB (V1)** or **16 MB (V2)** firmware for your chosen channel. If the capacity cannot be detected or a matching installer is unavailable, flashing stops before any firmware is written.
+End your session and take the toy off first. Your Trainer keeps its Trainer ID, its Wi-Fi, its calibration and its settings, and it stays in your account. You don't have to sign in here.
 
 <DeviceFlasher device="dtt" />
+
+## After the installation [#verify-and-recover]
+
+The Trainer restarts by itself, and you can unplug the cable. Before you train again, check that it shows your training and your toy.
+
+## If it doesn't work
+
+The tool tells you what usually helps. If that doesn't help either, write to [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) and tell us:
+
+- the message that the tool shows
+- when you bought your Trainer
+- which computer and which browser you use

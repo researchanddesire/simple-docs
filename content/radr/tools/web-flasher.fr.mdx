@@ -1,31 +1,26 @@
 ---
-title: "Flasheur Web RADR"
-description: "Installez le micrologiciel RADR stable actuel sur USB ou récupérez une télécommande que le support vous a demandé de reflasher."
+title: "Réparer la télécommande sans fil avec un câble USB"
+description: "Réinstallez le logiciel de votre télécommande sans fil (RADR) depuis un ordinateur, si elle ne démarre pas ou ne se met pas à jour par Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel RADR directement à partir d'un navigateur de bureau via USB-C.
+Cet outil, aussi appelé « web flasher », réinstalle le logiciel de votre télécommande sans fil (RADR). Utilisez-le si la télécommande ne démarre plus, si elle ne se met pas à jour par Wi-Fi ou si notre support vous le demande.
 
-<Callout type="info" title="Utiliser Chrome ou Edge sur un ordinateur de bureau">
+Arrêtez d'abord l'appareil que vous contrôlez avec la télécommande, puis éteignez-le.
 
-Web Serial n'est pas disponible dans Safari, Firefox ou les navigateurs mobiles. Utilisez un câble USB-C compatible données et fermez toute autre application utilisant le port série.
+Il vous faut un ordinateur avec Chrome ou Edge, et un câble USB-C qui transmet aussi les données. Beaucoup de câbles ne font que charger. Cela ne fonctionne ni avec Safari ou Firefox, ni sur un téléphone.
 
-</Callout>
-
-## Avant de vous connecter
-
-1. Arrêtez et déconnectez tout appareil contrôlé.
-2. Notez la version actuelle du micrologiciel et les paramètres si RADR peut toujours démarrer.
-3. Utilisez un câble de données USB, et non un câble de charge uniquement, et connectez-le directement à l'ordinateur lorsque cela est possible.
-4. Gardez l'onglet du navigateur ouvert et le câble connecté jusqu'à ce que l'outil signale la fin.
-
-Le clignotement peut remplacer le micrologiciel de l'appareil et réinitialiser les paramètres. La version affichée par l'outil fait autorité pour cette opération ; cette page ne code pas en dur une version actuelle.
+La télécommande garde son Wi-Fi et ses réglages. Vous n'avez pas besoin de vous connecter ici.
 
 <DeviceFlasher device="radr" />
 
-## Vérifier ou récupérer
+## Après l'installation
 
-Après un flash réussi, redémarrez RADR, confirmez la version de démarrage et vérifiez ses menus avant de reconnecter un appareil. Reconnectez-vous déchargé et testez la sortie la plus basse et arrêtez-vous.
+La télécommande redémarre toute seule et recherche des appareils. Elle n'affiche pas sa version. Si elle est connectée au Wi-Fi, **Settings > Update Device** affiche **Up to Date** lorsque vous avez la dernière version.
 
-Si aucun périphérique série n'apparaît, fermez les autres outils série, reconnectez le câble, essayez un autre câble compatible données ou un port USB, puis rouvrez Chrome ou Edge. Si le clignotement échoue à plusieurs reprises, arrêtez de réessayer et envoyez le navigateur, le système d'exploitation, la version sélectionnée et le dernier message de l'outil à [support](https://www.researchanddesire.com/pages/contact-us).
+Reconnectez ensuite votre OSSM ou votre jouet. Commencez sans accessoire, au réglage le plus bas, et vérifiez que vous pouvez l'arrêter.
+
+## Si cela ne fonctionne pas
+
+L'outil vous indique ce qui aide le plus souvent. Si cela ne suffit pas, écrivez à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Envoyez-nous le message que l'outil affiche et dites-nous quel ordinateur et quel navigateur vous utilisez.

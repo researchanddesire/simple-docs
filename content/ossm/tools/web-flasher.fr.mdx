@@ -1,20 +1,26 @@
 ---
-title: "OSSM Flasheur Web"
-description: "Installez le micrologiciel stable actuel OSSM sur USB ou récupérez une carte de contrôle que le support vous a demandé de reflasher."
+title: "Réparer l'OSSM avec un câble USB"
+description: "Réinstallez le logiciel de votre OSSM depuis un ordinateur, si elle ne démarre pas ou ne se met pas à jour par Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel OSSM directement à partir d'un navigateur de bureau sur USB.
+Cet outil, aussi appelé « web flasher », réinstalle le logiciel de votre OSSM. Utilisez-le si l'OSSM ne démarre plus, si elle ne se met pas à jour par Wi-Fi ou si notre support vous le demande.
 
-<Callout type="warn" title="Flash uniquement lorsque le support vous le demande">
+<Callout type="warn" title="Sécurisez d'abord l'OSSM">
 
-Utilisez Chrome ou Edge, un câble USB compatible données et une alimentation stable. Arrêtez le OSSM et débranchez l'alimentation de son moteur avant de connecter le USB.
+Arrêtez l'OSSM, retirez le jouet et éloignez-vous d'elle. Débranchez ensuite son alimentation, et ne la rebranchez pas tant que le câble USB est branché.
 
 </Callout>
 
-Le clignotement remplace le micrologiciel installé et peut nécessiter la saisie à nouveau de Wi-Fi ou des paramètres de l'appareil. Lisez [Flash or recover OSSM firmware](/ossm/tools) pour la préparation, les contrôles de réussite et la récupération après échec avant de continuer.
+Il vous faut un ordinateur avec Chrome ou Edge, et un câble USB qui transmet aussi les données. Beaucoup de câbles ne font que charger. Cela ne fonctionne ni avec Safari ou Firefox, ni sur un téléphone.
 
-Après la sélection du périphérique USB, l’outil mesure sa capacité de mémoire flash et sélectionne automatiquement le micrologiciel approuvé **4 Mo (V1)** ou **16 Mo (V2)** pour le canal choisi. V1 ne prend pas en charge Bluetooth afin de tenir dans 4 Mo. Si la capacité ne peut pas être détectée ou si aucun programme d’installation compatible n’est disponible, l’opération s’arrête avant toute écriture du micrologiciel.
+Votre OSSM garde son Wi-Fi et ses réglages, et elle reste dans votre compte. Vous n'avez pas besoin de vous connecter ici.
 
 <DeviceFlasher device="ossm" />
+
+Ensuite, [vérifiez l'OSSM](/ossm/tools#verify-success) avant de l'utiliser à nouveau.
+
+## Si cela ne fonctionne pas
+
+L'outil vous indique ce qui aide le plus souvent. Si cela ne suffit pas, écrivez à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Envoyez-nous le message que l'outil affiche et dites-nous quel ordinateur et quel navigateur vous utilisez.

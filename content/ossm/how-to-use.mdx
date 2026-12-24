@@ -5,7 +5,7 @@ description: "So you've built your OSSM and you're wondering how to put it to go
 
 ## Connecting Your Device to Power
 
-The OSSM comes with bespoke a 24V 4A DC power supply - this is what will power your machine during play.
+The OSSM comes with a bespoke 24V 4A DC power supply - this is what will power your machine during play.
 
 Here's how to connect your OSSM to power:
 
@@ -33,7 +33,9 @@ You can control your OSSM using one of three different remote types:
 Please note that the OSSM will home when:
 
 1. You connect your OSSM to power
-2. You select Simple Penetration or Stroke Engine modes
+2. You select a mode after you stopped the OSSM with the Wired Remote, or with **STOP** in the Web Controller. When it has homed, it shows its menu again: select the mode once more
+
+Keep clear of the rail while the OSSM homes.
 
 ### Wired Remote
 
@@ -52,16 +54,17 @@ The Wired Remote has a left and a right knob.
 
 **Right knob**
 
-- Scrolls the menu
-- Adjusts stroke length.  You can press and hold the right knob button during play to stop the machine and return to the Remote's main menu
-- Acts as a menu selection button
-- Acts as a back button outside of Simple Penetration and Stroke Engine modes
+- Scrolls the menu when you turn it, and selects when you press it
+- In Simple Penetration mode, adjusts the stroke length
+- In Stroke Engine mode, adjusts the setting that is named on the screen. Press the knob to switch between Depth, Sensation, and Stroke
+- Stops the machine and returns to the menu when you press and hold it during play
+- Acts as a back button on most other screens
 
-<Callout type="info" title={"When in Stroke Engine mode double-click the right knob to access pattern selection."} />
+<Callout type="info" title={"When in Stroke Engine mode, double-click the right knob to open the patterns. Turn it to choose one, then press it to return to the settings."} />
 
 **Left knob**
 
-- Adjusts stroke speed
+- Adjusts the speed. Turn it all the way down before you select a mode, or the OSSM will not start
   ![](../img/wired-remote-annotated.png)
 
 ### Wireless Remote
@@ -81,11 +84,13 @@ The Wireless Remote connects to your OSSM via Bluetooth. To connect your Wireles
 
 #### Using your Wireless Remote
 
-Here you can use the right knob to adjust depth (stroke length) and the left to adjust speed. You can press the middle button to pause the device instantaneously during play.
+The left knob adjusts the speed. The right knob adjusts Depth, Sensation, or Stroke: use the left and right bumpers to switch between them. Press the middle button to pause.
 
-The right button acts as a selection button, while the left button acts as a back button.
+In menus, the right button acts as a selection button, while the left button acts as a back button.
 
-To explore play patterns, click the rightmost button and select whichever pattern suits your fancy. As with Simple Stroke, you can adjust your Speed, Depth, Sensation, and Stroke settings during play. To alternate between Depth, Sensation, and Stroke selections use the left and right bumpers.
+To explore play patterns, press the right button (**Patterns**) and select whichever pattern suits your fancy. As with Simple Stroke, you can adjust your Speed, Depth, Sensation, and Stroke settings during play.
+
+See [OSSM Controls](/radr/guides/user-guide/ossm-controls) for everything on this screen.
 
 <Callout type="info" title={"Sensation affects how Patterns function. When you hover over a Pattern option, a small blurb will appear below that Pattern text that explains how Sensation adjustments affect the pattern's activity."} />
 
@@ -95,13 +100,22 @@ The Wireless Remote has a Bluetooth connectivity indicator, a WiFi connectivity 
 
   ![](../img/bt-wifi-battery-indicators.png)
 
-<Callout type="error" title={"If you are unable to connect your Wireless Remote to your OSSM, see our troubleshooting guide here."} />
+<Callout type="error" title={"Something doesn't connect?"}>
 
-<Callout type="error" title={"If you are unable to connect your Wireless Remote to WiFi, see our troubleshooting guide here."} />
+- The Wireless Remote doesn't connect to your OSSM: see [connection failures](/radr/guides/user-guide/device-scanning#connection-failures)
+- The Wireless Remote doesn't connect to WiFi: see [WiFi troubleshooting](/radr/guides/user-guide/connecting-to-wifi#troubleshooting)
+
+</Callout>
 
 ### Web Controller
 
-The [Web Controller](/ossm/tools/web-controller) allows you to control your OSSM without a physical remote. It connects to your OSSM over Bluetooth from your browser, so your OSSM does not need WiFi to use it. To connect, power on your OSSM and let it home, open the Web Controller, select "Click to Connect", choose your OSSM in the browser's device list, and click "Pair". The Web Controller cannot change your OSSM's WiFi settings; to connect your OSSM to WiFi, see [Connecting Your Device to WiFi](#connecting-your-device-to-wifi). The interface for the Web Controller looks like this:
+The [Web Controller](/ossm/tools/web-controller) allows you to control your OSSM without a physical remote. It connects to your OSSM over Bluetooth from your browser, so your OSSM does not need WiFi to use it. To connect:
+
+1. Connect your OSSM to power and let it home
+2. Open the Web Controller, select **Connect**, choose your OSSM in the browser's device list, and select **Pair**
+3. Choose **Simple Penetration** or **Stroke Engine**, then raise **Speed** slowly
+
+**STOP** stays in sight at the bottom while you are connected. It stops the OSSM, also while it homes, and returns it to its menu. If you close the page or lose the connection, an up-to-date OSSM slows down and stops by itself, but a homing that has begun goes on to its end. The Web Controller cannot change your OSSM's WiFi settings; to connect your OSSM to WiFi, see [Connecting Your Device to WiFi](#connecting-your-device-to-wifi). The interface for the Web Controller looks like this:
 
   ![](../img/web-controller-play-interface.png)
 
@@ -117,11 +131,11 @@ Patterns provide you with a more exciting, spontaneous way to play with your OSS
 
 - Wireless Remote accesses patterns through the "Patterns" selection
 
-- Web Controller accesses patterns through the "Pattern" dropdown
+- Web Controller shows the patterns under "Pattern" once you have chosen "Stroke Engine"
 
 Below is a list of the patterns that come with the device and a description of what they do:
 
-<Callout type="info" title={"The \"X\" factor of each pattern is determined by your Sensation settings. Sensation settings can be adjusted via the Wireless Remote and the Web Controller, but cannot be adjusted via the Wired Remote."} />
+<Callout type="info" title={"The \"X\" factor of each pattern is determined by your Sensation settings. You can adjust Sensation with all three remotes."} />
 
 1. Simple Stroke - Moves in and out smoothly according to your speed and depth settings. Sensation has no effect.
 2. Teasing or Pounding - The machine either thrusts in very slowly and out quickly, or in very quickly and out slowly, as determined by Sensation.
@@ -161,30 +175,7 @@ If you select **Pairing** or **Update** while the OSSM is not connected to WiFi,
 
 </Callout>
 
-### WiFi Setup Option #2 (Wireless Remote)
-
-The Wireless Remote's own "WiFi Settings" menu and its "RADR Setup" network connect the remote itself to WiFi, not the OSSM. Once the remote is connected to WiFi, it shares that network with your OSSM over Bluetooth whenever they connect and the OSSM is not already on WiFi.
-
-1. Connect your OSSM to power and let it home
-2. Connect your Wireless Remote to your WiFi network (see [Connecting to WiFi](/radr/guides/user-guide/connecting-to-wifi) for the full guide):
-   1. Press the left button to open the Wireless Remote's main menu, then select "Settings" ![](../img/wireless_remote_wifi_connectivity_settings_unannotated.png)
-   2. Select "WiFi Settings" ![](../img/wireless-remote-wifi-connectivity-wifi-settings-unannotated.png)
-   3. Using your phone camera, scan the QR code that appears on the remote screen ![](../img/wireless_remote_wifi_connectivity_wifi_QR_code_unannotated.png)
-   4. On your phone or computer, connect to the WiFi network named "RADR Setup" ![](../img/RADR-wifi-setup-annotated.png)
-   5. Select "Configure WiFi" ![](../img/WiFi-manager-annotated.png)
-   6. Select your WiFi network (this will auto-fill the SSID info), enter your WiFi password, and click save ![](../img/RADR-WiFi-network-selection-annotated.png)
-3. [Connect your Wireless Remote to your OSSM](#connecting-your-wireless-remote-to-the-ossm). The remote sends its WiFi network name and password to the OSSM when they connect
-4. Wait about 30 seconds for the OSSM to join your network
-
-<Callout type="success" title={"Yay! Your OSSM is connected to WiFi."} />
-
-<Callout type="info" title={"WiFi Required"}>
-
-If you select **Pairing** or **Update OSSM** from the Wireless Remote's OSSM menu while the OSSM is not on WiFi, the remote shows **WiFi Required**. Press **Share Wi-Fi**, wait about 30 seconds, then try again. If the OSSM still does not connect, use Option #1.
-
-</Callout>
-
-### WiFi Setup Option #3 (R+D Dashboard)
+### WiFi Setup Option #2 (R+D Dashboard)
 
 The [R+D Dashboard](https://dashboard.researchanddesire.com) can send your WiFi details to the OSSM over Bluetooth, and pair it with your account in one go. You need Chrome or Edge, on a computer or an Android phone.
 
@@ -195,6 +186,18 @@ The [R+D Dashboard](https://dashboard.researchanddesire.com) can send your WiFi 
 5. Select **Connect it to Wi-Fi**. Within about 30 seconds, your OSSM joins the network and is added to your account
 
 If your OSSM does not appear in the browser's list, use Option #1. See [set up your OSSM](/dashboard/first-setup#ossm) for all the steps.
+
+### The Wireless Remote does not connect your OSSM to WiFi
+
+The Wireless Remote's own "WiFi Settings" menu and its "RADR Setup" network connect the remote itself to WiFi, not the OSSM. The remote needs WiFi only for its own updates: see [Connecting to WiFi](/radr/guides/user-guide/connecting-to-wifi).
+
+<Callout type="info" title={"WiFi Required"}>
+
+If you select **Pairing** or **Update OSSM** from the Wireless Remote's OSSM menu while the OSSM is not on WiFi, the remote shows **WiFi Required**. Connect the OSSM with Option #1 or #2, then try again.
+
+If that page offers a **Share Wi-Fi** button and the remote itself is on WiFi, you can press the button instead and wait about 30 seconds. Remotes with older firmware have it. With current firmware, the remote does not pass its WiFi password on to your OSSM.
+
+</Callout>
 
 # Pre-play Safety Checklist
 
@@ -210,6 +213,12 @@ Before you use your OSSM for play, make sure to follow these steps:
 6. Set all Remote settings (Speed, Depth, Sensation, Stroke) to zero
 7. Check that you can stop the machine: on the Wired Remote, press and hold the right knob; on the Wireless Remote, press the middle button to pause
 8. Get comfortable and slowly adjust settings until you feel confident using the device
+
+<Callout type="warning" title={"In an emergency, unplug the power supply"}>
+
+Unplugging always stops the OSSM. A remote may not: while the OSSM homes, the Wireless Remote can't stop it, even if it shows "Paused". After a stop with a remote, the motor can also go on pressing. So unplug the OSSM before you reach near the rail.
+
+</Callout>
 
 <Callout type="success" title={"You have completed the OSSM Pre-play Safety Checklist!"} />
 

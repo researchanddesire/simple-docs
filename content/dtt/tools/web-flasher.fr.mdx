@@ -1,32 +1,32 @@
 ---
-title: "DTT Flasheur Web"
-description: "Installez ou récupérez le micrologiciel Deep Throat Trainer stable sur USB avec un navigateur de bureau pris en charge."
+title: "Réparer le Trainer avec un câble USB"
+description: "Réinstallez le logiciel de votre Deep Throat Trainer depuis un ordinateur, s'il ne démarre pas ou ne se met pas à jour par Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel Deep Throat Trainer directement à partir d'un navigateur de bureau sur USB. Terminez la séance physique et retirez le jouet avant de connecter le formateur.
+Cet outil, aussi appelé « web flasher », réinstalle le logiciel de votre Trainer. Utilisez-le si le Trainer ne démarre plus, s'il ne se met pas à jour par Wi-Fi ou si notre support vous le demande.
 
-<Callout type="info" title="Utiliser Chrome ou Edge sur un ordinateur de bureau">
+<Callout type="info" title="Ce qu'il vous faut">
 
-Connectez le formateur avec un câble USB compatible données. Web Serial n'est pas disponible dans Safari, Firefox ou les navigateurs mobiles. Les home trainers achetés avant le 1er juillet 2025 ne prennent pas en charge le clignotement USB.
+- Un ordinateur avec Chrome ou Edge. Cela ne fonctionne ni avec Safari ou Firefox, ni sur un téléphone.
+- Un câble USB-C qui transmet aussi les données. Beaucoup de câbles ne font que charger.
+- Un Trainer acheté le 1er juillet 2025 ou après. Les plus anciens ne peuvent pas être réparés ainsi : dans ce cas, [écrivez-nous](https://www.researchanddesire.com/pages/contact-us).
 
 </Callout>
 
-## Avant de flasher
-
-- Utilisez Chrome ou Edge sur un ordinateur de bureau.
-- Utilisez un câble USB-C reconnu et compatible avec les données ; un câble de charge uniquement ne peut pas clignoter.
-- Sélectionnez **Production (Stable)** à moins que le support ne vous fournisse une branche de développement et un engagement exacts.
-- Laissez toute option **Effacer l'appareil** décochée. Le clignotant actuel du tableau de bord force délibérément les installations DTT à conserver le couplage sur l'appareil, Wi-Fi, l'étalonnage et les paramètres enregistrés.
-- Gardez l'ordinateur éveillé et le câble connecté jusqu'à la fin.
-
-## Vérifier et récupérer
-
-Après une installation réussie, déconnectez USB, redémarrez le Trainer et laissez le contrôle en amont se terminer. Confirmez l'appairage, Wi-Fi, le jouet, l'étalonnage et l'entraînement avant une session physique.
-
-Si le navigateur ne trouve pas le périphérique série, essayez un autre câble de données ou un autre port USB. Si l'installation échoue à plusieurs reprises ou si le Trainer ne démarre plus, arrêtez-vous et envoyez un e-mail à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) avec la date d'achat du matériel, le navigateur, le système d'exploitation, le canal sélectionné et le message de l'installateur.
-
-Après la sélection du périphérique USB, l’outil mesure sa capacité de mémoire flash et sélectionne automatiquement le micrologiciel approuvé **4 Mo (V1)** ou **16 Mo (V2)** pour le canal choisi. Si la capacité ne peut pas être détectée ou si aucun programme d’installation compatible n’est disponible, l’opération s’arrête avant toute écriture du micrologiciel.
+Terminez d'abord votre séance et retirez le jouet. Votre Trainer garde son Trainer ID, son Wi-Fi, son étalonnage et ses réglages, et il reste dans votre compte. Vous n'avez pas besoin de vous connecter ici.
 
 <DeviceFlasher device="dtt" />
+
+## Après l'installation
+
+Le Trainer redémarre tout seul et vous pouvez débrancher le câble. Avant de vous entraîner à nouveau, vérifiez qu'il affiche votre entraînement et votre jouet.
+
+## Si cela ne fonctionne pas
+
+L'outil vous indique ce qui aide le plus souvent. Si cela ne suffit pas, écrivez à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) et indiquez-nous :
+
+- le message que l'outil affiche
+- quand vous avez acheté votre Trainer
+- quel ordinateur et quel navigateur vous utilisez
