@@ -5,7 +5,7 @@ description: "So you've built your OSSM and you're wondering how to put it to go
 
 ## Connecting Your Device to Power
 
-The OSSM comes with bespoke a 24V 4A DC power supply - this is what will power your machine during play.
+The OSSM comes with a bespoke 24V 4A DC power supply - this is what will power your machine during play.
 
 Here's how to connect your OSSM to power:
 
@@ -33,7 +33,9 @@ You can control your OSSM using one of three different remote types:
 Please note that the OSSM will home when:
 
 1. You connect your OSSM to power
-2. You select Simple Penetration or Stroke Engine modes
+2. You select a mode after you stopped the OSSM with the Wired Remote, or with **STOP** in the Web Controller. When it has homed, it shows its menu again: select the mode once more
+
+Keep clear of the rail while the OSSM homes.
 
 ### Wired Remote
 
@@ -52,16 +54,17 @@ The Wired Remote has a left and a right knob.
 
 **Right knob**
 
-- Scrolls the menu
-- Adjusts stroke length.  You can press and hold the right knob button during play to stop the machine and return to the Remote's main menu
-- Acts as a menu selection button
-- Acts as a back button outside of Simple Penetration and Stroke Engine modes
+- Scrolls the menu when you turn it, and selects when you press it
+- In Simple Penetration mode, adjusts the stroke length
+- In Stroke Engine mode, adjusts the setting that is named on the screen. Press the knob to switch between Depth, Sensation, and Stroke
+- Stops the machine and returns to the menu when you press and hold it during play
+- Acts as a back button on most other screens
 
-<Callout type="info" title={"When in Stroke Engine mode double-click the right knob to access pattern selection."} />
+<Callout type="info" title={"When in Stroke Engine mode, double-click the right knob to open the patterns. Turn it to choose one, then press it to return to the settings."} />
 
 **Left knob**
 
-- Adjusts stroke speed
+- Adjusts the speed. Turn it all the way down before you select a mode, or the OSSM will not start
   ![](../img/wired-remote-annotated.png)
 
 ### Wireless Remote
@@ -81,11 +84,13 @@ The Wireless Remote connects to your OSSM via Bluetooth. To connect your Wireles
 
 #### Using your Wireless Remote
 
-Here you can use the right knob to adjust depth (stroke length) and the left to adjust speed. You can press the middle button to pause the device instantaneously during play.
+The left knob adjusts the speed. The right knob adjusts Depth, Sensation, or Stroke: use the left and right bumpers to switch between them. Press the middle button to pause.
 
-The right button acts as a selection button, while the left button acts as a back button.
+In menus, the right button acts as a selection button, while the left button acts as a back button.
 
-To explore play patterns, click the rightmost button and select whichever pattern suits your fancy. As with Simple Stroke, you can adjust your Speed, Depth, Sensation, and Stroke settings during play. To alternate between Depth, Sensation, and Stroke selections use the left and right bumpers.
+To explore play patterns, press the right button (**Patterns**) and select whichever pattern suits your fancy. As with Simple Stroke, you can adjust your Speed, Depth, Sensation, and Stroke settings during play.
+
+See [OSSM Controls](/radr/guides/user-guide/ossm-controls) for everything on this screen.
 
 <Callout type="info" title={"Sensation affects how Patterns function. When you hover over a Pattern option, a small blurb will appear below that Pattern text that explains how Sensation adjustments affect the pattern's activity."} />
 
@@ -104,7 +109,13 @@ The Wireless Remote has a Bluetooth connectivity indicator, a WiFi connectivity 
 
 ### Web Controller
 
-The [Web Controller](/ossm/tools/web-controller) allows you to control your OSSM without a physical remote. It connects to your OSSM over Bluetooth from your browser, so your OSSM does not need WiFi to use it. To connect, power on your OSSM and let it home, open the Web Controller, select "Click to Connect", choose your OSSM in the browser's device list, and click "Pair". The Web Controller cannot change your OSSM's WiFi settings; to connect your OSSM to WiFi, see [Connecting Your Device to WiFi](#connecting-your-device-to-wifi). The interface for the Web Controller looks like this:
+The [Web Controller](/ossm/tools/web-controller) allows you to control your OSSM without a physical remote. It connects to your OSSM over Bluetooth from your browser, so your OSSM does not need WiFi to use it. To connect:
+
+1. Connect your OSSM to power and let it home
+2. Open the Web Controller, select **Connect**, choose your OSSM in the browser's device list, and select **Pair**
+3. Select **Simple Penetration** or **Stroke Engine**, then raise **Speed** slowly
+
+**STOP** stops the OSSM and returns it to its menu. If you close the page or lose the connection, an up-to-date OSSM slows down and stops by itself. The Web Controller cannot change your OSSM's WiFi settings; to connect your OSSM to WiFi, see [Connecting Your Device to WiFi](#connecting-your-device-to-wifi). The interface for the Web Controller looks like this:
 
   ![](../img/web-controller-play-interface.png)
 
@@ -122,7 +133,7 @@ Patterns provide you with a more exciting, spontaneous way to play with your OSS
 
 Below is a list of the patterns that come with the device and a description of what they do:
 
-<Callout type="info" title={"The \"X\" factor of each pattern is determined by your Sensation settings. Sensation settings can be adjusted via the Wireless Remote and the Web Controller, but cannot be adjusted via the Wired Remote."} />
+<Callout type="info" title={"The \"X\" factor of each pattern is determined by your Sensation settings. You can adjust Sensation with all three remotes."} />
 
 1. Simple Stroke - Moves in and out smoothly according to your speed and depth settings. Sensation has no effect.
 2. Teasing or Pounding - The machine either thrusts in very slowly and out quickly, or in very quickly and out slowly, as determined by Sensation.
@@ -202,7 +213,7 @@ Before you use your OSSM for play, make sure to follow these steps:
 
 <Callout type="warning" title={"In an emergency, unplug the power supply"}>
 
-Unplugging always stops the OSSM. A remote may not: while the OSSM homes, the Wireless Remote and the Web Controller can't stop it, even if the remote shows "Paused". After a stop with a remote, the motor can also go on pressing. So unplug the OSSM before you reach near the rail.
+Unplugging always stops the OSSM. A remote may not: while the OSSM homes, the Wireless Remote can't stop it, even if it shows "Paused", and don't count on the Web Controller either. After a stop with a remote, the motor can also go on pressing. So unplug the OSSM before you reach near the rail.
 
 </Callout>
 

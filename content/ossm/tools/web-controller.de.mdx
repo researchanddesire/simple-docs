@@ -1,10 +1,20 @@
 ---
-title: „OSSM BLE Controller“
-description: „Steuern Sie einen OSSM vom Desktop-Chrome oder Edge über die alten Web Bluetooth-Kanäle.“
+title: "OSSM Web Controller"
+description: "Steuern Sie Ihren OSSM mit Chrome oder Edge über Bluetooth, ohne Fernbedienung."
 ---
 
 import { OssmBleController } from "@repo/device-tools/ossm-ble-controller";
 
-Steuern Sie einen OSSM direkt von einem kompatiblen Desktop-Browser über die alten OSSM- und Web Bluetooth-Kanäle.
+Steuern Sie Ihren OSSM im Browser, über Bluetooth. Das geht mit Chrome und Edge, auf einem Computer oder einem Android-Handy, aber nicht mit Safari oder Firefox und nicht auf einem iPhone oder iPad. Sie brauchen dafür kein Konto.
+
+1. Schließen Sie den OSSM an den Strom an und warten Sie, bis er seine Referenzfahrt beendet hat.
+2. Wählen Sie **Connect** und dann Ihren OSSM in der Liste des Browsers.
+3. Wählen Sie **Simple Penetration** oder **Stroke Engine** und erhöhen Sie **Speed** langsam.
+
+<Callout type="warn" title="So halten Sie ihn an">
+
+**STOP** über den Reglern hält den OSSM an. Wenn Sie diese Seite schließen oder die Verbindung abbricht, wird ein aktueller OSSM von selbst langsamer und hält an. Verlassen Sie sich auf beides nicht, solange der OSSM seine Referenzfahrt macht. Ziehen Sie im Notfall das Netzteil ab.
+
+</Callout>
 
 <OssmBleController />

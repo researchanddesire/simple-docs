@@ -1,20 +1,20 @@
 ---
-title: "OSSM Flasheur Web"
-description: "Installez le micrologiciel stable actuel OSSM sur USB ou récupérez une carte de contrôle que le support vous a demandé de reflasher."
+title: "Flasheur Web OSSM"
+description: "Installez par USB le micrologiciel stable actuel de l'OSSM, ou récupérez une carte de contrôle que l'assistance vous a demandé de reflasher."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel OSSM directement à partir d'un navigateur de bureau sur USB.
+Utilisez cet outil pour installer ou récupérer le micrologiciel de l'OSSM par USB, directement depuis le navigateur d'un ordinateur.
 
-<Callout type="warn" title="Flash uniquement lorsque le support vous le demande">
+<Callout type="warn" title="Flashez uniquement lorsque l'assistance vous le demande">
 
-Utilisez Chrome ou Edge, un câble USB compatible données et une alimentation stable. Arrêtez le OSSM et débranchez l'alimentation de son moteur avant de connecter le USB.
+Utilisez Chrome ou Edge, un câble USB compatible données et une alimentation stable. Arrêtez l'OSSM et débranchez l'alimentation de son moteur avant de brancher l'USB.
 
 </Callout>
 
-Le clignotement remplace le micrologiciel installé et peut nécessiter la saisie à nouveau de Wi-Fi ou des paramètres de l'appareil. Lisez [Flash or recover OSSM firmware](/ossm/tools) pour la préparation, les contrôles de réussite et la récupération après échec avant de continuer.
+Le flashage remplace le micrologiciel installé. Si le programme d'installation affiche une case **Erase device**, ne la cochez pas : l'OSSM garde ainsi son Wi-Fi et ses réglages. Avant de continuer, lisez [Flasher ou récupérer le micrologiciel de l'OSSM](/ossm/tools) pour la préparation, la vérification et la marche à suivre en cas d'échec.
 
-Après la sélection du périphérique USB, l’outil mesure sa capacité de mémoire flash et sélectionne automatiquement le micrologiciel approuvé **4 Mo (V1)** ou **16 Mo (V2)** pour le canal choisi. V1 ne prend pas en charge Bluetooth afin de tenir dans 4 Mo. Si la capacité ne peut pas être détectée ou si aucun programme d’installation compatible n’est disponible, l’opération s’arrête avant toute écriture du micrologiciel.
+Après la sélection du périphérique USB, l’outil mesure sa capacité de mémoire flash et sélectionne automatiquement le micrologiciel approuvé **4 Mo (V1)** ou **16 Mo (V2)** pour le canal choisi. Si la capacité ne peut pas être détectée ou si aucun programme d’installation compatible n’est disponible, l’opération s’arrête avant toute écriture du micrologiciel.
 
 <DeviceFlasher device="ossm" />

@@ -1,55 +1,53 @@
 ---
-title: „Flash oder Wiederherstellung OSSM Firmware“
-description: „Vorbereiten, Installieren, Überprüfen und Wiederherstellen der OSSM- oder RADR-Firmware mit den unterstützten Browser-Tools.“
+title: "OSSM-Firmware flashen oder wiederherstellen"
+description: "OSSM- oder RADR-Firmware mit den unterstützten Browser-Tools vorbereiten, installieren, prüfen und wiederherstellen."
 ---
 
-Verwenden Sie das Firmware-Flashen, um ein Gerät wiederherzustellen oder wenn Sie vom Support von Research and Desire dazu aufgefordert werden. Für die alltägliche Steuerung ist kein Blinken erforderlich.
+Flashen Sie die Firmware, um ein Gerät wiederherzustellen oder wenn der Support von Research and Desire Sie dazu auffordert. Für den täglichen Gebrauch müssen Sie nichts flashen.
 
 ## Wählen Sie das richtige Werkzeug
 
-- [OSSM web flasher](/ossm/tools/web-flasher) für die Steuerplatine OSSM
-- [RADR web flasher](/radr/tools/web-flasher) für die drahtlose Fernbedienung
-- [OSSM BLE controller](/ossm/tools/web-controller) zur Browsersteuerung ohne Flashen
-- [OSSM Funscript Player](/ossm/tools/funscript-player) für lokal synchronisierte Wiedergabe
-- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) nur für unterstützte Motorkonfiguration
+- [OSSM Web Flasher](/ossm/tools/web-flasher) für die Steuerplatine des OSSM
+- [RADR Web Flasher](/radr/tools/web-flasher) für die kabellose Fernbedienung
+- [OSSM Web Controller](/ossm/tools/web-controller) zum Steuern im Browser, ohne zu flashen
+- [OSSM Funscript Player](/ossm/tools/funscript-player) zum synchronen Abspielen lokaler Dateien
+- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) nur für unterstützte Motoren
 
 ## Anforderungen
 
-- Desktop Chrome oder Edge mit Web Serial-Unterstützung
+- Chrome oder Edge auf einem Computer, mit Web Serial
 - Ein USB-Datenkabel, kein reines Ladekabel
-- Stabile Computerleistung und eine unterbrechungsfreie USB-Verbindung
-- Das genaue im Flasher ausgewählte Gerät
-– Es ist Zeit, Wi-Fi oder Geräteeinstellungen erneut einzugeben, wenn das installierte Image sie zurücksetzt
+- Eine stabile Stromversorgung des Computers und eine durchgehende USB-Verbindung
+- Der Flasher für genau Ihr Gerät
+- Name und Passwort Ihres WLANs, falls Sie das WLAN neu einrichten müssen
 
-<Callout type="error" title="Machen Sie das Gerät vor dem USB-Flashen sicher">
+<Callout type="error" title="Machen Sie die Maschine sicher, bevor Sie über USB flashen">
 
-Stoppen Sie alle Bewegungen, entfernen Sie Personen, trennen Sie den Motor von OSSM und schließen Sie nur die Steuerplatine oder die Fernbedienung über USB an. Während einer Sitzung nicht blinken.
+Stoppen Sie jede Bewegung, halten Sie alle Personen fern, trennen Sie die Stromversorgung des OSSM-Motors und schließen Sie nur die Steuerplatine oder die Fernbedienung über USB an. Flashen Sie nicht während einer Sitzung.
 
 </Callout>
 
 ## Stabile Firmware installieren
 
-1. Öffnen Sie den Flasher für das genaue Gerät.
-2. Belassen Sie **Modus** auf **Produktion (stabil)**, es sei denn, der Support hat einen bestimmten Entwicklungslink bereitgestellt.
-3. Wählen Sie **Verbinden & Flash** und wählen Sie den seriellen Port aus, der angezeigt wird, wenn das Gerät angeschlossen ist.
-4. Bestätigen Sie das Gerät und die Installation. Ziehen Sie nicht den Netzstecker, schließen Sie die Lasche nicht und lassen Sie den Computer nicht in den Ruhezustand versetzen.
-5. Warten Sie, bis das Installationsprogramm den Abschluss meldet.
-
-Der Flasher installiert das stabile Manifest, das zum Zeitpunkt der Ausführung verfügbar ist. Die Seite verspricht keine Versionsnummer; Notieren Sie die vom Gerät nach dem Neustart angezeigte Version.
+1. Öffnen Sie den Flasher für Ihr Gerät.
+2. Lassen Sie unter **Approved channel** die Auswahl **Production (Stable)** stehen, sofern der Support Sie nicht um eine andere bittet. Daneben steht die Version, die installiert wird. Lassen Sie beim OSSM auch **Official R+D firmware** ausgewählt.
+3. Wählen Sie **Connect & Flash** und dann den seriellen Anschluss, der erscheint, wenn das Gerät angeschlossen ist.
+4. Bestätigen Sie das Gerät und die Installation. Wenn ein Kästchen **Erase device** erscheint, haken Sie es nicht an: So behält das Gerät sein WLAN und seine Einstellungen. Ziehen Sie das Kabel nicht ab, schließen Sie den Tab nicht und lassen Sie den Computer nicht in den Ruhezustand gehen.
+5. Warten Sie, bis das Installationsprogramm meldet, dass es fertig ist.
 
 ## Erfolg überprüfen
 
-1. Trennen Sie USB, schließen Sie die normale Stromanordnung wieder an und starten Sie mit leerem Bewegungspfad neu.
-2. Bestätigen Sie, dass das Gerät startet und eine Firmware-Version anzeigt.
-3. Konfigurieren Sie Wi-Fi neu oder koppeln Sie es nur, wenn das Gerät dies anfordert.
-4. Bestätigen Sie bei OSSM vor der Verwendung die unbelastete Referenzfahrt, minimale Bewegung und Stopp.
+1. Trennen Sie USB, schließen Sie die normale Stromversorgung wieder an und starten Sie das Gerät neu. Der Bewegungsbereich muss dabei frei sein.
+2. Prüfen Sie, ob das Gerät startet. Der OSSM zeigt beim Start kurz seine Firmware-Version, unten links auf dem Bildschirm der kabelgebundenen Fernbedienung. Die RADR zeigt ihre Version nicht an.
+3. Richten Sie WLAN oder Kopplung nur dann neu ein, wenn das Gerät danach fragt.
+4. Lassen Sie den OSSM seine Referenzfahrt ohne Aufsatz machen, probieren Sie einen langsamen Hub und prüfen Sie, dass Sie ihn anhalten können, bevor Sie ihn benutzen.
 
 ## Wenn das Flashen fehlschlägt
 
-- Lassen Sie das Installationsprogramm geöffnet und schließen Sie das Kabel erneut an, um den richtigen seriellen Anschluss zu ermitteln.
-- Versuchen Sie es mit einem anderen bekanntermaßen datenfähigen Kabel oder einem direkten Computeranschluss. Vermeiden Sie einen Hub ohne Stromversorgung.
-- Schließen Sie andere Registerkarten oder Programme über die serielle Schnittstelle.
-- Versuchen Sie es einmal erneut mit dem stabilen Image. Wechseln Sie nicht durch Entwicklungszweige.
-- Wenn das Gerät nicht mehr startet oder wiederholtes stabiles Flashen fehlschlägt, halten Sie an und senden Sie eine E-Mail an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) mit Gerätetyp, angezeigter Version, Browser, Betriebssystem, Installationsmeldung und ob die Einstellungen gelöscht wurden.
+- Lassen Sie das Installationsprogramm geöffnet und stecken Sie das Kabel neu ein, um den richtigen seriellen Anschluss zu erkennen.
+- Versuchen Sie es mit einem anderen Datenkabel oder einem Anschluss direkt am Computer. Vermeiden Sie einen Hub ohne eigene Stromversorgung.
+- Schließen Sie andere Tabs oder Programme, die den seriellen Anschluss benutzen.
+- Versuchen Sie es noch einmal mit **Production (Stable)**. Probieren Sie nicht einen Kanal nach dem anderen aus.
+- Wenn das Gerät nicht mehr startet oder das Flashen wieder fehlschlägt, hören Sie auf und schreiben Sie an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Nennen Sie das Gerät, die Version, die Sie installieren wollten, Ihren Browser und Ihr Betriebssystem, die Meldung des Installationsprogramms und ob Sie das Gerät gelöscht haben.
 
-**Anwendbarkeit:** Browseranforderungen und verfügbare Manifeste können sich ändern. Zuletzt überprüft am 16. August 2026.
+Browser und Firmware-Versionen ändern sich. Zuletzt überprüft am 24. Dezember 2026.

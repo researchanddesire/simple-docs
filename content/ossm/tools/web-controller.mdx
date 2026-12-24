@@ -1,10 +1,20 @@
 ---
-title: "OSSM BLE Controller"
-description: "Control an OSSM from desktop Chrome or Edge over the legacy Web Bluetooth channels."
+title: "OSSM Web Controller"
+description: "Control your OSSM from Chrome or Edge over Bluetooth, without a remote."
 ---
 
 import { OssmBleController } from "@repo/device-tools/ossm-ble-controller";
 
-Control an OSSM directly from a compatible desktop browser over the legacy OSSM Web Bluetooth channels.
+Control your OSSM from your browser, over Bluetooth. This works in Chrome and Edge, on a computer or an Android phone. It does not work in Safari or Firefox, or on an iPhone or iPad. You don't need an account.
+
+1. Connect your OSSM to power and let it home.
+2. Select **Connect** and choose your OSSM in the browser's list.
+3. Select **Simple Penetration** or **Stroke Engine**, then raise **Speed** slowly.
+
+<Callout type="warn" title="Know how to stop it">
+
+**STOP**, above the controls, stops the OSSM. If you close this page or lose the connection, an up-to-date OSSM slows down and stops by itself. Don't count on either while the OSSM homes. In an emergency, unplug the power supply.
+
+</Callout>
 
 <OssmBleController />

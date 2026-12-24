@@ -1,31 +1,31 @@
 ---
-title: „RADR Web Flasher“
-description: „Installieren Sie die aktuelle stabile RADR-Firmware über USB oder stellen Sie eine Fernbedienung wieder her, deren Support Sie zum erneuten Flashen aufgefordert hat.“
+title: "RADR Web Flasher"
+description: "Installieren Sie die aktuelle stabile RADR-Firmware über USB, oder stellen Sie eine Fernbedienung wieder her, wenn der Support Sie darum gebeten hat."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Verwenden Sie dieses Tool, um RADR-Firmware direkt von einem Desktop-Browser über USB-C zu installieren oder wiederherzustellen.
+Mit diesem Tool installieren oder erneuern Sie die Firmware der RADR über USB-C, direkt im Browser eines Computers.
 
-<Callout type="info" title="Verwenden Sie Chrome oder Edge auf einem Desktop-Computer">
+<Callout type="info" title="Verwenden Sie Chrome oder Edge auf einem Computer">
 
-Web Serial ist in Safari, Firefox oder mobilen Browsern nicht verfügbar. Verwenden Sie ein datenfähiges USB-C-Kabel und schließen Sie alle anderen Apps, die den seriellen Port verwenden.
+Web Serial gibt es nicht in Safari, Firefox oder Browsern auf dem Handy. Verwenden Sie ein datenfähiges USB-C-Kabel und schließen Sie alle anderen Apps, die den seriellen Anschluss benutzen.
 
 </Callout>
 
 ## Vor dem Verbinden
 
-1. Stoppen und trennen Sie alle gesteuerten Geräte.
-2. Beachten Sie die aktuelle Firmware-Version und Einstellungen, ob RADR noch starten kann.
-3. Verwenden Sie ein Datenkabel vom Typ USB, kein reines Ladekabel, und schließen Sie es nach Möglichkeit direkt an den Computer an.
-4. Lassen Sie den Browser-Tab geöffnet und das Kabel angeschlossen, bis das Tool den Abschluss meldet.
+1. Halten Sie das gesteuerte Gerät an und trennen Sie es.
+2. Schalten Sie die RADR ein.
+3. Verwenden Sie ein USB-Datenkabel, kein reines Ladekabel, und schließen Sie es möglichst direkt am Computer an.
+4. Lassen Sie den Tab geöffnet und das Kabel angeschlossen, bis das Tool meldet, dass es fertig ist.
 
-Durch das Flashen kann die Gerätefirmware ersetzt und Einstellungen zurückgesetzt werden. Die vom Tool angezeigte Version ist für diesen Vorgang maßgeblich; Auf dieser Seite ist keine aktuelle Version fest codiert.
+Lassen Sie unter **Approved channel** die Auswahl **Production (Stable)** stehen, sofern der Support Sie nicht um eine andere bittet. Daneben steht die Version, die installiert wird. Wenn das Installationsprogramm ein Kästchen **Erase device** zeigt, haken Sie es nicht an: So behält die RADR ihr WLAN und ihre Einstellungen.
 
 <DeviceFlasher device="radr" />
 
-## Überprüfen oder wiederherstellen
+## Prüfen oder wiederherstellen
 
-Schalten Sie RADR nach einem erfolgreichen Flash aus und wieder ein, bestätigen Sie die Startversion und überprüfen Sie die Menüs, bevor Sie ein Gerät erneut anschließen. Unbelastet wieder anschließen, den niedrigsten Ausgang testen und stoppen.
+Schalten Sie die RADR nach dem Flashen aus und wieder ein und prüfen Sie, ob sie startet und nach Geräten sucht. Ihre Version zeigt sie nicht an. Ist sie mit dem WLAN verbunden, steht unter **Settings > Update Device** die Meldung **Up to Date**, wenn Sie die neueste Version haben. Verbinden Sie danach Ihren OSSM oder Ihr Toy wieder. Beginnen Sie ohne Aufsatz mit der niedrigsten Einstellung und prüfen Sie, dass Sie das Gerät anhalten können.
 
-Wenn kein serielles Gerät angezeigt wird, schließen Sie andere serielle Tools, schließen Sie das Kabel erneut an, versuchen Sie es mit einem anderen datenfähigen Kabel oder USB-Anschluss und öffnen Sie Chrome oder Edge erneut. Wenn das Flashen wiederholt fehlschlägt, beenden Sie den erneuten Versuch und senden Sie den Browser, das Betriebssystem, die ausgewählte Version und die letzte Tool-Nachricht an [support](https://www.researchanddesire.com/pages/contact-us).
+Wenn kein serielles Gerät erscheint, schließen Sie andere serielle Tools, stecken Sie das Kabel neu ein, versuchen Sie es mit einem anderen Datenkabel oder USB-Anschluss und öffnen Sie Chrome oder Edge neu. Wenn das Flashen mehrmals fehlschlägt, hören Sie auf und schicken Sie dem [Support](https://www.researchanddesire.com/pages/contact-us) den Browser, das Betriebssystem, die gewählte Version und die letzte Meldung des Tools.
