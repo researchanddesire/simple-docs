@@ -9,7 +9,7 @@ Use firmware flashing to recover a device or when Research and Desire support di
 
 - [OSSM web flasher](/ossm/tools/web-flasher) for the OSSM control board
 - [RADR web flasher](/radr/tools/web-flasher) for the wireless remote
-- [OSSM BLE controller](/ossm/tools/web-controller) for browser control without flashing
+- [OSSM Web Controller](/ossm/tools/web-controller) for browser control without flashing
 - [OSSM Funscript Player](/ossm/tools/funscript-player) for local synchronized playback
 - [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) only for supported motor configuration
 
@@ -19,7 +19,7 @@ Use firmware flashing to recover a device or when Research and Desire support di
 - A USB data cable, not a charge-only cable
 - Stable computer power and an uninterrupted USB connection
 - The exact device selected in the flasher
-- Time to re-enter Wi-Fi or device settings if the installed image resets them
+- Your Wi-Fi name and password, in case you have to set up Wi-Fi again
 
 <Callout type="error" title="Make the machine safe before USB flashing">
 
@@ -30,26 +30,24 @@ Stop all motion, move people clear, disconnect OSSM motor power, and connect onl
 ## Install stable firmware
 
 1. Open the flasher for the exact device.
-2. Leave **Mode** set to **Production (Stable)** unless support supplied a specific development link.
+2. Under **Approved channel**, keep **Production (Stable)** unless support asked you to use another one. The version that will be installed is shown next to it. For the OSSM, also keep **Official R+D firmware**.
 3. Select **Connect & Flash** and choose the serial port that appears when the device is connected.
-4. Confirm the device and installation. Do not unplug, close the tab, or let the computer sleep.
+4. Confirm the device and installation. If you see an **Erase device** box, leave it unchecked, so that the device keeps its Wi-Fi and settings. Do not unplug, close the tab, or let the computer sleep.
 5. Wait for the installer to report completion.
-
-The flasher installs the stable manifest available at the time you run it. The page does not promise a version number; record the version shown by the device after restart.
 
 ## Verify success
 
 1. Disconnect USB, reconnect the normal power arrangement, and restart with the motion path empty.
-2. Confirm the device boots and shows a firmware version.
-3. Reconfigure Wi-Fi or pairing only if the device requests it.
-4. For OSSM, confirm unloaded homing, minimum motion, and Stop before use.
+2. Confirm that the device starts. The OSSM shows its firmware version for a moment when it starts, in the bottom left corner of the Wired Remote's screen. The RADR does not show its version.
+3. Set up Wi-Fi or pairing again only if the device asks for it.
+4. For the OSSM, let it home with nothing attached, try a slow stroke, and check that you can stop it before you use it.
 
 ## If flashing fails
 
 - Keep the installer open and reconnect the cable to identify the correct serial port.
 - Try another known data-capable cable or direct computer port; avoid an unpowered hub.
 - Close other tabs or programs using the serial port.
-- Retry the stable image once. Do not cycle through development branches.
-- If the device no longer boots or repeated stable flashing fails, stop and email [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) with device type, displayed version, browser, operating system, installer message, and whether settings were erased.
+- Try **Production (Stable)** once more. Do not try one channel after another.
+- If the device no longer starts or flashing fails again, stop and email [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) with the device, the version you tried to install, your browser and operating system, the installer's message, and whether you erased the device.
 
-**Applicability:** browser requirements and available manifests can change. Last reviewed 16 August 2026.
+Browsers and firmware versions change. Last reviewed 24 December 2026.

@@ -38,24 +38,30 @@ RADR only supports 2.4GHz WiFi networks. If your router broadcasts both 2.4GHz a
 From the main menu on your RADR:
 
 1. Select **Settings** using the right knob and button
-2. Select **WiFi Settings**
+2. Select **WiFi Settings** ![Settings menu of the Wireless Remote with WiFi Settings selected](../../../img/wireless-remote-wifi-connectivity-wifi-settings-unannotated.png)
 
-Your RADR will create its own temporary WiFi network for setup.
+Your RADR creates its own temporary WiFi network for setup, called **RADR Setup**. Keep this page open until you have finished: the network is only there while the page is.
 
 ### Step 2: Connect to RADR's Setup Network
 
-A QR code appears on your RADR's screen. You have two options:
+A QR code and a password appear on your RADR's screen. You have two options:
 
 **Option A: Scan the QR Code (Easiest)**
 
-Use your phone's camera to scan the QR code. Your phone will automatically connect to RADR's setup network.
+Use your phone's camera to scan the QR code. Your phone will automatically connect to RADR's setup network. If the camera doesn't recognize the code, use Option B.
 
 **Option B: Connect Manually**
 
 On your phone or tablet, go to WiFi settings and connect to:
 
-- **Network Name:** RADR Setup
-- **Password:** None (open network)
+- **Network Name:** RADR Setup ![WiFi settings of a phone with a red circle around the network "RADR Setup"](../../../img/RADR-wifi-setup-annotated.png)
+- **Password:** the 10 letters and digits on RADR's screen. All letters are lowercase. RADR makes up a new password every time you open the page
+
+<Callout type="info" title={"There is no password on the screen"}>
+
+Then your RADR has older firmware, and its setup network is open. Join it without a password, and [update your RADR](/radr/guides/user-guide/updating-your-device) once it is on your WiFi.
+
+</Callout>
 
 ### Step 3: Enter Your WiFi Details
 
@@ -69,17 +75,24 @@ If the page doesn't open automatically, open your browser and go to **192.168.4.
 
 On the configuration page:
 
-1. Select your home WiFi network from the list
-2. Enter your WiFi password
-3. Tap **Save**
+1. Tap **Configure WiFi** ![RADR Setup page with a red circle around the Configure WiFi button](../../../img/radr-setup-configure-wifi.png)
+2. Select your home WiFi network from the list
+3. Enter your WiFi password
+4. Tap **Save** ![Setup page with the WiFi networks it found, the SSID and password fields, and a red circle around the Save button](../../../img/RADR-WiFi-network-selection-annotated.png)
 
 ### Step 4: Wait for Confirmation
 
 RADR will connect to your WiFi network. When successful, you'll see:
 
-**"WiFi Connected"** on the screen
+**"Wi-Fi Connected"** on the screen
 
-Your RADR is now ready to receive updates!
+Your RADR is now ready to receive updates! Press the left button (**Back**) to return to the settings.
+
+<Callout type="info" title={"This connects the remote, not your OSSM"}>
+
+Your OSSM has its own WiFi setup. See [connecting your OSSM to WiFi](/ossm/how-to-use#connecting-your-device-to-wifi).
+
+</Callout>
 
 ## Troubleshooting
 
@@ -88,7 +101,8 @@ Your RADR is now ready to receive updates!
 - Make sure you're connected to "RADR Setup" (check your phone's WiFi settings)
 - Try opening a browser and going to **192.168.4.1**
 - Wait a few seconds after connecting — the page may take a moment to load
-- If the page still doesn't appear, restart WiFi Settings on your RADR and try again
+- Turn off any VPN or private DNS on your phone until you're done
+- If the page still doesn't appear, open WiFi Settings on your RADR again. Your phone then needs the new password on the screen
 
 </Callout>
 
@@ -112,18 +126,17 @@ Your RADR is now ready to receive updates!
 
 <Callout type="info" title={"The setup times out before I can connect"}>
 
-The WiFi setup portal has a 30-second timeout. If it closes before you finish:
+RADR closes its setup network when nobody has used the setup page for five minutes, when you tap **Exit** there, and when you leave the page on RADR. If it closes before you finish:
 
 1. Go back to **Settings > WiFi Settings** on your RADR
-2. The setup process will restart
-3. Have your WiFi password ready to enter quickly
+2. Join "RADR Setup" again with the new password on the screen
 
 </Callout>
 
 <Callout type="info" title={"I connected but RADR says it's not online"}>
 
 - Check that your home WiFi has internet access
-- Try restarting your RADR (Settings > Restart Device)
+- Restart your RADR (Settings > Restart Device). It joins your saved network again when it starts
 - Re-run the WiFi setup process
 
 </Callout>

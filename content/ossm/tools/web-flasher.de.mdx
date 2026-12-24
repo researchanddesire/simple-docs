@@ -1,20 +1,20 @@
 ---
-title: „OSSM Web Flasher“
-description: „Installieren Sie die aktuelle stabile OSSM-Firmware über USB oder stellen Sie eine Steuerplatine wieder her, deren Support Sie zum erneuten Flashen aufgefordert hat.“
+title: "OSSM Web Flasher"
+description: "Installieren Sie die aktuelle stabile OSSM-Firmware über USB, oder stellen Sie eine Steuerplatine wieder her, wenn der Support Sie darum gebeten hat."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Verwenden Sie dieses Tool, um die Firmware OSSM direkt von einem Desktop-Browser über USB zu installieren oder wiederherzustellen.
+Mit diesem Tool installieren oder erneuern Sie die Firmware des OSSM über USB, direkt im Browser eines Computers.
 
-<Callout type="warn" title="Flash nur auf Anweisung des Supports">
+<Callout type="warn" title="Nur flashen, wenn der Support Sie darum bittet">
 
-Verwenden Sie Chrome oder Edge, ein datenfähiges USB-Kabel und eine stabile Stromversorgung. Stoppen Sie den OSSM und trennen Sie die Motorstromversorgung, bevor Sie USB anschließen.
+Verwenden Sie Chrome oder Edge, ein datenfähiges USB-Kabel und eine stabile Stromversorgung. Halten Sie den OSSM an und trennen Sie die Stromversorgung des Motors, bevor Sie USB anschließen.
 
 </Callout>
 
-Das Flashen ersetzt die installierte Firmware und erfordert möglicherweise eine erneute Eingabe von Wi-Fi oder Geräteeinstellungen. Lesen Sie [Flash or recover OSSM firmware](/ossm/tools) zur Vorbereitung, Erfolgsprüfung und Fehlerbehebung, bevor Sie fortfahren.
+Das Flashen ersetzt die installierte Firmware. Wenn das Installationsprogramm ein Kästchen **Erase device** zeigt, haken Sie es nicht an: So behält der OSSM sein WLAN und seine Einstellungen. Lesen Sie zuerst [OSSM-Firmware flashen oder wiederherstellen](/ossm/tools). Dort stehen die Vorbereitung, die Prüfung danach und was Sie tun können, wenn etwas fehlschlägt.
 
-Nach der Auswahl des USB-Geräts misst der Flasher dessen Flash-Speicher und wählt automatisch die freigegebene Firmware für **4 MB (V1)** oder **16 MB (V2)** im gewählten Kanal. V1 verzichtet auf Bluetooth, damit die Firmware in 4 MB passt. Wenn die Kapazität nicht erkannt wird oder kein passendes Installationspaket verfügbar ist, stoppt der Vorgang, bevor Firmware geschrieben wird.
+Nach der Auswahl des USB-Geräts misst der Flasher dessen Flash-Speicher und wählt automatisch die freigegebene Firmware für **4 MB (V1)** oder **16 MB (V2)** im gewählten Kanal. Wenn die Kapazität nicht erkannt wird oder kein passendes Installationspaket verfügbar ist, stoppt der Vorgang, bevor Firmware geschrieben wird.
 
 <DeviceFlasher device="ossm" />

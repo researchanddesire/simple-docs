@@ -1,55 +1,53 @@
 ---
-title: "Flashen of herstellen OSSM Firmware"
-description: "Bereid, installeer, verifieer en herstel OSSM- of RADR-firmware met de ondersteunde browsertools."
+title: "OSSM-firmware flashen of herstellen"
+description: "OSSM- of RADR-firmware voorbereiden, installeren, controleren en herstellen met de ondersteunde browsertools."
 ---
 
-Gebruik het flashen van firmware om een apparaat te herstellen of wanneer Research and Desire-ondersteuning u daartoe opdracht geeft. Bij dagelijkse bediening is knipperen niet nodig.
+Flash de firmware om een apparaat te herstellen, of wanneer de ondersteuning van Research and Desire u daarom vraagt. Voor dagelijks gebruik hoeft u niets te flashen.
 
 ## Kies het juiste gereedschap
 
-- [OSSM web flasher](/ossm/tools/web-flasher) voor de OSSM besturingskaart
-- [RADR web flasher](/radr/tools/web-flasher) voor de draadloze afstandsbediening
-- [OSSM BLE controller](/ossm/tools/web-controller) voor browserbediening zonder knipperen
-- [OSSM Funscript Player](/ossm/tools/funscript-player) voor lokaal gesynchroniseerd afspelen
-- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) alleen voor ondersteunde motorconfiguratie
+- [OSSM Web Flasher](/ossm/tools/web-flasher) voor de besturingskaart van de OSSM
+- [RADR Web Flasher](/radr/tools/web-flasher) voor de draadloze afstandsbediening
+- [OSSM Web Controller](/ossm/tools/web-controller) om de OSSM vanuit de browser te bedienen, zonder te flashen
+- [OSSM Funscript-speler](/ossm/tools/funscript-player) om lokale bestanden synchroon af te spelen
+- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) alleen voor ondersteunde motoren
 
 ## Vereisten
 
-- Desktop Chrome of Edge met Web Serial ondersteuning
-- Een USB datakabel, geen oplaadkabel
-- Stabiele computerkracht en een ononderbroken USB verbinding
-- Het exacte apparaat dat in de flitser is geselecteerd
-- Tijd om Wi-Fi of apparaatinstellingen opnieuw in te voeren als de geïnstalleerde image deze opnieuw instelt
+- Chrome of Edge op een computer, met Web Serial
+- Een USB-datakabel, geen kabel die alleen oplaadt
+- Een stabiele stroomvoorziening van de computer en een ononderbroken USB-verbinding
+- De flasher voor precies uw apparaat
+- De naam en het wachtwoord van uw wifi, voor het geval dat u de wifi opnieuw moet instellen
 
-<Callout type="error" title="Maak de machine veilig voordat u USB-flasht">
+<Callout type="error" title="Maak de machine veilig voordat u via USB flasht">
 
-Stop alle bewegingen, verplaats mensen, ontkoppel de motorvoeding van OSSM en sluit alleen de besturingskaart of de afstandsbediening aan via USB. Flits niet tijdens een sessie.
+Stop alle beweging, houd iedereen uit de buurt, koppel de voeding van de OSSM-motor los en sluit alleen de besturingskaart of de afstandsbediening aan via USB. Flash niet tijdens een sessie.
 
 </Callout>
 
 ## Installeer stabiele firmware
 
-1. Open het knipperlicht voor het exacte apparaat.
-2. Laat **Modus** ingesteld op **Productie (stabiel)** tenzij ondersteuning een specifieke ontwikkelingslink heeft geleverd.
-3. Selecteer **Connect & Flash** en kies de seriële poort die verschijnt wanneer het apparaat is aangesloten.
-4. Bevestig het apparaat en de installatie. Koppel de computer niet los, sluit het tabblad niet en laat de computer niet in de sluimerstand staan.
-5. Wacht tot het installatieprogramma de voltooiing rapporteert.
-
-De flasher installeert het stabiele manifest dat beschikbaar is op het moment dat u het uitvoert. De pagina belooft geen versienummer; registreer de versie die door het apparaat wordt weergegeven na het opnieuw opstarten.
+1. Open de flasher voor uw apparaat.
+2. Laat onder **Approved channel** de keuze **Production (Stable)** staan, tenzij de ondersteuning u om een andere vraagt. Ernaast staat de versie die wordt geïnstalleerd. Laat bij de OSSM ook **Official R+D firmware** staan.
+3. Kies **Connect & Flash** en daarna de seriële poort die verschijnt wanneer het apparaat is aangesloten.
+4. Bevestig het apparaat en de installatie. Verschijnt er een vakje **Erase device**, vink het dan niet aan: zo houdt het apparaat zijn wifi en instellingen. Trek de kabel niet los, sluit het tabblad niet en laat de computer niet in slaapstand gaan.
+5. Wacht tot het installatieprogramma meldt dat het klaar is.
 
 ## Controleer succes
 
-1. Koppel USB los, sluit de normale stroomvoorziening weer aan en start opnieuw op terwijl het bewegingspad leeg is.
-2. Controleer of het apparaat opstart en een firmwareversie weergeeft.
-3. Configureer Wi-Fi opnieuw of koppel alleen als het apparaat daarom vraagt.
-4. Voor OSSM: bevestig vóór gebruik de onbelaste homing, minimale beweging en Stop.
+1. Koppel USB los, sluit de normale stroomvoorziening weer aan en start het apparaat opnieuw op. Zorg dat het bewegingsbereik vrij is.
+2. Controleer of het apparaat start. De OSSM toont bij het starten kort zijn firmwareversie, linksonder op het scherm van de bedrade afstandsbediening. De RADR toont zijn versie niet.
+3. Stel wifi of de koppeling alleen opnieuw in als het apparaat daarom vraagt.
+4. Laat de OSSM zonder opzetstuk homen, probeer een langzame slag en controleer of u hem kunt stoppen voordat u hem gebruikt.
 
-## Als het knipperen mislukt
+## Als het flashen mislukt
 
-- Houd het installatieprogramma geopend en sluit de kabel opnieuw aan om de juiste seriële poort te identificeren.
-- Probeer een andere bekende datakabel of directe computerpoort; vermijd een hub zonder stroom.
-- Sluit andere tabbladen of programma's via de seriële poort.
-- Probeer het stabiele beeld één keer opnieuw. Fiets niet door ontwikkelingstakken.
-- Als het apparaat niet meer opstart of herhaaldelijk stabiel knipperen mislukt, stop dan en stuur een e-mail naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) met het apparaattype, de weergegeven versie, de browser, het besturingssysteem, het installatiebericht en of de instellingen zijn gewist.
+- Houd het installatieprogramma open en sluit de kabel opnieuw aan om de juiste seriële poort te vinden.
+- Probeer een andere datakabel of een poort rechtstreeks op de computer; vermijd een hub zonder eigen voeding.
+- Sluit andere tabbladen of programma's die de seriële poort gebruiken.
+- Probeer het nog één keer met **Production (Stable)**. Probeer niet het ene kanaal na het andere.
+- Start het apparaat niet meer of mislukt het flashen opnieuw, stop dan en schrijf naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Vermeld het apparaat, de versie die u wilde installeren, uw browser en besturingssysteem, de melding van het installatieprogramma en of u het apparaat hebt gewist.
 
-**Toepasselijkheid:** browservereisten en beschikbare manifesten kunnen veranderen. Laatst beoordeeld op 16 augustus 2026.
+Browsers en firmwareversies veranderen. Laatst beoordeeld op 24 december 2026.

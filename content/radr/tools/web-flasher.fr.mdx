@@ -1,31 +1,31 @@
 ---
 title: "Flasheur Web RADR"
-description: "Installez le micrologiciel RADR stable actuel sur USB ou récupérez une télécommande que le support vous a demandé de reflasher."
+description: "Installez par USB le micrologiciel stable actuel de la RADR, ou récupérez une télécommande que l'assistance vous a demandé de reflasher."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel RADR directement à partir d'un navigateur de bureau via USB-C.
+Utilisez cet outil pour installer ou récupérer le micrologiciel de la RADR par USB-C, directement depuis le navigateur d'un ordinateur.
 
-<Callout type="info" title="Utiliser Chrome ou Edge sur un ordinateur de bureau">
+<Callout type="info" title="Utilisez Chrome ou Edge sur un ordinateur">
 
-Web Serial n'est pas disponible dans Safari, Firefox ou les navigateurs mobiles. Utilisez un câble USB-C compatible données et fermez toute autre application utilisant le port série.
+Web Serial n'est pas disponible dans Safari, Firefox ou les navigateurs mobiles. Utilisez un câble USB-C compatible données et fermez toute autre application qui utilise le port série.
 
 </Callout>
 
-## Avant de vous connecter
+## Avant de connecter la télécommande
 
-1. Arrêtez et déconnectez tout appareil contrôlé.
-2. Notez la version actuelle du micrologiciel et les paramètres si RADR peut toujours démarrer.
-3. Utilisez un câble de données USB, et non un câble de charge uniquement, et connectez-le directement à l'ordinateur lorsque cela est possible.
-4. Gardez l'onglet du navigateur ouvert et le câble connecté jusqu'à ce que l'outil signale la fin.
+1. Arrêtez l'appareil contrôlé et déconnectez-le.
+2. Allumez la RADR.
+3. Utilisez un câble de données USB, et non un câble de charge uniquement, et branchez-le si possible directement sur l'ordinateur.
+4. Gardez l'onglet ouvert et le câble branché jusqu'à ce que l'outil indique qu'il a terminé.
 
-Le clignotement peut remplacer le micrologiciel de l'appareil et réinitialiser les paramètres. La version affichée par l'outil fait autorité pour cette opération ; cette page ne code pas en dur une version actuelle.
+Sous **Approved channel**, gardez **Production (Stable)**, sauf si l'assistance vous demande un autre choix. La version qui sera installée est indiquée à côté. Si le programme d'installation affiche une case **Erase device**, ne la cochez pas : la RADR garde ainsi son Wi-Fi et ses réglages.
 
 <DeviceFlasher device="radr" />
 
 ## Vérifier ou récupérer
 
-Après un flash réussi, redémarrez RADR, confirmez la version de démarrage et vérifiez ses menus avant de reconnecter un appareil. Reconnectez-vous déchargé et testez la sortie la plus basse et arrêtez-vous.
+Après le flashage, éteignez puis rallumez la RADR et vérifiez qu'elle démarre et recherche des appareils. Elle n'affiche pas sa version. Si elle est connectée au Wi-Fi, **Settings > Update Device** affiche **Up to Date** lorsque vous avez la dernière version. Reconnectez ensuite votre OSSM ou votre jouet. Commencez sans accessoire, au réglage le plus bas, et vérifiez que vous pouvez l'arrêter.
 
-Si aucun périphérique série n'apparaît, fermez les autres outils série, reconnectez le câble, essayez un autre câble compatible données ou un port USB, puis rouvrez Chrome ou Edge. Si le clignotement échoue à plusieurs reprises, arrêtez de réessayer et envoyez le navigateur, le système d'exploitation, la version sélectionnée et le dernier message de l'outil à [support](https://www.researchanddesire.com/pages/contact-us).
+Si aucun périphérique série n'apparaît, fermez les autres outils série, rebranchez le câble, essayez un autre câble de données ou un autre port USB, puis rouvrez Chrome ou Edge. Si le flashage échoue à plusieurs reprises, arrêtez et envoyez le navigateur, le système d'exploitation, la version sélectionnée et le dernier message de l'outil à [l'assistance](https://www.researchanddesire.com/pages/contact-us).

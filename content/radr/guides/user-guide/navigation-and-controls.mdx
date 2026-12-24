@@ -15,9 +15,9 @@ RADR has the following physical controls:
 ### Front Face
 - **320x240 Full-Color LCD** — Centered on the device
 - **Three Under-Screen Buttons:**
-  - **Left Button** — Home / Back
+  - **Left Button** — Back / Cancel, or **Menu** on the OSSM control screens
   - **Middle Button** — Pause (press) / Device Stopped (hold, on the Stroke Engine and toy control screens)
-  - **Right Button** — Menu / OK / Select
+  - **Right Button** — Select / OK, or **Patterns** on the Stroke Engine screen
 
 ### Sides
 - **Left Encoder (Knob)** — Always controls speed or primary parameter
@@ -25,7 +25,11 @@ RADR has the following physical controls:
 
 ## Main Menu
 
-The main menu is your starting point after powering on RADR. It offers three options:
+When you power on RADR, it first searches for nearby devices. Press the left button to leave the search or the device list and open the main menu.
+
+The main menu has two tabs, **OSSM** and **RADR**. Press a bumper to switch between them.
+
+### RADR Tab
 
 | Option | Icon | Description |
 |--------|------|-------------|
@@ -33,10 +37,26 @@ The main menu is your starting point after powering on RADR. It offers three opt
 | Settings | Gear | Access WiFi and device settings |
 | Sleep | Moon | Enter deep sleep mode to conserve battery |
 
+### OSSM Tab
+
+This tab opens first while an OSSM is connected. Without one, it says "No OSSM connected".
+
+| Option | Description |
+|--------|-------------|
+| Stroke Engine | Play with speed, depth, sensation, stroke and the patterns |
+| Warm Up Mode | Stroke Engine that starts with a low force limit. Only for an OSSM with an [OSSM Hat](/ossm/hat) |
+| Simple Penetration | Play with speed and stroke only |
+| Streaming | Let an app move the OSSM. See [OSSM Controls](/radr/guides/user-guide/ossm-controls#streaming) |
+| Pairing | Show the code that connects the OSSM to your R+D Dashboard account. The OSSM must be on WiFi |
+| Update OSSM | Install new firmware on the OSSM. The OSSM must be on WiFi |
+| Help | Show a QR code that opens the OSSM guides |
+| Restart OSSM | Reboot the OSSM |
+
 ### Navigation
 - **Right Encoder** — Scroll through menu options
 - **Right Button** — Select the highlighted option
-- **Left Button** — No action (already at top level)
+- **Left Button** — Return to the control screen when a device is connected, otherwise no action
+- **Bumpers** — Switch between the OSSM and RADR tabs
 
 ## Settings Menu
 
@@ -56,39 +76,18 @@ Access the settings menu from the main menu by selecting **Settings**.
 
 ## Screen States
 
-RADR uses a state machine to manage different screens. Here's the flow:
+From power on to playing, RADR shows these screens one after the other:
 
-```mermaid
-flowchart TD
-    Boot[Power On] --> MainMenu[Main Menu]
-    MainMenu --> DeviceSearch[Device Search]
-    MainMenu --> Settings[Settings Menu]
-    MainMenu --> Sleep[Deep Sleep]
-    
-    DeviceSearch --> DeviceList[Device List]
-    DeviceList --> Connecting[Connecting]
-    DeviceList --> MainMenu
-    
-    Connecting --> Control[Device Control]
-    Connecting --> DeviceList
-    
-    Control --> DeviceMenu[Device Menu]
-    Control --> DeviceStop[Device Stopped]
-    DeviceMenu --> Control
-    DeviceStop --> Control
-    DeviceStop --> MainMenu
-    
-    Settings --> WiFiSetup[WiFi Setup]
-    Settings --> MainMenu
-    WiFiSetup --> WiFiConnected[WiFi Connected]
-    WiFiConnected --> MainMenu
-    
-    Sleep --> Boot
-```
+1. **Device Search** — RADR looks for devices
+2. **Device List** — You pick the device
+3. **Device Connecting** — RADR connects to it
+4. **Device Control** — You play
+
+Press the left button during the search or on the device list to open the main menu instead. Waking RADR from sleep starts at the device search again.
 
 ### Device Search Screen
 
-When you select **Device Search** from the main menu:
+When you power on RADR or select **Device Search** from the main menu:
 
 1. RADR scans for 5 seconds
 2. Blue LEDs pulse during the scan
@@ -101,11 +100,12 @@ After scanning, you'll see a list of discovered devices:
 
 - **Right Encoder** — Scroll through the device list
 - **Right Button** — Connect to the selected device
+- **Middle Button** — Search again (**Retry**)
 - **Left Button** — Cancel and return to main menu
 
 <Callout type="info" title={"Info"}>
 
-Devices are shown by their advertised name. If a device has no name, it appears as "Unknown Device".
+Devices are shown by their advertised name. If a device has no name, it appears as "Unknown Device". If RADR found nothing, the list says "No devices found".
 
 </Callout>
 
@@ -134,7 +134,7 @@ Once connected, you enter the device control screen. The layout varies by device
 - Tab interface at top showing Depth, Sensation, Stroke modes
 - Left encoder dial for Speed
 - Right encoder dial for the active mode
-- Bottom buttons: Menu (disabled), Pause, Patterns
+- Bottom buttons: Menu (works when paused or at speed 0), Pause, Patterns
 
 **For Lovense:**
 - Single encoder dial for vibration intensity
@@ -149,6 +149,7 @@ For devices that support patterns (like OSSM), pressing the right button opens t
 - **Right Encoder** — Scroll through patterns
 - **Right Button** — Select the highlighted pattern
 - **Left Button** — Return to control screen without changing
+- **Middle Button** — No action. The left encoder still sets the speed: turn it to 0 to stop
 
 ### Device Stopped Screen
 
@@ -162,13 +163,13 @@ After you hold the middle button on a control screen, this confirmation screen a
 
 | Screen | Left Button | Middle Button | Right Button |
 |--------|------------|---------------|--------------|
-| Main Menu | — | — | Select option |
+| Main Menu | Back to control (if connected) | — | Select option |
 | Settings Menu | Back to main | — | Select option |
 | Device Search | Cancel | — | — |
-| Device List | Cancel | — | Connect |
-| Device Control | Menu (if enabled) | Pause/Stop | Patterns/Menu |
-| Device Menu | Back to control | Pause | Select pattern |
-| WiFi Setup | Cancel | — | — |
+| Device List | Cancel | Search again | Connect |
+| Device Control | Menu (when paused or at speed 0) | Pause/Stop | Patterns |
+| Device Menu | Back to control | — | Select pattern |
+| WiFi Setup | Back to settings | — | — |
 
 ## Encoder Behavior by Screen
 
@@ -184,7 +185,7 @@ After you hold the middle button on a control screen, this confirmation screen a
 
 <Callout type="idea" title={"Tip"}>
 
-You can access the main menu from most screens by pressing the left button repeatedly to go back.
+You can access the main menu from most screens by pressing the left button repeatedly to go back. On an OSSM control screen, pause first.
 
 </Callout>
 
@@ -196,7 +197,7 @@ The bumper buttons (top edge) switch between Depth, Sensation, and Stroke modes 
 
 <Callout type="warning" title={"Warning"}>
 
-RADR can only connect to one device at a time. To switch devices, disconnect the current device first by returning to the main menu.
+RADR can only connect to one device at a time. See [how to switch devices](/radr/guides/user-guide/device-scanning#one-device-at-a-time).
 
 </Callout>
 
