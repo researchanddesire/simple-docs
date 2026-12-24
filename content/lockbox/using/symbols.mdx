@@ -87,7 +87,7 @@ A small status indicator appears in the bottom-left corner of the lock icon. Whe
 
 
   </Frame>
-When the status indicator is **solid yellow**, the sensors have detected that the backplate is not in position. Attempting to lock in this state will fail.
+When the status indicator is a **yellow ring**, the sensors have detected that the backplate is not in position. Attempting to lock in this state will fail.
 
 ## Wi-Fi icon
 
@@ -118,7 +118,7 @@ In either case, you'll need to configure Wi-Fi by following the [Wi-Fi setup gui
 
 </Frame>
 
-This symbol confirms your device is connected to Wi-Fi and can access the internet.
+This symbol confirms your device is connected to Wi-Fi.
 
 <Callout type="info" title={"Note"}>
 
@@ -138,7 +138,7 @@ Check the status indicator in the bottom-left corner of the Wi-Fi icon to see if
 
 </Frame>
 
-A flashing yellow indicator means your device is connected to Wi-Fi but not yet connected to the dashboard server. Your device cannot receive keyholder commands in this state.
+A flashing yellow indicator means your device is connected to Wi-Fi but not to the dashboard. Your device cannot receive keyholder commands in this state.
 
 <Callout type="info" title={"Info"}>
 
@@ -148,30 +148,16 @@ The indicator checks two things: Wi-Fi connectivity AND server connection. Both 
 
 This can happen if:
 
-- **Your device hasn't been paired** — Follow the [pairing guide](/lockbox/quick-start/pairing) to complete setup.
 - **Your device just powered on** — Server connection typically takes 15–30 seconds, but can take up to 2 minutes depending on your location and network conditions.
+- **Your network has no internet connection** — Check whether other devices on the same network can open websites. If they can't, restart your router.
+- **Your network blocks the connection** — A VPN, strict router settings, or a work, hotel or guest network can do that. The Lockbox can't open the sign-in page that some of these networks show.
 - **Server connectivity issue** — Temporary server maintenance or network routing issues.
 
-<Callout type="warning" title={"Warning"}>
-
-If you've waited more than two minutes and still see the flashing yellow indicator, please contact support as this may indicate a server issue.
-
-</Callout>
-
-#### Status indicator: solid red
-
-A solid red indicator means your device is connected to the Wi-Fi network but cannot reach the internet. Your device cannot receive keyholder commands in this state.
-
-This typically indicates a network configuration issue rather than a device problem. Common causes include:
-
-- **Router has no internet connection** — Check that other devices on the same network can access the internet.
-- **Network firewall or filtering** — Some networks (corporate, hotel, or public Wi-Fi) block certain connections. Try a different network.
-- **Captive portal not completed** — Some networks require you to accept terms or log in through a browser before granting internet access.
-- **DNS or routing issues** — Your router may be misconfigured. Try restarting your router.
+To find out whether it's your network, connect the Lockbox to the hotspot of your phone. If the indicator turns green there, your network is the reason.
 
 <Callout type="warning" title={"Warning"}>
 
-If you see a red dot on multiple different networks, contact support as this may indicate a device issue requiring further troubleshooting.
+If the indicator keeps flashing for more than two minutes, also on the hotspot of your phone, please contact support.
 
 </Callout>
 
