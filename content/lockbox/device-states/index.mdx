@@ -6,7 +6,7 @@ description: "Your Chastity Lockbox operates in several distinct states, each de
 ## Operational states
 **[Calibration](/lockbox/device-states/calibration)**
 
-Automatic setup process that configures motor orientation, lock detection, and power settings. Typically pre-configured when you receive your device.
+Finds out which way the motor turns and where the right button is connected. Already done when you receive your device.
 
 **[Sleep Mode](/lockbox/device-states/sleep-mode)**
 
@@ -15,11 +15,11 @@ Power-saving modes that extend battery life during periods of inactivity. Choose
 ## Lock modes
 **[Take a Break](/lockbox/device-states/take-a-break)**
 
-Scheduled temporary unlocks for hygiene and health maintenance during extended lock periods. Configured by your Keyholder.
+Short openings for hygiene and health during a longer lock. They are part of the settings of the lock.
 
 **[Permalock](/lockbox/device-states/permalock)**
 
-Indefinite lock mode with no time restrictions. The device remains locked until your Keyholder grants release.
+**Lock Forever**, a lock without an end that you start on the box itself. Your Keyholder has no control over it.
 
 ## Safety & maintenance
 **[Emergency Unlock](/lockbox/device-states/emergency-unlock)**
@@ -37,8 +37,8 @@ How to safely restart your device when needed. Your lock state is preserved thro
 | Calibration | Initial device setup | No |
 | Automatic Sleep | Battery conservation | No |
 | Deep Sleep | Extended battery conservation | No |
-| Take a Break | Scheduled hygiene breaks | Yes (to configure) |
-| Permalock | Indefinite lock | Yes (to release) |
+| Take a Break | Short openings during a lock | No |
+| Permalock | Lock without an end | No |
 | Emergency Unlock | Safety release | No |
 
 <Callout type="warning" title={"Warning"}>
@@ -49,7 +49,7 @@ Always prioritize your physical and mental well-being. If you experience genuine
 
 <Callout type="info" title={"Note"}>
 
-Your device preserves its locked or unlocked state through restarts, sleep modes, and power cycles. You never need to worry about accidental state changes.
+Your device preserves its locked or unlocked state through restarts, sleep modes, and power cycles. But [after an empty battery or a hard reset](/lockbox/device-states/restarting#after-a-hard-reset-or-an-empty-battery), a timer that you set on the device itself never ends.
 
 </Callout>
 

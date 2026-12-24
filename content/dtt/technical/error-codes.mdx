@@ -19,90 +19,29 @@ description: "When your trainer encounters an issue, it displays an error code o
 
 Detailed troubleshooting steps for this error.
 
-## Calibration Errors
+## Messages while it measures your depth
 
-These messages appear during the calibration process:
+| The screen says | What it means |
+| --- | --- |
+| **Toy not detected. Point it at the sensor** | The sensor saw nothing in front of it, or you were too close to it. |
+| **Tip first, then as deep as you can. Try again** | You pressed in the wrong order. |
+| **Not enough movement. Go deeper on the second press** | The two positions are less than 2 cm (0.8 inches) apart. |
+| **Sensor error. Try again** | The sensor didn't give a reading. |
 
-### "Start and end location too close"
+Press the button to try again. See [Calibration](/dtt/technical/calibration#if-something-goes-wrong) for what to do in each case.
 
-**Cause**: The two positions you captured during calibration are too close together. The trainer requires at least 0.8 cm (about 0.3 inches) of range between your minimum and maximum positions.
+## Messages without Wi-Fi
 
-**Solutions**:
-1. Press the button to retry calibration
-2. When setting your **minimum position** (closest/deepest point), go as deep as you comfortably can
-3. When setting your **maximum position** (rest/start point), pull back to your natural resting position
-4. Ensure you hold steady at each position before pressing the button—movement during capture can cause inaccurate readings
-5. Make sure the sensor has a clear view of the toy (nothing blocking)
+| The screen says | What it means |
+| --- | --- |
+| **You're offline. Using your last session - grades won't save until you reconnect.** | The Trainer isn't on Wi-Fi. It repeats the training it loaded last, and sends your results later. |
+| **Couldn't refresh settings. Using your last session.** | The Trainer is on Wi-Fi, but the dashboard didn't answer. |
 
-<Callout type="idea" title={"Tip"}>
+You can train in both cases. See [Offline Mode](/dtt/technical/offline-mode).
 
-A larger range between positions gives you more room for accurate tracking and graduated training segments. Aim for at least 5–10 cm of usable range if possible.
-**[Calibration Guide](/dtt/technical/calibration)**
+## Messages from older software
 
-</Callout>
-
-Detailed instructions for proper calibration technique.
-
-### "Error sending results"
-
-**Cause**: The device attempted to upload calibration or session data but couldn't reach the server. This is expected when training offline.
-
-**Solutions**:
-- If training offline intentionally, this message is informational—press the button to continue
-- If you expected to be online, check your Wi-Fi connection
-- Results will sync when you reconnect to the internet
-
-## Training Errors
-
-These messages may appear during or before training segments:
-
-### "Speed too high"
-
-**Cause**: Your movement speed exceeded what the segment expected.
-
-**Solutions**:
-- Slow down your movements
-- Match the on-screen target pace more closely
-- This is feedback, not a fatal error — adjust and continue
-
-### "Speed too low" / "Training speed too slow"
-
-This error has different causes depending on when it appears:
-
-#### During training segments
-
-**Cause**: Your movement speed is below the expected range for the current segment.
-
-**Solutions**:
-- Increase your movement pace
-- Check if the segment expects faster movement (e.g., high RPM Freeform)
-- This is feedback, not a fatal error — adjust and continue
-
-#### Immediately after calibration / at startup
-
-**Cause**: If this error appears right after calibration (when the device measures tip position and depth) and causes the device to loop between "training complete" and "error training speed too slow," this typically indicates a firmware bug on older software versions.
-
-**Symptoms**:
-- Device completes calibration (measuring tip and maximum depth)
-- Error appears immediately before training can begin
-- Device cycles between "training complete" and "speed too slow" messages
-- You cannot select other training modes
-- Only power cycling stops the loop
-
-**Solutions**:
-1. **Connect to Wi-Fi** — the device will automatically download and install firmware updates when online
-2. Long-press during startup to enter Wi-Fi setup mode
-3. After connecting, the device should update and restart
-4. Try starting a session again after the update completes
-**[Wi-Fi Setup](/dtt/quick-start/pairing/wifi-setup)**
-
-Connect your trainer to receive firmware updates.
-
-<Callout type="info" title={"Note"}>
-
-This error loop was fixed in a firmware update. If you haven't connected your trainer to Wi-Fi recently, updating the firmware should resolve this issue.
-
-</Callout>
+If you see **Speed too high**, **Speed too low**, **Training speed too slow**, **Start and end location too close** or **Error sending results**, your Trainer has old software. [Connect it to Wi-Fi](/dtt/quick-start/pairing/wifi-setup) and turn it on. It updates itself.
 
 ## "ERROR" Screen
 
@@ -110,7 +49,7 @@ If the trainer shows an "ERROR" header, it couldn't load your session data.
 
 **Solutions**:
 1. Press the button to reset
-2. Power cycle the device
+2. Turn the Trainer [off and on again](/dtt/specs/charging#power-controls)
 3. Check your template has valid segments
 4. Try re-downloading settings from the dashboard
 
@@ -175,7 +114,7 @@ These aren't errors, but feedback messages shown after completing a segment:
 <Callout type="info" title={"Device shows error then freezes"}>
 
 1. Try pressing the button to dismiss
-2. If unresponsive, power cycle the device (switch off/on)
+2. If it doesn't react, turn the Trainer [off and on again](/dtt/specs/charging#power-controls)
 3. If the issue repeats, note the error and contact support
 
 </Callout>

@@ -1,124 +1,57 @@
 ---
 title: "E-DTT-1: No Internet"
-description: "E-DTT-1: No Internet"
+description: "What to do when your Deepthroat Trainer is on your Wi-Fi, but can't reach our server."
 ---
 
 ## What this error means
 
-Your Trainer successfully connected to your Wi-Fi network but cannot reach the remote server. This typically indicates that your router or firewall is blocking the device from accessing the internet.
+Your Trainer is on your Wi-Fi, but it can't reach our server. In most cases, your router or its firewall blocks it. It can also be your internet connection, or our server for a short time.
 
-<Callout type="info" title={"Info"}>
+<Callout type="info" title={"You can train anyway"}>
 
-The device has network connectivity but external communication is being restricted by your network configuration.
+Press the button. The Trainer repeats the last training it loaded, and sends your results later. See [what works without Wi-Fi](/dtt/technical/offline-mode#what-works-without-wi-fi).
 
 </Callout>
-
-## Common causes
-
-- **Strict firewall settings** — Your router's firewall security level is too restrictive
-- **Device blocking** — The Trainer is blocked in your router's Access Control or Security settings
-- **Network filters** — Features like child protection, IoT isolation, or private network modes are preventing outbound communication
 
 ## How to fix this error
 
-### Step 1: Access your router settings
+The Trainer checks the connection only when it starts. After each step, turn it [off and on again](/dtt/specs/charging#power-controls) to see if the error is gone.
 
-  Open a web browser and navigate to your router's admin panel. Most routers use one of these addresses:
-  
-  - `192.168.0.1`
-  - `192.168.1.1`
-  
-  <Callout type="idea" title={"Tip"} />
+### Step 1: Check your internet connection
 
-Check the label on your router for the correct address and default login credentials. You can also search online for your specific router model's setup instructions.
-  
+Take a phone or computer that uses the same Wi-Fi, and turn off mobile data on the phone. Open [dashboard.researchanddesire.com](https://dashboard.researchanddesire.com).
 
-### Step 2: Check for blocked devices
+If the page doesn't open there either, it isn't your Trainer. Unplug your router, wait 30 seconds and plug it in again. It needs two or three minutes to come back.
 
-  Look for settings menus labeled:
-  
-  - **Access Control**
-  - **MAC Filtering**
-  - **Device List**
-  - **Connected Devices**
-  
-  Verify that your Trainer device is not on a blocked or restricted list. If you find it blocked, remove it from the list and save your changes.
+### Step 2: Try your phone's hotspot
 
-### Step 3: Adjust firewall settings
+This shows whether your router blocks the Trainer.
 
-  If your router offers firewall security levels (High, Medium, Low):
-  
-  1. Change from **High** to **Medium** or **Low**
-  2. Save your changes
-  
-  <Callout type="warning" title={"Warning"} />
+1. Turn on the hotspot of your phone:
+   - **iPhone**: Settings → Personal Hotspot. If you see **Maximize Compatibility** there, turn it on, because the Trainer needs 2.4 GHz.
+   - **Android**: Settings → Network & internet → Hotspot & tethering. If you can choose a band, choose 2.4 GHz.
+2. [Connect the Trainer to the hotspot](/dtt/quick-start/pairing/wifi-setup) as you would connect it to your home Wi-Fi. Use a second phone, a tablet or a computer for this.
 
-Only lower your firewall settings if you understand the security implications. Medium is usually sufficient for most home networks.
-  
+If the error is gone, your router blocks the Trainer. Go on with step 3, then connect the Trainer to your home Wi-Fi again.
 
-### Step 4: Reboot your devices
+### Step 3: Allow the Trainer in your router
 
-  Restart both devices in this order:
-  
-  1. Power cycle your **router** (wait 30 seconds before turning it back on)
-  2. Restart your **Trainer** device
-  
-  Wait 2-3 minutes for everything to reconnect, then check if the error clears.
+Open the settings of your router in a browser. The address is on the router's label. Many routers use `192.168.0.1` or `192.168.1.1`.
 
-## Alternative: Test with a mobile hotspot
+The names differ from router to router. Look for these:
 
-If the error persists after adjusting router settings, your router may have IoT traffic filtering that cannot be easily disabled. Use your phone's hotspot to confirm this is the issue.
+- **Blocked devices**: lists such as **Access Control**, **MAC Filtering** or **Connected Devices**. If the Trainer is blocked there, allow it.
+- **Firewall level**: if it is **High**, choose **Medium**. That is enough for most homes.
+- **Filters**: parental controls, an ad blocker for the whole network, a guest network or a separate network for smart devices (IoT) can block the Trainer too.
 
-### Step 5: Enable your phone's hotspot
+If you allow single addresses, the Trainer needs `dashboard.researchanddesire.com` (port 443) and a time server: `time.cloudflare.com` or `pool.ntp.org` (UDP port 123).
 
-  Turn on the mobile hotspot feature:
-  
-  - **Android**: Settings → Network & Internet → Hotspot & tethering
-  - **iPhone**: [Personal Hotspot Guide](https://support.apple.com/en-us/HT204023)
+<Callout type="idea" title={"Which device is my Trainer?"}>
 
-### Step 6: Connect the Trainer to your hotspot
-
-  1. On your Trainer, open the Wi-Fi setup page
-  2. Using a laptop or second device, connect to the **"Trainer Setup"** Wi-Fi network
-  3. Follow the setup steps to connect the Trainer to your phone's hotspot
-
-### Step 7: Verify the connection
-
-  If the error disappears when connected to your phone's hotspot, this confirms your home router is blocking the device.
-  
-  <Callout type="success" title={"Success"} />
-
-Success! The Trainer can reach the internet through your mobile connection.
-  
-
-## Permanent router configuration
-
-Once you've confirmed the router is the issue, you can create a permanent fix:
-
-<Callout type="info" title={"Create an allow rule for the Trainer"}>
-
-  Add the Trainer's MAC address to your router's allowlist or whitelist. This ensures the device always has internet access regardless of other security settings.
-
-  Find the MAC address in your Trainer's network settings or on the device label.
+In your router's list, it has the name of its chip, such as **esp32-A1B2C3**. You also find its MAC address there, because the Trainer doesn't show it. The list may say that the Trainer is offline: it leaves your Wi-Fi when it shows this error.
 
 </Callout>
 
-<Callout type="info" title={"Adjust IoT device settings"}>
+## If the error stays
 
-  Some routers have specific IoT device settings. Look for options like:
-
-  - **IoT Network** — Add the Trainer to a trusted IoT network
-  - **Device Priority** — Set the Trainer to high priority
-  - **Access Scheduling** — Ensure no time-based restrictions apply
-
-</Callout>
-
-## Summary
-
-<Callout type="info" title={"Note"}>
-
-**Error E-DTT-1** indicates your device has local network access but cannot reach the internet due to router or firewall restrictions.
-
-</Callout>
-
-Follow the steps above to allow traffic through your router's firewall, or use the mobile hotspot test to confirm the issue. Once outbound traffic is permitted, the Trainer automatically reconnects and the error clears.
+[Contact support](mailto:support@researchanddesire.com). Tell us your Trainer ID, and whether it worked with the hotspot.

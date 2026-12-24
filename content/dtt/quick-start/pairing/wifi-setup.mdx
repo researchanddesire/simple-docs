@@ -30,6 +30,8 @@ description: "Connect Your Deepthroat Trainer to Wi-Fi"
 
 </Callout>
 
+The screens of the latest software look a little different from the ones in the video.
+
 ## Getting your trainer online
 
 Your Deepthroat Trainer needs a Wi-Fi connection to upload your training results and download new settings. This guide walks you through the setup process.
@@ -42,16 +44,18 @@ Your trainer only supports **2.4 GHz Wi-Fi networks**. Make sure you connect to 
 
 ### Step 1: Power on and enter Wi-Fi setup
 
-  Turn on your Deepthroat Trainer. When you see the screen displaying "press button to start or hold to launch settings page," **hold the button** to enter Wi-Fi setup mode.
+  Turn on your Deepthroat Trainer. While the screen shows **Trainer ID**, **hold the button** until a QR code appears. Too late? Turn the Trainer [off and on again](/dtt/specs/charging#power-controls).
   
   <Callout type="info" title={"Note"} />
 
-The "settings page" on the device refers specifically to Wi-Fi configuration. Training settings (templates, modes, etc.) are managed through your dashboard, not on the device.
+Wi-Fi is the only thing you set up on the Trainer itself. Training settings (templates, modes, etc.) are managed through your dashboard.
   
 
 ### Step 2: Connect to the trainer's setup network
 
-  Your trainer creates a temporary Wi-Fi hotspot called **Trainer Setup**. On your phone or computer, open Wi-Fi settings and connect to this network.
+  Your trainer creates a temporary Wi-Fi hotspot called **Trainer Setup**. Scan the QR code on its screen with your phone's camera to connect to this network.
+
+  No camera? Pick **Trainer Setup** in the Wi-Fi settings of your phone or computer, and type the password that the Trainer shows next to the QR code, without the space in the middle. It's a new password every time.
 
   <Callout type="warning" title={"Warning"} />
 
@@ -88,11 +92,13 @@ This works similarly to Wi-Fi login pages at coffee shops or hotels. If you have
 
 ### Step 6: Save and connect
 
-  Tap **Save** to store your credentials. Your trainer will attempt to connect to your network. If successful, it will automatically restart.
+  Tap **Save** to store your credentials. The page then says **Saving Credentials**, but not how it went, so look at your trainer. It connects to your network and closes its own. When its screen says **Setup closed**, press the button to restart it.
+
+  Is the QR code still there after a minute? Then it couldn't connect. Connect to **Trainer Setup** again (the page calls it "AP"), and check the network and the password. Capital letters count.
 
 ### Step 7: Verify the connection
 
-  Once your trainer restarts, it will connect to the internet and download any available settings or updates.
+  Once your trainer restarts, it will connect to the internet and download any available settings or updates. If you haven't paired it yet, it then shows its Trainer ID next to a QR code.
 
   <Callout type="success" title={"Success"} />
 
@@ -124,7 +130,13 @@ Do not disconnect from the Trainer Setup network when your phone warns about no 
 - Verify you selected a **2.4 GHz network**, not 5 GHz
 - Double-check your password for typos
 - Move the trainer closer to your router
-- Restart the setup process by holding the button again
+- Turn the trainer [off and on again](/dtt/specs/charging#power-controls), and start again with step 1
+
+</Callout>
+
+<Callout type="info" title={"Troubleshooting: The screen says \"Setup closed\""}>
+
+The Trainer shows this when it has joined your network, and also when nobody finished the setup within about five minutes. Press the button to restart it. If it then says that you're offline, turn it [off and on again](/dtt/specs/charging#power-controls) and start again with step 1.
 
 </Callout>
 

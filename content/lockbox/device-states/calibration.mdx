@@ -24,7 +24,7 @@ description: "Calibration"
 
 ## What is calibration?
 
-Calibration is an automatic process that teaches your Chastity Lockbox how it's assembled and how it should function. This step ensures your device operates correctly and safely.
+Not all Lockboxes are wired the same way inside. During calibration, your Chastity Lockbox finds out which way its motor turns and where its right button is connected, and remembers both.
 
 ## When does calibration happen?
 
@@ -36,18 +36,17 @@ Your Chastity Lockbox arrives pre-calibrated and ready to use out of the box.
 
 You'll only encounter the calibration screen in these situations:
 
-1. **After flashing firmware** — If you've updated your device's software, calibration runs once automatically
-2. **After a factory reset** — Resetting the device clears the stored calibration data
+1. **After its memory was erased**: You [installed the software over USB](/lockbox/support/flashing) and checked the box **Erase device**. A normal update keeps the calibration.
+2. **After you chose Calibrate on an error page**: The pages of [E-LOCK-1](/lockbox/errors/e-lock-1), [E-LOCK-2](/lockbox/errors/e-lock-2) and [E-LOCK-3](/lockbox/errors/e-lock-3) offer it. Choose it only if our support team asks you to. These errors usually have another cause.
 
 ## What does calibration configure?
 
-Calibration automatically detects and sets three critical parameters:
+Calibration detects and stores two settings:
 
 | Setting | Purpose |
 |---------|---------|
-| **Motor orientation** | Determines which direction the motor turns to lock and unlock |
-| **Lock detection** | Teaches the device how to verify when it's securely locked |
-| **Motor power level** | Sets optimal power for secure locking while minimizing battery drain |
+| **Right button** | Where the right button is connected inside the device |
+| **Motor direction** | Which way the motor turns to lock and unlock |
 
 ## Encountering the calibration screen
 
@@ -73,16 +72,19 @@ After calibration completes successfully, the device automatically restarts and 
 
 <Callout type="success" title={"Success"}>
 
-You won't see the calibration screen again unless you reflash the firmware or perform a factory reset.
+You won't see the calibration screen again unless the memory is erased or you choose **Calibrate** on an error page.
 
 </Callout>
 
 ## Calibration failures
 
-If calibration fails (motor doesn't reach expected positions), the device may:
-- Retry calibration automatically
-- Display an error requiring manual intervention
-- Need to be reflashed via the web flasher
+If the locking paddle didn't move as expected, the Lockbox restarts and shows "Calibrating" again. Then:
+
+1. If the box is open, take the backplate off and check that nothing blocks the locking paddle.
+2. Plug in the charging cable.
+3. Press and hold the right button again.
+
+If the calibration screen comes back every time, contact our support team. Installing the software again doesn't help in that case.
 
 <Callout type="info" title={"Note"}>
 

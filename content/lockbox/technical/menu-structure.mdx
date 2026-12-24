@@ -22,7 +22,7 @@ The main menu appears when your device is unlocked and ready for use.
 | Option | Icon | Description |
 |--------|------|-------------|
 | Lock | Clock | Start a timed lock (you set the duration) |
-| Lock Forever | Padlock | Start an indefinite lock (keyholder controls release) |
+| Lock Forever | Padlock | Start a lock without an end |
 | Settings | Gear | Access device settings |
 | Sleep | Moon | Enter manual deep sleep mode |
 
@@ -32,7 +32,7 @@ Opens the timer configuration screen where you can set a duration from 30 second
 
 ### Lock Forever
 
-Displays a confirmation screen before engaging permalock mode. The device locks indefinitely until your keyholder unlocks it or you use emergency unlock. See [Permalock Mode](/lockbox/device-states/permalock).
+Displays a confirmation screen before engaging permalock mode. The device stays locked until you use Emergency Unlock, or until a new lock starts from the dashboard. A keyholder has no control over this lock. See [Permalock Mode](/lockbox/device-states/permalock#how-to-get-your-key-back).
 
 ### Settings
 
@@ -52,7 +52,7 @@ Access from Main Menu → Settings.
 | WiFi Settings | WiFi | Configure WiFi network connection |
 | Pairing | Link | Pair device with your dashboard account |
 | Update Device | Download | Check for and install firmware updates |
-| Enrol in Alpha | Beaker | Join the alpha update channel |
+| Enrol in Alpha | Beaker | Show the word "alpha" on the screen |
 | Restart Device | Refresh | Restart the device |
 
 ### WiFi Settings
@@ -61,7 +61,7 @@ Opens the WiFi configuration portal. A QR code appears on screen that you can sc
 
 ### Pairing
 
-Displays your 6-character pairing code and a QR code for quick dashboard pairing. Requires WiFi connection.
+Displays your 6-character pairing code and a QR code for quick dashboard pairing. If the Lockbox already belongs to an account, the page says so and shows no code. Requires WiFi connection.
 
 <Callout type="info" title={"Note"}>
 
@@ -75,13 +75,7 @@ Checks for available firmware updates. If an update is found, it downloads and i
 
 ### Enrol in Alpha
 
-Joins the alpha update channel to receive early-access firmware before general release. The device restarts after enrolling.
-
-<Callout type="warning" title={"Warning"}>
-
-Alpha firmware is tested but may contain experimental features. You can unenroll by reflashing standard firmware.
-
-</Callout>
+Restarts the Lockbox and shows the word "alpha" on its screen. It doesn't change which versions your Lockbox gets. You choose that in the dashboard, see [Get New Versions Early](/lockbox/support/alpha-updates).
 
 ### Restart Device
 
@@ -98,6 +92,7 @@ When all options are enabled:
 | Option | Icon | Description |
 |--------|------|-------------|
 | Go Back | Arrow | Return to lock screen |
+| Vote Link | Link | Show the voting link of a Chaster lock as a QR code. Only there while the lock [has one](/lockbox/chaster/voting#choose-your-voting-link) |
 | Sleep | Moon | Enter manual deep sleep |
 | WiFi Settings | WiFi | Configure WiFi (for updates/sync) |
 | Take A Break | Coffee | Start a temporary break period |
@@ -117,7 +112,7 @@ The Emergency Unlock option is hidden. The only ways to unlock are:
 
 #### If Breaks are not enabled
 
-The Take A Break option is hidden. You cannot take breaks during this lock session.
+You cannot take breaks during this lock. The Take A Break option can still be in the menu. If you select it, the Lockbox says that breaks are not enabled.
 
 #### Minimal menu (no break, no emergency unlock)
 
