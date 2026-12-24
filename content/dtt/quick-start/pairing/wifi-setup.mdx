@@ -15,11 +15,13 @@ The Trainer can't use 5 GHz networks, or networks with a sign-in page such as in
 
 ### Step 1: Open the Wi-Fi setup
 
-Turn the Trainer on. While the screen shows **Trainer ID**, hold the button until it says **Connect to 'Trainer Setup'**. Too late? Turn the Trainer off and on again.
+Turn the Trainer on. While the screen shows **Trainer ID**, hold the button until a QR code appears. Too late? Turn the Trainer [off and on again](/dtt/specs/charging#power-controls).
 
 ### Step 2: Join the network Trainer Setup
 
-Scan the QR code on the screen with your phone's camera. No camera? Pick **Trainer Setup** in the Wi-Fi settings of your phone or computer.
+Scan the QR code on the screen with your phone's camera.
+
+No camera? Pick **Trainer Setup** in the Wi-Fi settings of your phone or computer. Then type the password that the Trainer shows next to the QR code, without the space in the middle. It's a new password every time.
 
 Your phone may warn that this network has no internet. That's normal, because it only connects you to the Trainer. Stay connected until you are done.
 
@@ -31,7 +33,9 @@ A page opens by itself. If it doesn't, open `http://192.168.4.1` in your browser
 2. Pick your home network and enter its password.
 3. Tap **Save**.
 
-The Trainer restarts and joins your network. If it finds an update, it installs that first.
+The page then says **Saving Credentials**, but not how it went, so look at the Trainer. It joins your network and closes its own. When its screen says **Setup closed**, press the button to restart it. If it finds an update, it installs that first.
+
+Is the QR code still there after a minute? Then it couldn't join your network. Connect to **Trainer Setup** again (the page calls it "AP"), and check the network and the password.
 
 ### Step 4: Connect it to your account
 
@@ -63,7 +67,7 @@ Do the same steps again. The Trainer then uses the new network.
 
 <Callout type="info" title={"The screen says Setup closed"}>
 
-The setup closes after about five minutes. Turn the Trainer off and on again, then start with step 1.
+The Trainer shows this when it has joined your network, and also when nobody saved a network within about five minutes. Press the button to restart it. If it then says that you're offline, turn it [off and on again](/dtt/specs/charging#power-controls) and start with step 1.
 
 </Callout>
 
