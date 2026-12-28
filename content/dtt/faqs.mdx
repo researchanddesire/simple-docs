@@ -346,9 +346,15 @@ Detailed steps for network connectivity issues.
 
 <Callout type="info" title={"The training won't start"}>
 
-- **Press the button.** The Trainer shows the training, the toy and the exercise in turn until you do. Hold the button to start right away.
-- **Look at the light.** While it is blue, the exercise waits for you. Go back to the start of a Repetition, or down to the zone of an Endurance.
-- **Turn the Trainer off and on again** if the screen doesn't change at all.
+The Trainer usually waits for you, and it trains without Wi-Fi too. Look at the screen:
+
+- **SESSION, TOY and SEGMENT take turns.** Press the button to go on, or hold it to start right away. Only a training that is set to go on by itself starts without a press.
+- **You see your Trainer ID and a QR code.** The Trainer isn't connected to your account yet. [Pair it](/dtt/quick-start/pairing/pairing-guide), or press the button to train without an account.
+- **It asks you to put the tip in your mouth.** It has to measure your toy first. See [Calibration](/dtt/technical/calibration).
+- **It shows E-DTT-1.** It's on your Wi-Fi, but can't reach the internet. Press the button to go on with the training it loaded last. [E-DTT-1](/dtt/errors/e-dtt-1) tells you what to check.
+- **The exercise is running, and the light is blue.** The Trainer waits until you're in position. Go back to the start of a Repetition, or down to the zone of an Endurance.
+
+If the screen doesn't change at all, turn the Trainer [off and on again](/dtt/specs/charging#power-controls).
 
 </Callout>
 
@@ -398,35 +404,18 @@ Look at the Wi-Fi symbol next to the battery, at the top of the screen. The full
 
 </Callout>
 
-<Callout type="info" title={"Wi-Fi doesn't stay connected after restarting the device"}>
+<Callout type="info" title={"The Trainer isn't on Wi-Fi after I turn it on"}>
 
-If your trainer connects to Wi-Fi during setup but shows "no wifi connection" or requires manual reconnection every time you power cycle:
+The Trainer remembers your network and joins it by itself each time you turn it on. If that takes longer than about 10 seconds, it goes on without Wi-Fi and says that you're offline. To try again, turn it [off and on](/dtt/specs/charging#power-controls).
 
-**Common causes:**
+If this happens every time:
 
-- **Network credentials not saving properly** — the Wi-Fi password may not have been stored correctly
-- **Router compatibility issues** — some routers have settings that prevent reconnection
-- **Firmware issue** — older firmware versions may have Wi-Fi persistence bugs
+1. **Turn it on close to your router.** If it connects there, the signal is too weak where you use it.
+2. **Set up the Wi-Fi again.** You also have to do this after a change of your router or its password. Hold the button while the screen shows **Trainer ID**, and [connect the Trainer once more](/dtt/quick-start/pairing/wifi-setup).
+3. **Check your router.** The Trainer needs a 2.4 GHz network. A MAC filter or a block for new devices keeps it out.
+4. **Try the hotspot of your phone.** If the Trainer connects to that every time, the cause is in your router.
 
-**Quick fixes:**
-
-1. **Re-run Wi-Fi setup completely** — long-press during startup to enter Wi-Fi setup, then re-enter your network credentials from scratch
-2. **Verify 2.4 GHz network** — ensure you're connecting to a 2.4 GHz network, not 5 GHz
-3. **Try a different network** — test with a mobile hotspot to rule out router-specific issues
-4. **Check for firmware updates** — connect to any working network first to receive updates, then reconfigure your home Wi-Fi
-
-**If the problem persists:**
-
-- Check if your router has MAC address filtering or device isolation enabled
-- Some mesh networks or ISP-provided routers have aggressive power-saving that drops inactive connections
-- Try assigning a static IP to your trainer in your router settings (use the trainer's MAC address)
-
-<Callout type="warning" title={"Warning"}>
-
-If your trainer requires manual reconnection on every boot despite correct configuration, contact [support@researchanddesire.com](mailto:support@researchanddesire.com) with your Trainer ID and order number. This may indicate a hardware or firmware issue requiring further diagnosis.
-
-</Callout>
-
+If nothing helps, contact [support@researchanddesire.com](mailto:support@researchanddesire.com) with your Trainer ID and your order number.
 
 </Callout>
 
@@ -669,15 +658,15 @@ Turn the Trainer on. After the logo, the screen shows **Trainer ID** and below i
 
 </Callout>
 
-<Callout type="info" title={"My Trainer ID shows jumbled characters or changes on every reboot"}>
+<Callout type="info" title={"My Trainer ID is missing, or shows jumbled characters"}>
 
-If your Trainer ID displays corrupted characters (such as ".t", "U]t", or random symbols) instead of a normal 5–6 character code, the device's provisioning data was likely erased.
+This can happen when everything on the Trainer was erased with an earlier version of our USB installer. Today's version doesn't offer that for a Trainer.
 
-This can happen when everything on the Trainer was erased with an earlier version of our USB installer. Today's version doesn't offer that for a Trainer. Contact [support@researchanddesire.com](mailto:support@researchanddesire.com) with your order number—support can re-provision your device with a new Trainer ID.
+1. [Connect the Trainer to Wi-Fi](/dtt/quick-start/pairing/wifi-setup). The screen says **Getting your trainer ID...**, and the Trainer restarts with the ID it had before. It stays in your account.
+2. If the screen says **Provision Failed**, press the button to try again.
+3. If the characters are still jumbled, the Trainer has older software. [Install its software again with a USB cable](/dtt/tools/web-flasher), and turn the Trainer on again.
 
-**[Firmware Updates](/dtt/technical/firmware-updates)**
-
-More details on firmware updates and troubleshooting.
+If that doesn't help, contact [support@researchanddesire.com](mailto:support@researchanddesire.com) with your order number.
 
 </Callout>
 
