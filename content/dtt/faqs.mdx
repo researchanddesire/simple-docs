@@ -396,36 +396,17 @@ Detailed steps for network connectivity issues.
 
 </Callout>
 
-<Callout type="info" title={"Training won't start or the device shows a message about waiting"}>
+<Callout type="info" title={"Training won't start"}>
 
-If your trainer powers on but won't start training, it's usually a connectivity issue:
+The Trainer usually waits for you, and it trains without Wi-Fi too. Look at the screen:
 
-**Common causes:**
+- **SESSION, TOY and SEGMENT take turns.** Press the button to go on, or hold it to start right away. Only a template with [Hands-Free Mode](#what-is-hands-free-mode) starts by itself.
+- **You see your Trainer ID and a QR code.** The Trainer isn't paired yet. [Pair it](/dtt/quick-start/pairing/pairing-guide), or press the button to train without an account.
+- **It asks you to put the tip in your mouth.** It has to measure your toy first. See [Calibration](/dtt/technical/calibration).
+- **It shows E-DTT-1.** It's on your Wi-Fi, but can't reach the internet. Press the button to go on with the template it loaded last. [E-DTT-1](/dtt/errors/e-dtt-1) tells you what to check.
+- **The segment is running, and the light is blue.** The Trainer waits until you're in position. Go back to the start of a Repetition, or down to the zone of an Endurance.
 
-- The trainer isn't connected to Wi‑Fi
-- The trainer is offline and has no cached session to play
-- The trainer hasn't downloaded your template settings yet
-
-**Quick fixes:**
-
-1. Check the Wi‑Fi status on the startup screen
-2. Follow the Wi‑Fi setup process to connect to a 2.4 GHz network
-3. Once online, select a template in your dashboard, then turn the Trainer off and on. It downloads the template while it starts
-
-**[Wi‑Fi Troubleshooting](/dtt/quick-start/pairing/wifi-setup)**
-
-Fix common connection issues.
-
-**[Offline Mode](/dtt/technical/offline-mode)**
-
-How to prepare for offline training.
-
-<Callout type="info" title={"Note"}>
-
-If you've never connected the trainer to Wi‑Fi, it won't have any session data cached. Connect online at least once to download your training settings.
-
-</Callout>
-
+If the screen doesn't change at all, turn the Trainer [off and on again](/dtt/specs/charging#power-controls).
 
 </Callout>
 
@@ -495,33 +476,16 @@ Look at the Wi-Fi symbol next to the battery, at the top of the screen. The full
 
 <Callout type="info" title={"Wi-Fi doesn't stay connected after restarting the device"}>
 
-If your trainer connects to Wi-Fi during setup but shows "no wifi connection" or requires manual reconnection every time you power cycle:
+The Trainer remembers your network and joins it by itself each time you turn it on. If that takes longer than about 10 seconds, it goes on without Wi-Fi and says that you're offline. To try again, turn it [off and on](/dtt/specs/charging#power-controls).
 
-**Common causes:**
+If this happens every time:
 
-- **Network credentials not saving properly** — the Wi-Fi password may not have been stored correctly
-- **Router compatibility issues** — some routers have settings that prevent reconnection
-- **Firmware issue** — older firmware versions may have Wi-Fi persistence bugs
+1. **Turn it on close to your router.** If it connects there, the signal is too weak where you use it.
+2. **Set up the Wi-Fi again.** You also have to do this after a change of your router or its password. Hold the button while the screen shows **Trainer ID**, and follow the [Wi-Fi setup](/dtt/quick-start/pairing/wifi-setup).
+3. **Check your router.** The Trainer needs a 2.4 GHz network. A MAC filter or a block for new devices keeps it out.
+4. **Try the hotspot of your phone.** If the Trainer connects to that every time, the cause is in your router.
 
-**Quick fixes:**
-
-1. **Re-run Wi-Fi setup completely** — long-press during startup to enter Wi-Fi setup, then re-enter your network credentials from scratch
-2. **Verify 2.4 GHz network** — ensure you're connecting to a 2.4 GHz network, not 5 GHz
-3. **Try a different network** — test with a mobile hotspot to rule out router-specific issues
-4. **Check for firmware updates** — connect to any working network first to receive updates, then reconfigure your home Wi-Fi
-
-**If the problem persists:**
-
-- Check if your router has MAC address filtering or device isolation enabled
-- Some mesh networks or ISP-provided routers have aggressive power-saving that drops inactive connections
-- Try assigning a static IP to your trainer in your router settings (use the trainer's MAC address)
-
-<Callout type="warning" title={"Warning"}>
-
-If your trainer requires manual reconnection on every boot despite correct configuration, contact [support@researchanddesire.com](mailto:support@researchanddesire.com) with your Trainer ID and order number. This may indicate a hardware or firmware issue requiring further diagnosis.
-
-</Callout>
-
+If nothing helps, contact [support@researchanddesire.com](mailto:support@researchanddesire.com) with your Trainer ID and your order number.
 
 </Callout>
 
@@ -855,11 +819,15 @@ Turn the Trainer on. After the logo, the screen shows **Trainer ID** and below i
 
 </Callout>
 
-<Callout type="info" title={"My Trainer ID shows jumbled characters or changes on every reboot"}>
+<Callout type="info" title={"My Trainer ID is missing, shows jumbled characters or changes on every reboot"}>
 
 This can happen when everything on the Trainer was erased with an earlier version of our web flasher. Today's version doesn't offer that for a Trainer.
 
-Contact [support@researchanddesire.com](mailto:support@researchanddesire.com) with your order number. Support can give your Trainer a new ID.
+1. [Connect the Trainer to Wi-Fi](/dtt/quick-start/pairing/wifi-setup). The screen says **Getting your trainer ID...**, and the Trainer restarts with the ID it had before. It stays in your account.
+2. If the screen says **Provision Failed**, press the button to try again.
+3. If the characters are still jumbled, the Trainer has older software. [Install the software over USB](/dtt/tools/web-flasher), and turn the Trainer on again.
+
+If that doesn't help, contact [support@researchanddesire.com](mailto:support@researchanddesire.com) with your order number.
 
 </Callout>
 
