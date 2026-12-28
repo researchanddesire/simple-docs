@@ -38,7 +38,7 @@ These features need an active WiFi connection:
 | Pairing | Device must register with dashboard server |
 | Firmware updates | Downloads from update server |
 | Dashboard sync | Receives keyholder commands |
-| Time synchronization | Gets accurate time from NTP server |
+| Time synchronization | Gets the current time over the internet |
 | Activity logging | Sends events to dashboard |
 | Public voting | Receives vote updates |
 | Keyholder unlock | Remote unlock commands |
@@ -58,7 +58,7 @@ Without time sync, the device cannot display accurate remaining time. A timer th
 
 ### Why this happens
 
-The device needs to know the current time to calculate "time remaining." Without an NTP sync:
+The device needs to know the current time to calculate "time remaining." Without it:
 - The device knows the lock duration
 - The device doesn't know what time it is now
 - Therefore, it can't calculate remaining time
