@@ -1,22 +1,46 @@
 ---
-title: "Gouden motorprogrammeertool"
-description: "Programmeer een OSSM Gold-motor met behulp van Web Serial en Modbus RTU."
+title: "Programmeertool voor de Gold Motor"
+description: "Sluit vier jumperdraden aan en programmeer de Gold Motor van uw OSSM."
 ---
 
 import { GoldMotorControl } from "@repo/device-tools/gold-motor-control";
 
-Configureer of herstel de standaardinstellingen van OSSM op een Gold Motor (57AIM-serie) rechtstreeks vanuit een ondersteunde desktopbrowser.
+Met deze tool zet u de standaardinstellingen van de OSSM terug op een Gold Motor (57AIM-serie). De tool wijzigt de instellingen van de motor, niet de firmware.
 
-<Callout type="info" title="Dit is een motorprogrammeur, geen firmware-flasher">
+## Wat u nodig hebt
 
-Deze tool leest en schrijft motorconfiguratieregisters via Modbus RTU. Er wordt geen firmware gedownload en daarom wordt het firmware-manifestpad Supabase niet gebruikt.
+Een Gold Motor, de [USB-RS485-adapter van CERRXIAN (B09JMT9D59)](https://www.amazon.com/dp/B09JMT9D59), vier Arduino-jumperdraden met een vrouwelijk uiteinde, een kniptang en een striptang, een kleine schroevendraaier, de 24V-voeding van de motor en een desktopcomputer met Chrome of Edge.
+
+## De draden aansluiten
+
+<Callout type="warn" title="Schakel eerst alles uit">
+
+Koppel USB en de voeding van de motor los. Laat alle andere signaaldraden van de motor los.
 
 </Callout>
 
-<Callout type="warn" title="Koppel eerst de OSSM-signaalkabel los">
+1. Knip van elke jumperdraad één uiteinde af en strip de draad. Klem de gestripte uiteinden in de schroefklemmen van de adapter en volg daarbij de opschriften.
+2. Druk de vrouwelijke uiteinden direct op de pinnen van de motoraansluiting, zoals op de afbeelding. **Gebruik geen 10-polige stekker.**
 
-Verwijder de OSSM-referentiekaart met vier pins signaalstekker voordat u gaat programmeren. Voed de motor met 20–36 V DC en sluit hem aan via een RS485 USB adapter. Gebruik Chrome of Edge op een desktopcomputer.
+![Vier jumperdraden verbinden de adapter met de motor: 5V met pin 10, GND met pin 6, A+ met pin 2 en B− met pin 3. Als u in de motoraansluiting kijkt, met de vergrendeling boven, zitten pin 6 tot en met 10 in de bovenste rij en pin 1 tot en met 5 in de onderste.](./img/gold-motor-female-jumper-wiring.svg)
 
-</Callout>
+| Klem op de adapter | Pin op de motor | Signaal van de motor |
+| --- | --- | --- |
+| 5V | 10 | 485_5V |
+| GND | 6 | COM |
+| A+ | 2 | 485A |
+| B− | 3 | 485B |
+
+Sluit niets aan op de andere pinnen. Controleer de vier verbindingen voordat u de stroom inschakelt.
+
+**De motor heeft zijn eigen voeding:** sluit de 24V-voeding aan op de voedingsklemmen van de motor. Zet nooit 24 V op de adapter of op deze pinnen.
+
+## De motor programmeren
+
+1. Zorg dat de motoras vrij kan draaien. Steek de adapter in de computer en schakel de voeding van de motor in.
+2. Klik hieronder in de tool op **Connect to Motor** en kies de seriële poort van de adapter. Klik op **Read Registers** en controleer of er getallen verschijnen, zonder foutmelding.
+3. Klik op **Reset fields to OSSM Standard**. Laat **Advanced Settings** dicht en klik daarna één keer op **Write Settings**. Wacht tot de instellingen drie keer zijn geschreven en weer zijn uitgelezen.
+4. Controleer de standaardwaarden: **0x0B = 800**, **0x18 = 600**, **0x05 = 3000**, **0x07 = 3000** en **0x09 = 1**.
+5. Klik op **Disconnect**, koppel USB los en schakel de voeding van de motor uit. Sluit beide weer aan, klik op **Connect to Motor** en dan op **Read Registers** om te controleren of de motor de instellingen heeft bewaard. Koppel USB en de voeding van de motor los voordat u de jumperdraden verwijdert.
 
 <GoldMotorControl />

@@ -1,22 +1,46 @@
 ---
-title: "Outil de programmation de moteur en or"
-description: "Programmer un moteur OSSM Gold en utilisant Web Serial et Modbus RTU."
+title: "Outil de programmation du Gold Motor"
+description: "Branchez quatre câbles jumper et programmez le Gold Motor de votre OSSM."
 ---
 
 import { GoldMotorControl } from "@repo/device-tools/gold-motor-control";
 
-Configurez ou restaurez les paramètres par défaut OSSM sur un moteur Gold (série 57AIM) directement à partir d'un navigateur de bureau pris en charge.
+Cet outil rétablit les réglages standard de l'OSSM sur un Gold Motor (série 57AIM). Il modifie les réglages du moteur, pas le micrologiciel.
 
-<Callout type="info" title="Ceci est un programmateur moteur, pas un flasheur de firmware">
+## Ce qu'il vous faut
 
-Cet outil lit et écrit les registres de configuration du moteur via Modbus RTU. Il ne télécharge pas le micrologiciel et n'utilise donc pas le chemin du manifeste du micrologiciel Supabase.
+Un Gold Motor, l'[adaptateur USB-RS485 CERRXIAN (B09JMT9D59)](https://www.amazon.com/dp/B09JMT9D59), quatre câbles jumper Arduino femelles, une pince coupante et une pince à dénuder, un petit tournevis, l'alimentation 24 V du moteur et un ordinateur de bureau avec Chrome ou Edge.
+
+## Brancher les fils
+
+<Callout type="warn" title="Coupez le courant avant de brancher les fils">
+
+Débranchez l'USB et l'alimentation du moteur. Laissez tous les autres fils de signal du moteur débranchés.
 
 </Callout>
 
-<Callout type="warn" title="Débranchez d'abord le câble de signal OSSM">
+1. Coupez une extrémité de chaque câble jumper et dénudez le fil. Serrez les extrémités dénudées dans les bornes à vis de l'adaptateur, en suivant les inscriptions.
+2. Enfoncez les extrémités femelles directement sur les broches du connecteur du moteur, comme sur le schéma ci-dessous. **N'utilisez pas de fiche à 10 broches.**
 
-Retirez la fiche de signal à quatre broches de la carte de référence OSSM avant la programmation. Alimentez le moteur avec 20 à 36 V CC et connectez-le via un adaptateur RS485 USB. Utilisez Chrome ou Edge sur un ordinateur de bureau.
+![Quatre câbles jumper femelles relient l'adaptateur au moteur : 5V à la broche 10, GND à la broche 6, A+ à la broche 2 et B− à la broche 3. Vu de face, avec le verrou en haut, le connecteur du moteur a les broches 6 à 10 dans la rangée du haut et les broches 1 à 5 dans celle du bas.](./img/gold-motor-female-jumper-wiring.svg)
 
-</Callout>
+| Borne de l'adaptateur | Broche du moteur | Signal du moteur |
+| --- | --- | --- |
+| 5V | 10 | 485_5V |
+| GND | 6 | COM |
+| A+ | 2 | 485A |
+| B− | 3 | 485B |
+
+Ne branchez rien sur les autres broches. Vérifiez les quatre connexions avant de mettre sous tension.
+
+**Le moteur a sa propre alimentation :** branchez l'alimentation 24 V sur les bornes d'alimentation du moteur. N'appliquez jamais 24 V à l'adaptateur ni à ces broches.
+
+## Programmer le moteur
+
+1. Veillez à ce que l'arbre du moteur puisse tourner librement. Branchez l'adaptateur sur l'ordinateur et mettez le moteur sous tension.
+2. Dans l'outil ci-dessous, cliquez sur **Connect to Motor** et choisissez le port série de l'adaptateur. Cliquez sur **Read Registers** et vérifiez que des nombres s'affichent, sans message d'erreur.
+3. Cliquez sur **Reset fields to OSSM Standard**. Laissez **Advanced Settings** fermé, puis cliquez une seule fois sur **Write Settings**. Attendez que les réglages soient écrits trois fois, puis relus.
+4. Vérifiez les valeurs standard : **0x0B = 800**, **0x18 = 600**, **0x05 = 3000**, **0x07 = 3000** et **0x09 = 1**.
+5. Cliquez sur **Disconnect**, débranchez l'USB et coupez l'alimentation du moteur. Rebranchez les deux, cliquez sur **Connect to Motor**, puis sur **Read Registers** pour vérifier que le moteur a gardé les réglages. Débranchez l'USB et l'alimentation du moteur avant de retirer les câbles jumper.
 
 <GoldMotorControl />
