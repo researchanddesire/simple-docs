@@ -155,7 +155,7 @@ The effective usable sensing range is approximately 20.8 cm (8.2 inches).
 
 <Callout type="info" title={"How do I recalibrate my toy's depth setting?"}>
 
-You can reset calibration from the dashboard and recalibrate on your next session. Go to **Toybox**, select your toy, and click **Reset Calibration**.
+In the dashboard, go to **Toybox**, select your toy, and click **Reset Calibration**. Then turn the Trainer on, or off and on if it's already on. It asks for the two positions before the training starts.
 
 **[Calibration Guide](/dtt/technical/calibration#how-to-reset-calibration-for-a-toy)**
 
@@ -165,13 +165,12 @@ Step-by-step reset and recalibration instructions.
 
 <Callout type="info" title={"Can I recalibrate my toy mid-session?"}>
 
-No. Calibration changes cannot take effect during an active session. The Trainer fetches your calibration data when you start a new session, so changes made in the dashboard won't apply until the next session.
+No. The Trainer loads the measured depth when you turn it on, and again when it has finished a session. It doesn't notice a change in the dashboard in between.
 
 **To recalibrate:**
 
-1. End your current session
-2. In the dashboard, go to **Toybox**, select your toy, and click **Reset Calibration**
-3. Start a new session—the Trainer will prompt you to calibrate with your new depth
+1. In the dashboard, go to **Toybox**, select your toy, and click **Reset Calibration**
+2. Turn the Trainer [off and on](/dtt/specs/charging#power-controls). It asks for the two positions before the training starts
 
 <Callout type="info" title={"Note"}>
 
@@ -234,7 +233,7 @@ If your template has multiple segments but the trainer keeps repeating the first
 
 **Quick fixes:**
 
-1. **Restart a new session** — power cycle the trainer and start a fresh session. The device downloads your current template settings when you begin a new session.
+1. **Turn the Trainer [off and on](/dtt/specs/charging#power-controls)** — it downloads your current template while it starts.
 2. **Check Wi-Fi connection** — the trainer must be online to fetch updated template settings. Verify the Wi-Fi status on the startup screen.
 3. **Confirm the template is Active** — in the dashboard, ensure your multi-segment template is marked as Active. Only the active template is sent to the device.
 
@@ -246,7 +245,7 @@ If your template has multiple segments but the trainer keeps repeating the first
 
 <Callout type="info" title={"Note"}>
 
-The trainer downloads template settings when you start a session. If you make changes in the dashboard mid-session, those changes won't apply until you start a new session.
+The Trainer downloads your template when you turn it on, and again when it has finished one. If you change something in the dashboard while the Trainer is on, turn it off and on.
 
 </Callout>
 
@@ -255,20 +254,13 @@ The trainer downloads template settings when you start a session. If you make ch
 
 <Callout type="info" title={"Do I need to restart the trainer to switch templates?"}>
 
-No. You don't need to power cycle the trainer to switch templates. However, the device must download the new template settings.
+Yes, if it's already on. The Trainer downloads your template when you turn it on, and again when it has finished one. It doesn't notice a change in the dashboard by itself.
 
 **To switch templates:**
 
 1. In the dashboard, select your desired template and mark it as **Active**
-2. On the trainer, start a new session — the device will automatically fetch the active template settings
-3. The new template loads without needing to power off
-
-<Callout type="idea" title={"Tip"}>
-
-Template changes made in the dashboard don't push to the device instantly. Starting a new session on the trainer triggers the download of your current Active template.
-
-</Callout>
-
+2. Turn the Trainer [off and on](/dtt/specs/charging#power-controls). It has to be on Wi-Fi to download the template
+3. Wait until the screen shows the template's name
 
 </Callout>
 
@@ -293,26 +285,25 @@ If the dashboard shows a loading spinner that never completes when you try to sa
 
 <Callout type="info" title={"Templates not syncing — device runs default/demo mode instead"}>
 
-If your trainer is connected to Wi-Fi but runs a default mode (such as 1200 rpm freeform) or shows built-in demo programs instead of your custom templates, the device isn't properly receiving your template settings.
+If your Trainer is connected to Wi-Fi but runs a training called **Default Session**, or an older template instead of the one you chose, it hasn't downloaded your current template. **Default Session** is built in: one easy Repetition segment with five reps.
 
 **Symptoms:**
 
 - Device connects to Wi-Fi successfully and boots past the startup screen
-- When you start a session, it runs a default mode instead of your active template
+- When you start a session, it runs **Default Session** or an older template instead of your active one
 - Creating new templates or marking them active in the dashboard doesn't change what the device runs
-- When offline, the device may show 3 built-in demo programs (easy versions of Repetition, Endurance, and Freeform)
 
 **Common causes:**
 
 - Template not marked as **Active** in the dashboard
-- Device hasn't fetched the latest settings since you changed templates
+- Device was already on when you changed templates, so it hasn't downloaded the new one yet
 - Server sync issue after a firmware update
 - Account or device pairing issue
 
 **Quick fixes:**
 
 1. **Verify your template is Active** — in the dashboard, go to Templates and confirm your desired template shows as Active. Only one template can be active at a time.
-2. **Start a fresh session** — power cycle the trainer, wait for it to connect to Wi-Fi, then start a new session. The device downloads your active template when you begin a session.
+2. **Turn the Trainer [off and on](/dtt/specs/charging#power-controls)** — it downloads your active template while it starts. Wait until the screen shows the template's name.
 3. **Check for server communication** — if the device shows "Getting your settings" during startup, wait for it to complete. If it skips this or fails silently, the device may not be communicating with the server properly.
 4. **Try a different network** — connect to a mobile hotspot to rule out router/firewall issues blocking server communication.
 
@@ -384,7 +375,7 @@ If your trainer gets stuck on "I'm getting your settings from the dashboard" and
 Sometimes the device can get stuck if template data becomes corrupted or an incomplete download occurred (for example, if a previous session was interrupted before the template finished loading).
 
 1. **Regenerate your templates** — in your dashboard, go to Templates, open your active template, and save it again (even without changes) to force a fresh sync
-2. **Create a new template** — if regenerating doesn't help, create a new template, set it as Active, and try starting a session
+2. **Create a new template** — if regenerating doesn't help, create a new template, set it as Active, and turn the Trainer off and on
 3. **Check for AI-generated templates** — if using AI Training Schedule, try regenerating the AI schedule to refresh the template data
 
 **If the issue started after a firmware update:**
@@ -413,7 +404,7 @@ If your trainer powers on but won't start training, it's usually a connectivity 
 
 1. Check the Wi‑Fi status on the startup screen
 2. Follow the Wi‑Fi setup process to connect to a 2.4 GHz network
-3. Once online, select a template in your dashboard and start a session to download settings
+3. Once online, select a template in your dashboard, then turn the Trainer off and on. It downloads the template while it starts
 **[Wi‑Fi Troubleshooting](/dtt/quick-start/pairing/wifi-setup)**
 
 Fix common connection issues.
@@ -711,7 +702,7 @@ The Deepthroat Trainer does not have a traditional settings menu on the device i
 
 1. Sign in to your dashboard at [dashboard.researchanddesire.com](https://dashboard.researchanddesire.com)
 2. Go to **Training** to create or modify training programs
-3. Select which template is **Active**—this is what the device downloads when you start a session
+3. Select which template is **Active**—this is what the device downloads when you turn it on
 4. Power on your trainer and press the button to start—it will fetch your active template settings automatically
 
 **Common confusion:**
