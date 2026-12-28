@@ -22,6 +22,8 @@ Here's how to connect your OSSM to power:
 
 <Callout type="warning" title={"We caution against using third party power supplies as their use may short the OSSM board, thus rendering the OSSM unusable, or provide insufficient operating power."} />
 
+You can also power your OSSM from a USB-C charger, for example the one of a laptop. For that you need our [USB-C adapter](https://www.researchanddesire.com/products/ossm-24v-usb-c-adapter) and a USB-C cable. The charger has to support USB-C Power Delivery (PD) with at least 65W. With a weaker one, your OSSM can't reach its full strength.
+
 ## Controlling Your OSSM
 
 You can control your OSSM using one of three different remote types:
@@ -30,6 +32,8 @@ You can control your OSSM using one of three different remote types:
   2. Wireless Remote (RADR) ![Wireless Remote: a screen between two knobs, with three buttons below the screen and two bumpers on top](../img/wireless-remote-unannotated.png)
   3. Web Controller ![Web Controller: sliders for speed, sensation, stroke length and depth, buttons for the patterns, and a wide STOP button at the bottom](../img/web-controller-play-interface.png)
 
+One of them is enough, and each of them works with every OSSM. You can add another remote at any time.
+
 If your OSSM has an [OSSM Hat](/ossm/hat), all three can also limit its force.
 
 Please note that the OSSM will home when:
@@ -37,7 +41,7 @@ Please note that the OSSM will home when:
 1. You connect your OSSM to power
 2. You select a mode after you stopped the OSSM with the Wired Remote, or with **STOP** in the Web Controller. When it has homed, it shows its menu again: select the mode once more
 
-Keep clear of the rail while the OSSM homes.
+Keep clear of the rail while the OSSM homes. If it stops with an error, or pushes against the end of its rail, see [When Homing Goes Wrong](/ossm/homing).
 
 ### Wired Remote
 
@@ -45,8 +49,14 @@ Keep clear of the rail while the OSSM homes.
 
 To connect your Wired Remote to the OSSM:
 
-1. Connect the Remote to your OSSM board via Ethernet cable
+1. Connect the Remote to your OSSM board via Ethernet cable. On the board's case, the port is marked **Remote**
 2. Connect your OSSM to a power source
+
+<Callout type="warning" title={"The Remote port is not a network port"}>
+
+The Ethernet cable is only for the Wired Remote. Never connect the OSSM or the remote to a router, a network switch or a network socket in the wall: that can damage them. Your OSSM goes online [over WiFi](#connecting-your-device-to-wifi).
+
+</Callout>
 
 <Callout type="success" title={"The Remote screen will flash the R+D logo and present you with an on-screen menu!"} />
 
@@ -151,7 +161,7 @@ Below is a list of the patterns that come with the device and a description of w
 
 ## Connecting Your Device to WiFi
 
-Connecting your OSSM to WiFi enables it to receive firmware updates as they are released. This ensures your device is always up to date! It also lets the dashboard [keep a record of your sessions](#looking-back-at-your-sessions).
+Connecting your OSSM to WiFi enables it to receive firmware updates as they are released. This ensures your device is always up to date! It also lets the dashboard [keep a record of your sessions](#looking-back-at-your-sessions). The WiFi is built into the OSSM itself, so it doesn't matter which remote you have.
 
 <Callout type="warning" title={"The OSSM is compatible only with a 2.4GHz network."} />
 
@@ -203,6 +213,38 @@ If that page offers a **Share Wi-Fi** button and the remote itself is on WiFi, y
 
 </Callout>
 
+## Mounting Your Toy
+
+The toy goes on the thread at the front end of the rail. There are two mounts, and only one of them fits on the thread at a time:
+
+- The **flange plates** hold a toy with a wide, flat base, for example one with a suction cup
+- The **Vac-U-Lock adapter** holds a toy with a Vac-U-Lock socket, the hole in its base that is made for such adapters
+
+Your toy can weigh up to 1.1 kg (2.4 lb). The Toy Mounting guide, one of the [build guides](https://ohai.researchanddesire.com/ossm/build-guides), shows each step below with a picture.
+
+<Callout type="warning" title={"Unplug the power supply before you mount or remove a toy."} />
+
+### Flange Plates
+
+You need four cable ties, or about 80 cm of paracord. They don't come with the OSSM.
+
+1. Turn the lock nut onto the thread
+2. Turn the flange base onto the thread by hand until it stops
+3. Turn the lock nut back by hand, hard against the flange base. It keeps the mount from working loose
+4. Put the toy with its base on the flange base, and slide a flange ring over the toy. There are two rings, with holes of 50 mm (2 inches) and 63 mm (2.5 inches). Use the one whose hole is smaller than the base of your toy
+5. Tie the ring to the flange base with the four cable ties, pull each of them tight, and cut off their ends. Or lead the cord around all the hooks, pull it tight and tie a reef knot
+
+### Vac-U-Lock Adapter
+
+1. If the flange plates are on the thread, take them off
+2. Turn the lock nut onto the thread, then turn on the adapter by hand until it stops
+3. Turn the lock nut back by hand, hard against the adapter
+4. Push the toy onto the adapter until its base covers the air hole. Keep the adapter dry, without lube
+
+### Check the Mount
+
+Before every use, move the toy up and down by hand. Its base must not move in the mount. Start slowly, and check again after a few minutes, with the power supply unplugged. If the toy moves in its mount, stop and mount it again.
+
 ## Pre-play Safety Checklist
 
 The OSSM is a powerful device and we want to make sure you have the tools to use it safely!
@@ -212,7 +254,7 @@ Before you use your OSSM for play, make sure to follow these steps:
 1. Erect your OSSM and place it in a position that will be comfortable for you during play
 2. Place a filled sandbag over the base of the machine for stability
 3. If using a Wired Remote, connect the remote to the machine via Ethernet cable
-4. Attach your suction cup or Vac-u-Lock toy
+4. [Mount your toy](#mounting-your-toy), and check by hand that it holds
 5. Connect your OSSM to a power source, and keep clear of the rail until it has homed
 6. Turn **Speed** all the way down. Begin with a low **Depth** and a short **Stroke**, and leave **Sensation** in the middle, at 50
 7. Check that you can stop the machine: on the Wired Remote, press and hold the right knob; on the Wireless Remote, press the middle button to pause
