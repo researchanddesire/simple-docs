@@ -34,7 +34,7 @@ If the lock has to wait for another reason, a note in its history on Chaster say
 | Note on Chaster | Reason | What to do |
 | --- | --- | --- |
 | **Waiting for the Lockbox** | Another lock is on your Lockbox. | Nothing. Your Lockbox offers you the new lock once the other one has ended. |
-| **Not on the Lockbox yet** | You used Emergency Unlock, so your Lockbox takes no new lock for 24 hours. | Nothing. Your Lockbox offers you the lock after the time in the note, which is in UTC. |
+| **Not on the Lockbox yet** | Your Lockbox takes no new lock at the moment. Its screen shows why. | Nothing. Your Lockbox offers you the lock after the time in the note, which is in UTC. |
 | **Not offered on the Lockbox** | Your Lockbox has to know when the lock ends, and the timer is hidden. | Show the timer on Chaster, or ask your keyholder to. Then your Lockbox offers you the lock. After you have accepted it, the timer can be hidden again. |
 | **Not offered: more than one Lockbox** | There is more than one Lockbox in your account. | Select **Pull from Chaster**. The lock goes to the Lockbox that was online last. |
 | **Offer on the Lockbox ended** | You declined or cancelled the lock, didn't answer within 5 minutes, or started another one. This lock was already running, so it goes on there. | Select **Pull from Chaster** to get it again. |
@@ -154,6 +154,14 @@ No. Whoever holds the key of a lock from Chaster does so on Chaster. If a partne
 
 Yes, in both directions. When you change the time in the dashboard, Chaster is asked first. If it says no or doesn't answer, the time stays the same on both sides, and the dashboard says so.
 
+### Can training take time off a lock from Chaster?
+
+Yes, if nobody else holds the key. The time comes off on Chaster too.
+
+On a lock that you have started on Chaster, this is off at first. Before you accept the lock on your Lockbox, open **Rules of this lock** in the dashboard and turn on **Take time off for training** under **Time off for training**.
+
+If somebody holds the key on Chaster, training takes no time off the lock.
+
 ### What does Pull from Chaster do?
 
 It compares Chaster with your Lockbox, in case something didn't arrive by itself. You first see what is different, and nothing changes until you confirm it. If more than one lock is running on Chaster, you choose the one for your Lockbox.
@@ -209,9 +217,12 @@ No. Turning off **Show it to other members** only takes the lock off the list. T
 
 ### Chaster says that my account isn't connected. What now? [#why-is-the-account-check-green-in-chaster-but-the-dashboard-says-not-connected]
 
-Connect it again: in the dashboard, open **Settings** → **Chaster** and select **Connect Chaster**. The access can end because you took it back on Chaster, or because it wasn't used for a long time.
+Connect it again: in the dashboard, open **Settings** → **Chaster** and select **Connect Chaster**. While you have a lock from Chaster, **Connect Chaster again** also stands at the top of every page in the dashboard, and in the history of the lock on Chaster. The access can end because you took it back on Chaster, or because it wasn't used for a long time.
 
-Until then, your Lockbox still follows the lock, and still opens when the lock ends. But you can't start a break on the box or in the dashboard, and Chaster doesn't notice when a break ends or the box opens. When you have put the key back after a break, end the break on Chaster too. If the lock is still running on Chaster after your Lockbox has opened, end it there yourself.
+Until then, your Lockbox still follows the lock, and still opens when the lock ends. But you can't start a break on the box or in the dashboard, and Chaster doesn't notice when a break ends or the box opens. A note in the history of the lock then says what is left to do on Chaster:
+
+- **The Lockbox is locked again**: you have put the key back after a break. End the break on Chaster too.
+- **The Lockbox is open**: the lock has ended on your Lockbox. End it on Chaster yourself.
 
 ### Why does Chaster say there is no Lockbox in my account? [#why-does-chaster-say-no-lockbox-is-linked]
 
