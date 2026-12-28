@@ -45,8 +45,9 @@ Stop all motion, move people clear, disconnect OSSM motor power, and connect onl
 ## If flashing fails
 
 - Keep the installer open and reconnect the cable to identify the correct serial port.
-- If no new port appears in the browser's list, close the list without choosing one. The page then tells you what to check, with links to the USB drivers that some computers need.
+- If no new port appears in the browser's list, or the list says "No compatible devices found", close it without choosing one. The page then tells you what to check, with links to the USB drivers that some computers need.
 - Try another known data-capable cable or direct computer port; avoid an unpowered hub.
+- On Linux, the port can be in the list and still not open. Your user then needs access to serial ports: often that means joining the group `dialout`, and signing in to the computer again.
 - Close other tabs or programs using the serial port.
 - Try **Production (Stable)** once more. Do not try one channel after another.
 - If the device no longer starts or flashing fails again, stop and email [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) with the device, the version you tried to install, your browser and operating system, the installer's message, and whether you erased the device.
