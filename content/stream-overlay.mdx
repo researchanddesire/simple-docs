@@ -1,0 +1,138 @@
+---
+title: "Stream Overlay for OBS and Streamlabs"
+description: "Show your Lockbox, Deep Throat Trainer or OSSM live on your stream with a private overlay link."
+---
+
+The Stream Overlay puts your device on your stream: a Lockbox's time left and keyholder actions, a Deep Throat Trainer's segment results, or an OSSM's speed, stroke and depth. You add it to OBS Studio or Streamlabs Desktop as a browser source, and it updates by itself while you stream.
+
+## Before you begin
+
+- Your Lockbox, Deep Throat Trainer or OSSM is paired in the [R+D Dashboard](https://dashboard.researchanddesire.com).
+- OBS Studio or Streamlabs Desktop is installed. Other streaming apps that can add a browser source (sometimes called a web page or link source) work the same way.
+- You know your stream's canvas size. In OBS and Streamlabs it is under **Settings → Video → Base (Canvas) Resolution**.
+
+Who can make an overlay:
+
+| Device | Who |
+| --- | --- |
+| Lockbox | The Lockbox owner, someone the owner gave account access, or an R+D keyholder of the current session |
+| Deep Throat Trainer and OSSM | The owner, or someone the owner gave account access |
+
+Each person gets their own link with their own look and settings.
+
+## Copy your overlay link
+
+1. Open your device in the R+D Dashboard and select **Stream Overlay** in its menu.
+2. Select **Create overlay link**.
+3. Under **Format**, pick a layout (**Card**, **Bar** or **Timer**), turn **Device photo** on or off, and choose your **Canvas**. Leave **Frame rate** on **Match OBS (recommended)**.
+4. Note the numbers beside **Size in OBS**. You type them into OBS in the next step.
+5. Under **Your overlay link**, select **Copy**.
+
+The link includes your layout and photo choice. If you change either one later, copy the link again and paste it into your browser source.
+
+<Callout type="warning" title="Keep the link private">
+
+Anyone with your link can see everything your overlay shows. The link cannot control your device. The dashboard hides most of the link until you select the eye button, so keep it hidden while your dashboard is on stream.
+
+</Callout>
+
+## Add a browser source
+
+<Tabs items={["OBS Studio", "Streamlabs Desktop"]}>
+
+<Tab value={"OBS Studio"}>
+
+1. In the **Sources** panel of your scene, select **+** and choose **Browser**.
+2. Choose **Create new**, give it a name such as "R+D overlay", and select **OK**.
+3. Paste your link into **URL**.
+4. Type the **Width** and **Height** from **Size in OBS**.
+5. Leave **Use custom frame rate** off and **Custom CSS** as it is.
+6. Select **OK**, then drag the overlay to where you want it in your scene.
+
+</Tab>
+
+<Tab value={"Streamlabs Desktop"}>
+
+1. In the **Sources** panel of your scene, select **+**, choose **Browser Source** and select **Add Source**.
+2. Give it a name such as "R+D overlay" and select **Add Source**.
+3. Paste your link into **URL**.
+4. Type the **Width** and **Height** from **Size in OBS**.
+5. Leave the other settings as they are and select **Done**.
+6. Drag the overlay to where you want it in your scene.
+
+</Tab>
+
+</Tabs>
+
+To check that it works, select **Send test toast** in the dashboard. A toast shows on your overlay within 5 seconds. If nothing is happening on your device right now, the toast reads **Overlay connected**. The dashboard then shows when a browser source last loaded your link.
+
+The overlay has a transparent background around it, so it sits on top of your camera or game.
+
+## Set the size
+
+These are the sizes for a 1920 × 1080 canvas:
+
+| Layout | With device photo | Without device photo |
+| --- | --- | --- |
+| **Card** | 600 × 300 | 420 × 300 |
+| **Bar** | 1040 × 120 | 960 × 96 |
+| **Timer** | 500 × 170 | 360 × 170 |
+
+On a vertical 1080 × 1920 canvas, the **Bar** stacks into two rows: 1000 × 200 with the photo, 1000 × 170 without. The **Card** and **Timer** keep the sizes above. For any other canvas, use the numbers the dashboard shows beside **Size in OBS**.
+
+- To make the overlay bigger or smaller, change **Width** and **Height** in the source's properties and keep their proportions. Dragging the corners in your scene stretches a picture of the overlay and can blur the text. If you already dragged it, right-click the source and select **Transform → Reset Transform**.
+- A box of the wrong shape still works: the overlay fits itself inside it instead of squashing, so it may look smaller than the box.
+- The Card and Timer became slightly taller in November 2026. A source set up before then still fits, a little smaller. Type the new size to fill it again.
+
+## Choose what viewers see
+
+Settings save automatically and reach OBS within about 5 seconds, so you don't need to refresh anything. The **Preview** shows the real overlay with your settings. Pick a sample state from its menu, or select **Play toast**, to see how it looks before you go live.
+
+| Section | What you can change |
+| --- | --- |
+| **Look** | A theme (**Dark**, **Light**, **R+D**, **Pink**, **High contrast** or **Glass**, which has no background), your own colours, background opacity and corners |
+| **Branding** | Which R+D logo to show, the label, and the **"Powered by R+D" line** with a short link viewers can type to find the product. The logo stays when the line is off. |
+| **Device photos** | Two photos of your own in PNG, JPG or WebP. Their location and other metadata are removed before upload. |
+| **What viewers see** | What the overlay shows for your device, and what it shows when nothing is happening: nothing, or a short "Not locked", "Not training" or "Not playing" notice |
+
+### Lockbox
+
+- **Hidden time is respected.** If the session hides its time, the overlay shows **Hidden** for time left, never shows amounts, and makes **Locked for** the headline. See [Hiding Time](/lockbox/using/hiding-time).
+- **Keyholder actions** show as toasts when time is added or removed, and the Card lists the last two.
+- **Box status** shows "Box sealed" from the Lockbox's sensors, or "Box offline". It never shows the battery.
+- **Vote link** adds a QR code and short link so viewers can vote on a session with [Public Voting](/lockbox/using/public-voting) turned on.
+- Keyholders of your current session can make their own overlay. As the owner, you see them under **Other overlays of this Lockbox** and can turn any of them off. A keyholder's overlay shows nothing once they no longer hold the session.
+
+### Deep Throat Trainer
+
+The overlay appears when your first segment finishes, then shows each segment's result as it lands: score or letter grade, reps, time, points, and pass or fail.
+
+### OSSM
+
+The overlay shows while your OSSM plays in Stroke Engine and is connected to Wi-Fi: speed, stroke, depth, pattern and session time.
+
+## Make a new link if yours leaks
+
+Make a new link if yours was shown on stream, posted in a chat, sent to someone, or saved in a scene collection you shared.
+
+1. On the **Stream Overlay** page, select **New link…**, then **Make new link**. The old link stops working within seconds. Your settings and photos stay.
+2. Select **Copy** to copy the new link.
+3. In OBS or Streamlabs, double-click the browser source, paste the new link into **URL**, and save.
+
+A browser source that still has the old link shows **Overlay link revoked. Copy the new link from the R+D dashboard.**
+
+To stop using the overlay, select **Turn off…** instead. The link stops working and your overlay settings and uploaded photos are deleted. You can create a new link at any time.
+
+## Troubleshooting
+
+| Problem | What to check |
+| --- | --- |
+| Nothing shows in OBS | Select **Send test toast**. If the toast shows, the overlay works and is waiting for your device to be active. To show a notice instead of nothing, change **When there's no active session** under **What viewers see**. |
+| The test toast doesn't show | Check that the browser source's **URL** is the whole link from **Copy**, and that the source is visible in your scene. |
+| **Overlay link revoked** | The link was replaced or turned off. Copy the current link from the dashboard into the browser source. |
+| **Reconnecting…** | OBS hasn't reached R+D for a minute. Check your internet connection. The overlay keeps trying and catches up by itself. |
+| The text is blurry or stretched | Reset the source's transform, then set **Width** and **Height** to the size the dashboard shows. |
+| There's a box behind the overlay | That's the theme's background. Pick **Glass**, or lower **Background opacity** under **Look**. |
+| The layout or photo didn't change on stream | Layout and photo are part of the link. Copy it again and paste it into the browser source. |
+| The Trainer overlay is empty during training | It appears after your first segment finishes. |
+| The OSSM overlay is empty | Your OSSM must be playing in Stroke Engine and connected to Wi-Fi. |
