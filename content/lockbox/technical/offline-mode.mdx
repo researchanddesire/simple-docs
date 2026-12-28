@@ -23,6 +23,12 @@ If you're going somewhere without WiFi, your lock will continue working. The tim
 
 </Callout>
 
+<Callout type="warning" title={"Chaster locks need WiFi to open"}>
+
+The Lockbox asks Chaster before it opens, for a break and when the time is up. Without WiFi it stays locked. See [What if Wi-Fi or Chaster is unavailable?](/lockbox/chaster/faq#what-if-wi-fi-or-chaster-is-unavailable)
+
+</Callout>
+
 ## What requires WiFi
 
 These features need an active WiFi connection:
@@ -36,6 +42,7 @@ These features need an active WiFi connection:
 | Activity logging | Sends events to dashboard |
 | Public voting | Receives vote updates |
 | Keyholder unlock | Remote unlock commands |
+| Opening a Chaster lock | Chaster has to agree first |
 
 ## Time display when offline
 
@@ -130,7 +137,7 @@ This opens the configuration portal without affecting your lock state.
 - Lock timer continues normally
 - "Connecting" indicator shows on status bar
 - Auto-reconnect attempts run automatically in the background
-- Lock unlocks when timer expires (no WiFi needed)
+- When the time is up, you can open the box without WiFi, unless it is a Chaster lock
 
 ### Scenario 2: Starting lock without WiFi
 
