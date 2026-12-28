@@ -37,7 +37,7 @@ If the lock has to wait for another reason, a note in its history on Chaster say
 | **Not on the Lockbox yet** | The box takes no new lock before the time in the note (UTC). | Nothing. This lock is offered after that time. |
 | **Not offered: more than one Lockbox** | You have paired several Lockboxes, and Chaster does not say which one the lock is for. | Choose **Pull from Chaster**. The lock is offered on the Lockbox that was online most recently. |
 | **Not offered on the Lockbox** | Chaster does not share when the lock ends, usually because its timer is hidden. | Show the timer on Chaster, or ask your keyholder to. Then the lock is offered. After you have accepted it, the timer can be hidden again. |
-| **Offer on the Lockbox ended** | The offer was declined, ran out, or made way for another lock. The lock keeps running on Chaster. | Choose **Pull from Chaster** to get a new offer. |
+| **Offer on the Lockbox ended** | The offer was declined, taken back, ran out, or made way for another lock. The lock keeps running on Chaster. | Choose **Pull from Chaster** to get a new offer. |
 
 ### Does the ready confirmation mean my Lockbox is physically locked?
 
@@ -171,7 +171,7 @@ Check both platforms before confirming. If anything changes, refresh the preview
 
 ### Who can apply changes through Pull?
 
-The R+D account owner or a keyholder assigned to the current R+D session. **Give Up Control** blocks the owner from applying changes. Only the owner can connect their Chaster account.
+The R+D account owner or a keyholder assigned to the current R+D session. After **Give Up Control**, the owner can only pull a lock while the Lockbox is free, and can't change one that is on it. Only the owner can connect their Chaster account.
 
 ### Why can Pull not use my Chaster lock?
 
