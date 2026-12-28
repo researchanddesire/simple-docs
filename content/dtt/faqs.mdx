@@ -305,7 +305,7 @@ If your Trainer is connected to Wi-Fi but runs a training called **Default Sessi
 
 1. **Verify your template is Active** — in the dashboard, open **Training** and check that your template is selected in the column **Active**. Only one template can be active at a time.
 2. **Turn the Trainer [off and on](/dtt/specs/charging#power-controls)** — it downloads your active template while it starts. Wait until the screen shows the template's name.
-3. **Check for server communication** — if the device shows "Getting your settings" during startup, wait for it to complete. If it skips this or fails silently, the device may not be communicating with the server properly.
+3. **Look at the screen while it starts** — it says **I'm getting your settings from the dashboard.** If **You're offline.** or **Couldn't refresh settings.** comes next, it didn't reach the dashboard and uses the last training it has loaded.
 4. **Try a different network** — connect to a mobile hotspot to rule out router/firewall issues blocking server communication.
 
 **If the problem started after a firmware update:**
@@ -378,7 +378,7 @@ Sometimes the device can get stuck if template data becomes corrupted or an inco
 
 1. **Regenerate your templates** — in your dashboard, open **Training**, open your active template, and save it again (even without changes) to force a fresh sync
 2. **Create a new template** — if regenerating doesn't help, create a new template, set it as Active, and turn the Trainer off and on
-3. **Check for AI-generated templates** — if using AI Training Schedule, try regenerating the AI schedule to refresh the template data
+3. **Get new trainings** — if you use the **AI Schedule**, open **Training** in your dashboard and select **Generate More**
 
 **If the issue started after a firmware update:**
 
