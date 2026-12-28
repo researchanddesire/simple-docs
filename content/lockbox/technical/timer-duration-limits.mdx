@@ -1,6 +1,6 @@
 ---
 title: "Timer Duration Limits"
-description: "When setting a timed lock on your Chastity Lockbox, you can choose durations ranging from 30 seconds to over 1000 years. This guide explains how the timer system works and the available duration ranges."
+description: "When setting a timed lock on your Chastity Lockbox, you can choose durations from 30 seconds to 1000 years. This guide explains how the timer system works and the available duration ranges."
 ---
 
 ## Duration range overview
@@ -11,7 +11,7 @@ description: "When setting a timed lock on your Chastity Lockbox, you can choose
 
 <Callout type="info" title={"Info"}>
 
-The timer supports precise timing for any duration within this range.
+The dial moves in whole steps: seconds from 30, minutes up to 119, hours from 2 to 23, then days, weeks from 4 to 7, months from 2 to 11, and years. For a time in between, such as 2 hours and 30 minutes, [start the lock from the dashboard](/lockbox/quick-start/start-a-lock).
 
 </Callout>
 
@@ -26,7 +26,7 @@ When you select **Lock** from the main menu, the timer configuration screen appe
 
 ### Default starting value
 
-The timer starts at **10 minutes** by default, positioned in the minutes range for quick adjustment.
+The timer starts at **1 minute**. Turn the encoder to the time you want before you press **Lock**: the button starts the lock at once, for the time on the screen.
 
 ## Duration units
 
@@ -67,18 +67,18 @@ The timer display adapts based on duration:
 
 | Duration | Display format |
 |----------|---------------|
-| Under 1 hour | MM:SS (e.g., "05:30") |
-| 1–24 hours | Xh MM:SS (e.g., "2h 30:00") |
-| 1–30 days | Xd Xh MM:SS (e.g., "3d 5h 30:00") |
-| Over 30 days | Simplified (e.g., "2 months") |
+| Under 1 minute | Seconds (e.g., "45 seconds") |
+| 1 minute to 1 hour | M:SS (e.g., "5:30") |
+| 1–24 hours | Xh M:SS (e.g., "2h 30:00") |
+| 1 day to 1 year | Xd Xh M:SS (e.g., "3d 5h 30:00") |
+| Over 1 year | Xy Xd Xh M:SS (e.g., "1y 35d 5h 30:00") |
 
 ## Dashboard vs device timers
 
-When using the dashboard to create locks:
+You can start a timed lock in two places:
 
-- **Dashboard**: May offer different duration presets and options
-- **Device**: Uses the encoder-based system described here
-- Both sync when connected to WiFi
+- **On the device**, with the encoder, as described here. The dashboard has no control over this lock.
+- **In the dashboard**, where you enter the exact time, from 1 minute up. This lock can have a keyholder, breaks, and more. See [Start a Lock](/lockbox/quick-start/start-a-lock).
 
 <Callout type="info" title={"Info"}>
 

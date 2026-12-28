@@ -15,7 +15,7 @@ Bounce Mode is excellent for building coordination and muscle memory. If you're 
   .
 - Your trainer is connected to Wi‑Fi so results upload automatically. See <a href="/dtt/quick-start/pairing/wifi-setup">Connect to Wi‑Fi</a>
   .
-- You've selected a toy and completed calibration (if required for your firmware stream).
+- You've [set your default toy](/dtt/quick-start/using-toys).
 
 ## How Bounce Mode works
 
@@ -38,7 +38,7 @@ During training, the LED strip provides real-time feedback on your position:
 | --- | --- |
 | **Green** | You're in the zone — keep this pace |
 | **Yellow** | The zone is ahead of you — catch up |
-| **Red** | You've gone past the zone — wait for it |
+| **Red** | You've gone past the zone — go back to it |
 
 <Callout type="info" title={"Note"}>
 
@@ -52,9 +52,9 @@ Unlike Repetition where the withdrawal is quick, Bounce evaluates both direction
 
 From the dashboard, open a training template configured for Bounce Mode. You can also browse community templates under [Shareable Templates](/dtt/quick-start/templates).
   
-### Step 2: Set targets (speed, depth, reps)
+### Step 2: Set the speed and the reps
 
-Pick a comfortable speed and depth target, then set your repetition count. Since Bounce requires control in both directions, start with a slower speed than you'd use for Repetition.
+Fill in **Speed (mm/s)** and **Repetitions per segment**. Since Bounce requires control in both directions, start with a slower speed than you'd use for Repetition. The other settings are [in the table below](#what-you-can-set).
   
 ### Step 3: Prepare and calibrate
 
@@ -88,16 +88,25 @@ Poor control during withdrawal hurts your score just as much as poor control dur
 
 </Callout>
 
-## Segment parameters
+## What you can set
 
-| Parameter | Description |
+For the segment:
+
+| Setting | What it does |
 | --- | --- |
-| **Target (reps)** | Number of complete cycles to perform |
-| **Start Position** | Rest position (furthest from sensor) |
-| **End Position** | Target depth (closest position) |
-| **Training Speed** | Target speed in both directions (mm/s) |
-| **Target Window** | Acceptable range around target position |
-| **Depth Increase** | Progressive depth adjustment per rep (optional) |
+| **Repetitions per segment** | Number of complete cycles to perform |
+| **Speed (mm/s)** | How fast the target moves, in both directions |
+| **Repeat** | How many times in a row you do the segment |
+| **Pass/Fail** | Asks for a minimum grade. See [Pass/Fail mode](/dtt/faqs#what-is-passfail-mode) |
+
+For the whole template:
+
+| Setting | What it does |
+| --- | --- |
+| **Difficulty** | How large the green zone is |
+| **Depth increase** | How much deeper the target goes with every rep |
+
+There is no field for the depth. The target starts at the depth that the Trainer [measured with you](/dtt/technical/calibration).
 
 ## Best practices
 
@@ -109,7 +118,7 @@ Poor control during withdrawal hurts your score just as much as poor control dur
 
 <Callout type="warning" title={"Warning"}>
 
-Stop immediately if you feel pain, lightheadedness, or nausea. Resume only when comfortable, and decrease speed/depth targets for the next set.
+Stop immediately if you feel pain, lightheadedness, or nausea. Resume only when comfortable, and make the next set slower or shorter.
 
 </Callout>
 
@@ -133,7 +142,7 @@ This is the key challenge of Bounce Mode. Focus on making your withdrawal just a
 
 <Callout type="info" title={"The target seems to move unpredictably"}>
 
-The target moves at a constant pace in both directions. If it seems erratic, you may be out of sync. Reset your rhythm by slowing down and matching the target deliberately.
+The target moves at a constant pace only while you're in the zone. While it's ahead of you, it slows down. When you've gone past it, it stops until you're back. If this happens often, choose a lower speed.
 
 </Callout>
 
@@ -145,9 +154,7 @@ Direction changes are the hardest part. Practice smooth turnarounds without paus
 
 <Callout type="info" title={"Results aren't appearing on the dashboard"}>
 
-- Confirm the trainer is connected to Wi‑Fi. See [Connect to Wi‑Fi](/dtt/quick-start/pairing/wifi-setup).
-- Power‑cycle the trainer, then run a short test set.
-- Check [Checking Your Results](/dtt/quick-start/checking-results) for where to find uploads.
+See [My session isn't in the dashboard](/dtt/quick-start/checking-results#troubleshooting).
 
 </Callout>
 
