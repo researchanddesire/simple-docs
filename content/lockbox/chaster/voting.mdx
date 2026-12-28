@@ -15,16 +15,18 @@ flowchart TD
 
 For required visits or random time changes, use [Chaster Share links](https://docs.chaster.app/features/shared-links/).
 
-While you show the Share link on your Chaster profile, your Lockbox and the dashboard have it too. Others can scan the QR code and vote:
-
-- On the locked box, press **Lock/Enter** and select **Vote Link**.
-- In the dashboard, select **More** on the card of your Lockbox, then **Chaster voting link**. There you can also copy the link.
-
 <Callout type="warning" title="Dashboard votes do not count as Chaster visits">
 
 A Dashboard vote can change Chaster's time, but it does not count toward required Share links visits.
 
 </Callout>
+
+## Share Chaster's voting link
+
+Turn on **Share links** for the lock on Chaster, and show the link on your Chaster profile. While the lock is running, your Lockbox and the dashboard then have the link too. Others can scan the QR code and vote:
+
+- On the locked box, press **Lock/Enter** and select **Vote Link**.
+- In the dashboard, select **More** on the card of your Lockbox, then **Chaster voting link**. There you can also copy the link.
 
 ## Enable Dashboard voting
 
@@ -38,7 +40,7 @@ A lock from Chaster starts with voting in the dashboard **off**. The voting swit
 
 <Callout type="info" title={"No “Rules of this lock” under More?"}>
 
-You can only change the rules until you accept the lock on your Lockbox, and on a practice lock at any time. After that, only a partner who holds the key in the dashboard can. A keyholder on Chaster changes the lock there.
+You can only change the rules until you accept the lock on your Lockbox, and on a practice lock at any time. After that, only a partner who holds the key in the dashboard can. A lock that was started on Chaster has no such partner, so use Chaster's Share links for votes on it once it's running.
 
 </Callout>
 
@@ -61,12 +63,12 @@ To change Chaster voting, edit its **Share links** extension separately.
 | The page takes no votes | The lock has to be running. A lock that you haven't accepted yet, or that has ended, takes none. |
 | It's your own lock | You can't vote on it yourself. |
 | You already voted | Wait until the page lets you vote again. |
-| The time can't change any further | Look at the two limits under **Votes from others**. |
+| The time can't change any further | Look at the two limits under **Votes from others**. And at least 15 minutes always stay on the lock. |
 | A vote for less time fails during a break | A vote can't end the lock before the break is over. |
 | Votes fail in the phone app | Vote on the website. Older versions of the app can't send votes. |
-| You see a sync error | Compare the end of the lock in both places before you try again. The dashboard may already have counted the vote and changed the end. |
+| The page says **We couldn't count your vote** | On a lock from Chaster, Chaster may have said no, or it didn't answer. The time then stays the same on both sides. If the page also says when you can vote again, your vote is used up: wait until then. |
 
-Votes can bring the timer to zero, but Chaster still decides when the lock opens. See [why the Lockbox stays closed](/lockbox/chaster/faq#why-will-the-lockbox-not-open-when-the-timer-reaches-zero).
+Votes change the time, but Chaster still decides when the lock opens. See [why the Lockbox stays closed](/lockbox/chaster/faq#why-will-the-lockbox-not-open-when-the-timer-reaches-zero).
 
 ## How votes sync
 
@@ -76,13 +78,13 @@ sequenceDiagram
     participant D as Dashboard
     participant C as Chaster
     V->>D: Vote with the Dashboard link
-    D->>D: Record vote and change deadline
-    D->>C: Request time adjustment
+    D->>C: Ask for the time change
     alt Chaster accepts
         C-->>D: Time changed
-    else Sync fails
+        D->>D: Change the end too
+    else Chaster says no or doesn't answer
         D-->>V: Show error
-        Note over D,C: Dashboard changes can remain<br/>Check both deadlines before retrying
+        Note over D,C: The time stays the same<br/>on both sides
     end
 `} />
 
