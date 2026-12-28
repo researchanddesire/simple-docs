@@ -5,7 +5,7 @@ description: "Installeer of herstel stabiele Deep Throat Trainer-firmware via US
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Gebruik deze tool om Deep Throat Trainer-firmware rechtstreeks vanuit een desktopbrowser via USB te installeren of te herstellen. Beëindig de fysieke sessie en stel het speelgoed buiten gebruik voordat u de Trainer aansluit.
+Gebruik deze tool om de firmware van de Deep Throat Trainer opnieuw te installeren, vanuit de browser van een computer en met een USB-kabel. Beëindig eerst uw sessie en haal het speelgoed eraf voordat u de Trainer aansluit.
 
 <Callout type="info" title="Gebruik Chrome of Edge op een desktopcomputer">
 
@@ -18,15 +18,15 @@ Sluit de Trainer aan met een data-compatibele USB-kabel. Web Serial is niet besc
 - Gebruik Chrome of Edge op een desktopcomputer.
 - Gebruik een USB-C-kabel die geschikt is voor data; met een kabel die alleen oplaadt lukt het niet.
 - Laat **Production (Stable)** staan, tenzij de ondersteuning u om een andere keuze vraagt.
-- Toont het installatieprogramma een vakje **Erase device**, vink het dan niet aan: zo houdt de Trainer zijn koppeling, wifi, kalibratie en instellingen.
+- De Trainer houdt zijn koppeling, wifi, kalibratie en instellingen. Er wordt niets gewist.
 - Houd de computer wakker en de kabel aangesloten tot voltooiing.
 
 ## Verifieer en herstel
 
-Na een succesvolle installatie koppelt u USB los, start u de Trainer opnieuw op en laat u de preflight voltooien. Bevestig koppeling, Wi-Fi, speelgoed, kalibratie en actieve sjabloon vóór een fysieke sessie.
+Koppel na de installatie de USB-kabel los, zet de Trainer uit en weer aan en wacht tot "Getting ready..." verdwenen is. Controleer vóór een sessie op het scherm of het juiste speelgoed en de juiste sjabloon geladen zijn.
 
 Als de browser het seriële apparaat niet kan vinden, probeer dan een andere datakabel of USB poort. Als de installatie herhaaldelijk mislukt of de Trainer niet meer opstart, stop dan en stuur een e-mail naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) met de aankoopdatum van de hardware, browser, besturingssysteem, geselecteerd kanaal en installatiebericht.
 
-Na het kiezen van het USB-apparaat meet de flasher de capaciteit van het flashgeheugen en kiest automatisch de goedgekeurde firmware voor **4 MB (V1)** of **16 MB (V2)** in het gekozen kanaal. Als de capaciteit niet kan worden gedetecteerd of er geen passend installatiepakket beschikbaar is, stopt het proces voordat firmware wordt geschreven.
+Er zijn twee uitvoeringen van de Trainer, V1 en V2. De tool herkent welke is aangesloten en kiest zelf de juiste firmware. Lukt dat niet, dan stopt hij voordat er iets op de Trainer verandert.
 
 <DeviceFlasher device="dtt" />

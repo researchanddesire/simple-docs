@@ -5,7 +5,7 @@ description: "Installieren Sie stabile Firmware für den Deep Throat Trainer üb
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Verwenden Sie dieses Tool, um die Deep Throat Trainer-Firmware direkt von einem Desktop-Browser über USB zu installieren oder wiederherzustellen. Beenden Sie die körperliche Sitzung und nehmen Sie das Spielzeug aus dem Gebrauch, bevor Sie den Trainer anschließen.
+Mit diesem Tool installieren Sie die Firmware des Deep Throat Trainers neu, im Browser eines Computers und mit einem USB-Kabel. Beenden Sie vorher Ihre Session und nehmen Sie das Spielzeug ab.
 
 <Callout type="info" title="Verwenden Sie Chrome oder Edge auf einem Desktop-Computer">
 
@@ -18,15 +18,15 @@ Verbinden Sie den Trainer mit einem datenfähigen USB-Kabel. Web Serial ist in S
 - Verwenden Sie Chrome oder Edge auf einem Desktop-Computer.
 - Verwenden Sie ein nachweislich datenfähiges USB-C-Kabel. Mit einem reinen Ladekabel geht es nicht.
 - Lassen Sie **Production (Stable)** ausgewählt, sofern der Support Sie nicht um eine andere Auswahl bittet.
-- Wenn das Installationsprogramm ein Kästchen **Erase device** zeigt, haken Sie es nicht an: So behält der Trainer Kopplung, WLAN, Kalibrierung und Einstellungen.
+- Der Trainer behält Kopplung, WLAN, Kalibrierung und Einstellungen. Es wird nichts gelöscht.
 - Lassen Sie den Computer bis zum Abschluss eingeschaltet und das Kabel angeschlossen.
 
 ## Überprüfen und wiederherstellen
 
-Trennen Sie nach einer erfolgreichen Installation die Verbindung zu USB, starten Sie den Trainer neu und lassen Sie den Preflight beenden. Bestätigen Sie vor einer physischen Sitzung die Kopplung, Wi-Fi, das Spielzeug, die Kalibrierung und die aktive Vorlage.
+Ziehen Sie nach der Installation das USB-Kabel ab, schalten Sie den Trainer aus und wieder ein und warten Sie, bis „Getting ready...“ verschwunden ist. Prüfen Sie vor einer Session auf dem Bildschirm, ob das richtige Spielzeug und die richtige Vorlage geladen sind.
 
 Wenn der Browser das serielle Gerät nicht finden kann, versuchen Sie es mit einem anderen Datenkabel oder einem anderen USB-Anschluss. Wenn die Installation wiederholt fehlschlägt oder der Trainer nicht mehr startet, hören Sie auf und schreiben Sie an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) mit dem Kaufdatum der Hardware, dem Browser, dem Betriebssystem, dem ausgewählten Kanal und der Nachricht des Installationsprogramms.
 
-Nach der Auswahl des USB-Geräts misst der Flasher dessen Flash-Speicher und wählt automatisch die freigegebene Firmware für **4 MB (V1)** oder **16 MB (V2)** im gewählten Kanal. Wenn die Kapazität nicht erkannt wird oder kein passendes Installationspaket verfügbar ist, stoppt der Vorgang, bevor Firmware geschrieben wird.
+Es gibt zwei Ausführungen des Trainers, V1 und V2. Das Tool erkennt, welche angeschlossen ist, und wählt die passende Firmware selbst. Gelingt das nicht, bricht es ab, bevor es etwas am Trainer ändert.
 
 <DeviceFlasher device="dtt" />

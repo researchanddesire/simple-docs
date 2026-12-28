@@ -7,6 +7,8 @@ import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
 Gebruik deze tool om RADR-firmware via USB-C te installeren of te herstellen, rechtstreeks vanuit de browser van een computer.
 
+Start de RADR bij **Settings > Update Device** na een paar seconden opnieuw op zonder **Up to Date** te melden? Of meldt hij **Update Complete**? Dan is zijn firmware te oud om via wifi bij te werken. Installeer hier één keer de huidige versie. Daarna werken updates via wifi.
+
 <Callout type="info" title="Gebruik Chrome of Edge op een computer">
 
 Web Serial is niet beschikbaar in Safari, Firefox of mobiele browsers. Gebruik een USB-C-kabel die gegevens kan overdragen en sluit elke andere app die de seriële poort gebruikt.
@@ -20,7 +22,7 @@ Web Serial is niet beschikbaar in Safari, Firefox of mobiele browsers. Gebruik e
 3. Gebruik een USB-datakabel, geen kabel die alleen oplaadt, en sluit hem indien mogelijk rechtstreeks op de computer aan.
 4. Houd het tabblad open en de kabel aangesloten totdat de tool meldt dat hij klaar is.
 
-Laat onder **Approved channel** de keuze **Production (Stable)** staan, tenzij de ondersteuning u om een andere vraagt. Ernaast staat de versie die wordt geïnstalleerd. Toont het installatieprogramma een vakje **Erase device**, vink het dan niet aan: zo houdt de RADR zijn wifi en instellingen.
+Laat onder **Approved channel** de keuze **Production (Stable)** staan, tenzij de ondersteuning u om een andere vraagt. Ernaast staat de versie die wordt geïnstalleerd. De RADR houdt zijn wifi, zijn instellingen en zijn apparaatbibliotheek.
 
 <DeviceFlasher device="radr" />
 
