@@ -15,13 +15,18 @@ flowchart TD
 
 For required visits or random time changes, use [Chaster Share links](https://docs.chaster.app/features/shared-links/).
 
-While you show the Share link on your Chaster profile, your Lockbox has it too. Press Enter on the locked box and select **Vote Link**: others can scan the QR code on its screen and vote.
-
 <Callout type="warning" title="Dashboard votes do not count as Chaster visits">
 
 A Dashboard vote can change Chaster's time, but it does not count toward required Share links visits.
 
 </Callout>
+
+## Share Chaster's voting link
+
+Turn on **Share links** for the lock on Chaster and show the link on your Chaster profile. While the lock is running, you then find the same link in two more places:
+
+- **Dashboard:** open the actions menu of the current session and select **Chaster voting link**. Copy the link, or let others scan its QR code.
+- **Lockbox:** press **Lock/Enter** on the locked box and select **Vote Link**. Others scan the QR code on the screen.
 
 ## Enable Dashboard voting
 
@@ -39,7 +44,7 @@ As of October 7, 2026, new sessions created from Chaster start with Dashboard vo
 
 <Callout type="info" title="No Modify session option?">
 
-Full editing is available to an R+D session keyholder, or for a test or pending session. A normal active-session wearer may only have add-time controls.
+Full editing is available to an R+D session keyholder, or for a test or pending session. A normal active-session wearer may only have add-time controls. A lock started on Chaster has no R+D keyholder, so once it is running, use Chaster's Share links for votes unless it is a test lock.
 
 </Callout>
 
@@ -64,8 +69,8 @@ To change Chaster voting, edit its **Share links** extension separately.
 | You already voted | Wait until the voting page allows another vote. |
 | A duration limit is reached | Review the minimum and maximum voting duration. |
 | A downvote fails during an opening | A vote cannot move the deadline before that opening ends. |
-| Native-app downvotes are unavailable | The reviewed native app disables downvotes for Chaster-linked sessions. Website controls differ; Chaster may still reject a time change. |
-| A sync error appears | Check both deadlines before retrying. Dashboard may already have recorded the vote and changed its deadline. |
+| A vote fails in the phone app | Open the voting link in a browser and vote there. |
+| An error from Chaster appears | Chaster refused the change or could not be reached, so the time stays the same on both sides. The vote is used up; wait until the voting page allows another one. |
 
 <Callout type="warning" title="Zero does not confirm the drawer is open">
 
@@ -81,13 +86,13 @@ sequenceDiagram
     participant D as Dashboard
     participant C as Chaster
     V->>D: Vote with the Dashboard link
-    D->>D: Record vote and change deadline
-    D->>C: Request time adjustment
+    D->>C: Ask for the time change
     alt Chaster accepts
         C-->>D: Time changed
-    else Sync fails
+        D->>D: Change the deadline too
+    else Chaster refuses or cannot be reached
         D-->>V: Show error
-        Note over D,C: Dashboard changes can remain<br/>Check both deadlines before retrying
+        Note over D,C: The time stays the same<br/>on both sides
     end
 `} />
 
