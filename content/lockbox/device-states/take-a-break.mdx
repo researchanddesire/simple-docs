@@ -29,45 +29,50 @@ The countdown timer starts immediately when you activate a break. Make sure you'
 
 ### Step 4: Re-lock and return the key
 
-  Re-lock your device and return the key to the Lockbox before the timer expires.
+  Re-lock your device, put the key back into the Lockbox and close the backplate before the time is up.
 
-<Callout type="success" title={"Success"}>
+Then press **End Break**. The Lockbox closes, and your lock goes on.
 
-The break ends automatically when you re-lock the device or when the timer runs out—whichever happens first.
+### If the screen is dark when you come back
 
-</Callout>
+Press the right button (**Lock/Enter**) and wait until the screen shows the break again. Only then can you press **End Break**.
 
-## Penalties for overdue locks
+On battery, the Lockbox goes to sleep after 10 minutes without a button press, also during a break. It then needs a moment to start, sometimes a minute or two, and the time for the break runs on. So come back a little earlier, or leave the Lockbox on its charging cable during the break.
 
-If you fail to re-lock before the break timer expires:
+## When the time is up
 
-1. The device displays "**YOU ARE LATE!**" in red text along with how much time has passed
-2. Your Keyholder receives a "break_missed" notification
-3. Additional consequences depend on your account settings:
+<Callout type="warning" title={"The Lockbox closes by itself"}>
 
-<Tabs items={["Shame enabled", "Shame disabled"]}>
-
-<Tab value={"Shame enabled"}>
-
-- Your missed lock time is shared publicly
-  - The community can vote on your lock conditions
-
-</Tab>
-
-<Tab value={"Shame disabled"}>
-
-- Your Keyholder receives a notification about the missed lock
-  - Any consequences are at your Keyholder's discretion
-
-</Tab>
-
-</Tabs>
-
-<Callout type="warning" title={"Warning"}>
-
-The overdue timer continues counting indefinitely until you re-lock. Your Keyholder can see exactly how long you were late.
+When the time of the break is over, the Lockbox locks again, whether your key is back in it or not. Put the key back in good time. If the Lockbox is asleep at that moment, it locks as soon as somebody wakes it.
 
 </Callout>
+
+The screen shows **YOU ARE LATE!** for a moment. After that:
+
+- The history of your Lockbox shows a missed break, and your keyholder can see it.
+- If the lock has a time for a late return, that time is added to it.
+
+If your key is still outside, ask your keyholder to [open the Lockbox for another break](/lockbox/quick-start/keyholder-guide#open-the-lockbox-for-a-break). They can do that a minute after the last one. If you hold the key yourself, the next break is possible once the time between two breaks has passed. You can also end a test lock yourself in the dashboard.
+
+## Choose when breaks are possible
+
+Breaks are part of the settings of a lock. Turn on **Enable hygiene breaks** in your template and select the gear icon beside it. While a lock runs, your keyholder finds the same settings in **Modify session**.
+
+**When the lockee can take a break** has two choices:
+
+| Choice | When a break is possible |
+| --- | --- |
+| **Some time after the last break** | The wait (**Regularity**) starts when the last break ends. For the first break, it starts with the lock. |
+| **On fixed days of the week** | From the same time on each of the days that you choose, for example every Saturday from 7:00 AM. How late or how long the last break was makes no difference. |
+
+With fixed days:
+
+- **A break that isn't taken** stays possible until it is.
+- **An extra break** that your keyholder opens the Lockbox for doesn't move the days.
+- **The time zone** is a setting too. When the clocks change in spring or fall, the breaks stay at the same time of day.
+- **If the Lockbox is offline** when a break ends, it only learns the next day once it is online again.
+
+A lock that is linked to Chaster doesn't have this choice, because Chaster decides when a break is possible.
 
 ## Break restrictions
 
@@ -75,13 +80,21 @@ You may encounter these messages when trying to take a break:
 
 <Callout type="info" title={"Breaks Not Enabled"}>
 
-Your current lock session doesn't have breaks enabled. Your Keyholder configured this session without the break feature. Contact them if you need breaks.
+Your current lock session doesn't have breaks enabled, so you can't start one yourself. If you need one, ask your Keyholder. They can [open the Lockbox for a break](/lockbox/quick-start/keyholder-guide#open-the-lockbox-for-a-break) at any time.
 
 </Callout>
 
 <Callout type="info" title={"Too Soon for a Break"}>
 
-You've recently taken a break and must wait before taking another. The screen shows how long you need to wait. The waiting period (configured by your Keyholder) is measured from when your last break ended.
+You've recently taken a break and must wait before taking another. The screen shows how long you need to wait. The waiting period (configured by your Keyholder) is measured from when your last break ended. With breaks [on fixed days of the week](#choose-when-breaks-are-possible), it lasts until the next of these days. Your Keyholder can open the Lockbox for you before that.
+
+</Callout>
+
+<Callout type="info" title={"My weekly break gets later every time"}>
+
+That's because the wait starts at the end of your last break. With a break every 7 days, the next one is possible 7 days after you pressed **End Break**, so it's always a little later than the time before.
+
+To keep the same day and time, choose [**On fixed days of the week**](#choose-when-breaks-are-possible). Your Keyholder can do that while the lock runs, with **Modify session**. If you hold the key yourself, change it in your template before you start the next lock.
 
 </Callout>
 

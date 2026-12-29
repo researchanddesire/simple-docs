@@ -3,7 +3,7 @@ title: "E‑LOCK‑14: Dashboard Sign‑In Failed"
 description: "Error E‑LOCK‑14 means your Lockbox joined Wi‑Fi but could not finish signing in to the R+D dashboard after three attempts. Until it signs in, it can't receive commands from the dashboard."
 ---
 
-On screen: "The Lockbox could not finish signing in to the dashboard. Check your internet connection, then retry, or skip for now."
+On screen: "The Lockbox could not finish signing in to the dashboard."
 
 Before the Lockbox connects to the R+D messaging server, it signs in to the dashboard to get its connection details. This error means that sign‑in did not complete, so the Lockbox never tried the messaging server.
 
@@ -12,6 +12,7 @@ Before the Lockbox connects to the R+D messaging server, it signs in to the dash
 - Slow or unstable internet — The dashboard's answer did not arrive in time
 - Network filtering — Hotel, office, school and VPN networks can slow down or block the connection
 - Temporary dashboard problem — The dashboard could not complete the request
+- Erased memory — You erased the Lockbox while [flashing it](/lockbox/support/flashing), and the dashboard doesn't recognize it any more
 
 ## How to fix it
 
@@ -21,15 +22,21 @@ On a phone or laptop connected to the same Wi‑Fi network, open [dashboard.rese
 
 ### Step 2: Retry
 
-Press the right button to **Retry**. The left button (**Skip**) starts the connection check again from Wi‑Fi.
+Select **Retry**. The other button tries again too. It skips nothing, even if the screen calls it **Skip**.
 
 ### Step 3: Try a different network
 
-Connect the Lockbox to a phone hotspot. If it signs in there, your usual network is slowing down or blocking the connection. See [Connectivity Troubleshooting](/lockbox/support/connectivity-troubleshooting).
+[Get to the menu](/lockbox/quick-start/wifi-setup#no-menu) and connect the Lockbox to a phone hotspot. If it signs in there, your usual network is slowing down or blocking the connection. See [Connectivity Troubleshooting](/lockbox/support/connectivity-troubleshooting).
+
+### If you erased the Lockbox: link it again [#link-it-again]
+
+1. In the dashboard, open [Device settings](https://dashboard.researchanddesire.com/app/settings).
+2. Under **Paired devices**, select **Re-link** next to your Lockbox.
+3. Press **Retry** on the Lockbox within 10 minutes.
 
 <Callout type="info" title={"Info"}>
 
-After setup is complete, the Lockbox doesn't stop on this screen: it keeps working offline and retries the sign‑in in the background.
+The Lockbox stops at this screen only until somebody has pressed **Don't show again** on the page **Welcome to your new Lockbox!** After that, it keeps working offline and retries the sign‑in in the background.
 
 </Callout>
 
@@ -42,9 +49,11 @@ The Lockbox continues setup, and the dashboard shows the device online after a b
 </Callout>
 
 ## Related guides
+
 **[Connectivity Troubleshooting](/lockbox/support/connectivity-troubleshooting)**
 
 Steps for networks that block or slow down the Lockbox.
+
 **[E‑LOCK‑13: Too Many Requests](/lockbox/errors/e-lock-13)**
 
 The dashboard briefly refused sign‑in because of too many requests from your network.
@@ -53,8 +62,8 @@ The dashboard briefly refused sign‑in because of too many requests from your n
 
 <Callout type="info" title={"Info"}>
 
-If E‑LOCK‑14 continues on more than one network, contact support. Include your device serial number, the networks you tried, and a photo of the error on the Lockbox display.
+If E‑LOCK‑14 continues on more than one network, contact support. Include your account email or your order number, the networks you tried, and a photo of the error on the Lockbox display.
 
-- Email: <a href="mailto:support@researchanddesire.com">support@researchanddesire.com</a>
+- Email: [support@researchanddesire.com](mailto:support@researchanddesire.com)
 
 </Callout>

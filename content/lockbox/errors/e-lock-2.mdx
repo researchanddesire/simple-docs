@@ -3,9 +3,22 @@ title: "E-Lock 2: Could Not Unlock"
 description: "E-LOCK-2 means your Chastity Lockbox couldn't confirm that it unlocked. See what causes the error and how to fix it."
 ---
 
+## Is your Lockbox already open?
+
+Then the unlock worked, and you can take out your key. This is the most common case: the Lockbox checks its locking paddle about two seconds after it opens. If you take off the backplate at that moment, the magnets in the backplate pass the sensors, and the Lockbox thinks that the paddle is still closed.
+
+1. Look at the card of your Lockbox in the dashboard. If it still shows your lock, select **Unlock now** and confirm.
+2. Press the right button (**Retry**) on the Lockbox, not the left one (**Calibrate**). The Lockbox starts again and, if it has Wi-Fi, opens its paddle.
+
+If you pressed **Retry** first, do step 1 now. Then select **Settings → Restart Device** on the Lockbox.
+
+Next time, wait until the Lockbox shows its menu before you take off the backplate.
+
+If your Lockbox is still closed, read on.
+
 ## What's happening?
 
-Your Chastity Lockbox is attempting to unlock but cannot confirm that the lock has fully disengaged. This error can occur when you:
+Your Chastity Lockbox tried to open but can't confirm that its paddle has moved out of the way. This error can occur when you:
 
 - End a lock session
 - Complete a timed lock session
@@ -14,27 +27,33 @@ Your Chastity Lockbox is attempting to unlock but cannot confirm that the lock h
 
 ## Understanding the issue
 
-The device uses three sensors (called TMRs) to verify the locking paddle's position. When all three sensors detect the paddle in the unlocked position, the device confirms it's open and accessible. 
+The Lockbox has three sensors that see where the locking paddle is. This error appears when at least two of them still see it in the locked position after the motor has moved. Either the paddle didn't move far enough, or the sensors can't see it properly.
 
-This error means one or more sensors isn't detecting the unlocked position correctly. When it appears, the Lockbox keeps the paddle in the locked position, so your key stays secured until the unlock succeeds.
+The Lockbox then moves the paddle back to the locked position, so your key stays secured until the box really opens.
 
 ## How to fix this
 
-### Step 1: Check the locking paddle
+### Step 1: Connect the Lockbox to power
 
-  Inspect the locking paddle for any obstructions. Gently move the paddle back and forth to ensure it moves freely and isn't stuck.
+  Plug in the charging cable. With a low battery, the motor can be too weak to open the box.
 
-### Step 2: Reseat the lid
+### Step 2: Try to open it again
 
-  The device uses two sensors to detect lid placement. Remove the lid completely, then place it back on the device, ensuring it's properly seated and aligned.
+  Press the right button (**Retry**) and wait until the Lockbox has started again. What comes next depends on its screen:
 
-### Step 3: Verify power levels
+  - **Ready to unlock**: Choose **Unlock now**.
+  - **The normal menu, but the box is still closed**: Start a short lock on the Lockbox itself. Select **Lock**, set 30 seconds and confirm. When the time is up, the Lockbox opens by itself.
+  - **E-LOCK-20**, after an Emergency Unlock: The Lockbox has tried to open once more while it was starting. Check whether the box is open now. If it isn't, see what to do in an urgent case at the end of this page.
 
-  Ensure your device has sufficient battery power or is properly connected to a power source. Low power can affect the unlocking mechanism's performance.
+  The left button (**Calibrate**) rarely helps here. Use it only if our support team asks you to.
 
-### Step 4: Attempt to unlock again
+### Step 3: Check the paddle while the box is open
 
-  After completing the steps above, try unlocking the device once more.
+  Take your key out first. Then look for anything that blocks the locking paddle, and gently move it back and forth to make sure that it moves freely and isn't stuck.
+
+### Step 4: Test it without your key
+
+  Start a lock of 30 seconds and leave your key outside. If the Lockbox opens properly afterwards, you can use it again.
 
 ### Step 5: Contact support if the issue persists
 
@@ -49,7 +68,7 @@ This error means one or more sensors isn't detecting the unlocked position corre
 Your items remain safe inside the locked device. If you need your key urgently and the unlock still fails:
 
 - Try the [software emergency unlock](/lockbox/using/emergency-unlock) if it is enabled for your session.
-- If the software unlock is disabled, does not open the box, or the device has no power, follow [Emergency Unlock: Break the Backplate](/lockbox/support/emergency-backplate). This procedure is destructive and the backplate must be replaced afterwards.
+- If the software unlock is disabled or does not open the box, or the device doesn't react even with its USB cable plugged in, follow [Emergency Unlock: Break the Backplate](/lockbox/support/emergency-backplate). This procedure is destructive and the backplate must be replaced afterwards.
 - See [Safety & Emergency Access](/lockbox/safety) for both options, and contact [support@researchanddesire.com](mailto:support@researchanddesire.com) for a replacement backplate or help.
 
 ## Need more help?

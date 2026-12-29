@@ -6,19 +6,23 @@ description: "When your Chastity Lockbox encounters an issue, it displays an err
 ## Hardware errors
 
 These errors indicate physical issues with the lock mechanism or device components.
+
 **[E-LOCK-1: Could Not Lock](/lockbox/errors/e-lock-1)**
 
 The device failed to engage the locking mechanism. Usually caused by obstruction or alignment issues.
+
 **[E-LOCK-2: Could Not Unlock](/lockbox/errors/e-lock-2)**
 
-The device failed to disengage the locking mechanism. May require manual intervention.
+The Lockbox moved its paddle, but still sees it in the locked position. If the box is open already, the unlock worked. If it isn't, connect it to power and try again.
+
 **[E-LOCK-3: No Backplate Detected](/lockbox/errors/e-lock-3)**
 
-The device cannot detect the backplate connection. Check mounting and cable connections.
+The Lockbox doesn't see the backplate. Check that it is all the way on and that nothing is in between.
 
 ## Network errors
 
 These errors relate to Wi-Fi connectivity and network communication issues.
+
 **[E-LOCK-10: Could Not Connect to Wi-Fi](/lockbox/errors/e-lock-10)**
 
 The device failed to establish a Wi-Fi connection. Verify network credentials and signal strength.
@@ -27,7 +31,7 @@ The screen shows one of these titles: "E-LOCK-10: Network Unreachable", "E-LOCK-
 
 **[E-LOCK-11: Server Connection Failed](/lockbox/support/connectivity-troubleshooting#e-lock-11-or-e-lock-12-on-the-device-screen)**
 
-On screen: "Could not connect to the messaging server within 30 seconds. You can retry or skip for now."
+On screen: "Could not connect to the messaging server within 30 seconds."
 
 The Lockbox joined your Wi-Fi network but could not reach the R+D messaging server that keeps it in sync with the dashboard. Some work, school, hotel, and VPN networks block this connection. Follow the [Connectivity Troubleshooting](/lockbox/support/connectivity-troubleshooting#e-lock-11-or-e-lock-12-on-the-device-screen) steps.
 
@@ -39,13 +43,13 @@ The Lockbox is connected to Wi-Fi, but it could not reach the R+D dashboard over
 
 **[E-LOCK-13: Too Many Requests](/lockbox/errors/e-lock-13)**
 
-On screen: "The dashboard is receiving too many requests from your network. Wait a minute, then retry, or skip for now."
+On screen: "The dashboard is receiving too many requests from your network."
 
 The dashboard briefly refused the Lockbox's sign-in because too many requests came from your network. Wait a minute, then retry.
 
 **[E-LOCK-14: Dashboard Sign-In Failed](/lockbox/errors/e-lock-14)**
 
-On screen: "The Lockbox could not finish signing in to the dashboard. Check your internet connection, then retry, or skip for now."
+On screen: "The Lockbox could not finish signing in to the dashboard."
 
 The Lockbox reached the internet but could not finish signing in to the R+D dashboard, so it never tried the messaging server.
 
@@ -55,13 +59,14 @@ These errors appear only while you set up the Lockbox.
 
 **[E-LOCK-999: Secure ID Not Saved](/lockbox/errors/e-lock-999)**
 
-On screen: "The Lockbox could not store its secure ID. It still works and signs in as before. Press to continue, and contact support if this keeps appearing."
+On screen: "The Lockbox could not store its secure ID", followed by the note that it still works and signs in as before.
 
 The Lockbox received its secure ID from the dashboard but could not store it. It still works and signs in to the dashboard as before. Press **Continue** to finish setup.
 
 ## Emergency unlock
 
 These codes appear when emergency features are activated.
+
 **[E-LOCK-20: Emergency Unlock Used](/lockbox/errors/e-lock-20)**
 
 An emergency unlock was triggered. Review this guide to understand implications and next steps.
@@ -76,19 +81,19 @@ These messages appear when attempting to use the break feature. They are informa
 
 **What it means**: Your current lock session does not have breaks enabled. Your Keyholder has configured this session without the break feature.
 
-**What to do**: Contact your Keyholder if you need breaks enabled. They can modify session settings from the dashboard.
+**What to do**: Ask your Keyholder. They can [open the Lockbox for a break](/lockbox/quick-start/keyholder-guide#open-the-lockbox-for-a-break) right away, or turn on breaks for this lock from the dashboard.
 
 </Callout>
 
 <Callout type="info" title={"Too Soon for a Break"}>
 
-**What it means**: You've recently taken a break and must wait before taking another one. Your Keyholder configured a minimum interval between breaks.
+**What it means**: You've recently taken a break and must wait before taking another one. Your Keyholder configured how long you wait between breaks, or on which days of the week they are possible.
 
-**What to do**: The screen displays how long you must wait. Return to the lock menu and try again after the waiting period ends.
+**What to do**: The screen displays how long you must wait. Return to the lock menu and try again after the waiting period ends. If it can't wait, your Keyholder can open the Lockbox for you.
 
 <Callout type="info" title={"Info"}>
 
-The waiting period is calculated from when your last break ended, not when it started.
+The waiting period is calculated from when your last break ended, not when it started. With breaks [on fixed days of the week](/lockbox/device-states/take-a-break#choose-when-breaks-are-possible), it lasts until the next of these days.
 
 </Callout>
 
@@ -97,7 +102,7 @@ The waiting period is calculated from when your last break ended, not when it st
 
 <Callout type="warning" title={"Warning"}>
 
-If you encounter an error not listed here, or if troubleshooting steps don't resolve your issue, contact support with your device serial number and the exact error code displayed.
+If you encounter an error not listed here, or if troubleshooting steps don't resolve your issue, contact support. Include your account email or your order number, and the exact error code displayed.
 
 </Callout>
 

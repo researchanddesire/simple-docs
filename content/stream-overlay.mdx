@@ -64,7 +64,7 @@ Anyone with your link can see everything your overlay shows. The link cannot con
 
 </Tabs>
 
-To check that it works, select **Send test toast** in the dashboard. A toast shows on your overlay within 5 seconds. If nothing is happening on your device right now, the toast reads **Overlay connected**. The dashboard then shows when a browser source last loaded your link.
+To check that it works, select **Send test toast** in the dashboard. **Overlay connected** shows on your overlay within 5 seconds, even while nothing is happening on your device. If your overlay shows **Not locked**, **Not training** or **Not playing**, it works too, but the toast doesn't show over this notice. The dashboard also says when a browser source last loaded your link.
 
 The overlay has a transparent background around it, so it sits on top of your camera or game.
 
@@ -95,12 +95,15 @@ Settings save automatically and reach OBS within about 5 seconds, so you don't n
 | **Device photos** | Two photos of your own in PNG, JPG or WebP. Their location and other metadata are removed before upload. |
 | **What viewers see** | What the overlay shows for your device, and what it shows when nothing is happening: nothing, or a short "Not locked", "Not training" or "Not playing" notice |
 
+For 15 minutes after a session, the overlay shows how it went: how long you were locked, your final score, or how long you played.
+
 ### Lockbox
 
 - **Hidden time is respected.** If the session hides its time, the overlay shows **Hidden** for time left, never shows amounts, and makes **Locked for** the headline. See [Hiding Time](/lockbox/using/hiding-time).
-- **Keyholder actions** show as toasts when time is added or removed, and the Card lists the last two.
-- **Box status** shows "Box sealed" from the Lockbox's sensors, or "Box offline". It never shows the battery.
-- **Vote link** adds a QR code and short link so viewers can vote on a session with [Public Voting](/lockbox/using/public-voting) turned on.
+- **Keyholder actions** show as toasts when time is added or removed, somebody votes, or a break starts. The Card also lists the last two.
+- **Breaks** show as **On a break**, with the time until you're back. To keep a break off your stream, turn off **Breaks**, **Keyholder actions** and **Box status**. With only **Breaks** off, viewers still see "Break started" and "Box open".
+- **Box status** shows "Box sealed" or "Box open" from the Lockbox's sensors, or "Box offline". It never shows the battery.
+- **Vote link** adds a short link so viewers can vote on a session with [Public Voting](/lockbox/using/public-voting) turned on. The Card shows it with a QR code, in place of the last two actions. The Bar shows it only with **Device photo** off, and not on a vertical canvas.
 - Keyholders of your current session can make their own overlay. As the owner, you see them under **Other overlays of this Lockbox** and can turn any of them off. A keyholder's overlay shows nothing once they no longer hold the session.
 
 ### Deep Throat Trainer
@@ -121,14 +124,14 @@ Make a new link if yours was shown on stream, posted in a chat, sent to someone,
 
 A browser source that still has the old link shows **Overlay link revoked. Copy the new link from the R+D dashboard.**
 
-To stop using the overlay, select **Turn off…** instead. The link stops working and your overlay settings and uploaded photos are deleted. You can create a new link at any time.
+To stop using the overlay, select **Turn off…** instead. The link stops working and your overlay settings and uploaded photos are deleted. Delete the browser source in your streaming app as well, because it shows the same message until you do. You can create a new link at any time.
 
 ## Troubleshooting
 
 | Problem | What to check |
 | --- | --- |
 | Nothing shows in OBS | Select **Send test toast**. If the toast shows, the overlay works and is waiting for your device to be active. To show a notice instead of nothing, change **When there's no active session** under **What viewers see**. |
-| The test toast doesn't show | Check that the browser source's **URL** is the whole link from **Copy**, and that the source is visible in your scene. |
+| The test toast doesn't show | If your overlay shows **Not locked**, **Not training** or **Not playing**, it works: the toast doesn't show over this notice. Otherwise, check that the browser source's **URL** is the whole link from **Copy**, and that the source is visible in your scene. |
 | **Overlay link revoked** | The link was replaced or turned off. Copy the current link from the dashboard into the browser source. |
 | **Reconnecting…** | OBS hasn't reached R+D for a minute. Check your internet connection. The overlay keeps trying and catches up by itself. |
 | The text is blurry or stretched | Reset the source's transform, then set **Width** and **Height** to the size the dashboard shows. |
