@@ -22,7 +22,7 @@ The main menu appears when your device is unlocked and ready for use.
 | Option | Icon | Description |
 |--------|------|-------------|
 | Lock | Clock | Start a timed lock (you set the duration) |
-| Lock Forever | Padlock | Start an indefinite lock (keyholder controls release) |
+| Lock Forever | Padlock | Start a lock without an end |
 | Settings | Gear | Access device settings |
 | Sleep | Moon | Enter manual deep sleep mode |
 
@@ -32,7 +32,7 @@ Opens the timer configuration screen where you can set a duration from 30 second
 
 ### Lock Forever
 
-Displays a confirmation screen before engaging permalock mode. The device locks indefinitely until your keyholder unlocks it or you use emergency unlock. See [Permalock Mode](/lockbox/device-states/permalock).
+Displays a confirmation screen before engaging permalock mode. The device stays locked until you use Emergency Unlock, or until a new lock starts from the dashboard. A keyholder has no control over this lock. See [Permalock Mode](/lockbox/device-states/permalock#how-to-get-your-key-back).
 
 ### Settings
 
@@ -52,7 +52,7 @@ Access from Main Menu → Settings.
 | WiFi Settings | WiFi | Configure WiFi network connection |
 | Pairing | Link | Pair device with your dashboard account |
 | Update Device | Download | Check for and install firmware updates |
-| Enrol in Alpha | Beaker | Join the alpha update channel |
+| Enrol in Alpha | Beaker | Show the word "alpha" on the screen |
 | Restart Device | Refresh | Restart the device |
 
 ### WiFi Settings
@@ -61,7 +61,7 @@ Opens the WiFi configuration portal. A QR code appears on screen that you can sc
 
 ### Pairing
 
-Displays your 6-character pairing code and a QR code for quick dashboard pairing. Requires WiFi connection.
+Displays your 6-character pairing code and a QR code for quick dashboard pairing. If the Lockbox already belongs to an account, the page says so and shows no code. Requires WiFi connection.
 
 <Callout type="info" title={"Note"}>
 
@@ -71,17 +71,11 @@ If WiFi is not connected when you select Pairing, you'll be prompted to set up W
 
 ### Update Device
 
-Checks for available firmware updates. If an update is found, it downloads and installs automatically. Requires WiFi connection.
+Checks for available firmware updates. If an update is found, it downloads and installs automatically. That usually takes about a minute, and then the Lockbox restarts. Requires WiFi connection.
 
 ### Enrol in Alpha
 
-Joins the alpha update channel to receive early-access firmware before general release. The device restarts after enrolling.
-
-<Callout type="warning" title={"Warning"}>
-
-Alpha firmware is tested but may contain experimental features. You can unenroll by reflashing standard firmware.
-
-</Callout>
+Restarts the Lockbox and shows the word "alpha" on its screen. It doesn't change which versions your Lockbox gets. You choose that in the dashboard, see [Get New Versions Early](/lockbox/support/alpha-updates).
 
 ### Restart Device
 
@@ -98,6 +92,7 @@ When all options are enabled:
 | Option | Icon | Description |
 |--------|------|-------------|
 | Go Back | Arrow | Return to lock screen |
+| Vote Link | Link | Show the voting link of a Chaster lock as a QR code. Only there while the lock [has one](/lockbox/chaster/voting#choose-your-voting-link) |
 | Sleep | Moon | Enter manual deep sleep |
 | WiFi Settings | WiFi | Configure WiFi (for updates/sync) |
 | Take A Break | Coffee | Start a temporary break period |
@@ -117,7 +112,7 @@ The Emergency Unlock option is hidden. The only ways to unlock are:
 
 #### If Breaks are not enabled
 
-The Take A Break option is hidden. You cannot take breaks during this lock session.
+You cannot start a break yourself during this lock. The Take A Break option can still be in the menu. If you select it, the Lockbox says that breaks are not enabled.
 
 #### Minimal menu (no break, no emergency unlock)
 
@@ -165,7 +160,7 @@ Error screens display with a QR code linking to troubleshooting documentation:
 | E-LOCK-1 | Could Not Lock | Retry, Calibrate |
 | E-LOCK-2 | Could Not Unlock | Retry, Calibrate |
 | E-LOCK-3 | No Backplate Detected | Restart, Calibrate |
-| E-LOCK-10 | Could Not Connect | Return to menu |
+| E-LOCK-10 | Could Not Connect | Skip (opens the Wi-Fi setup), Retry |
 | E-LOCK-20 | Emergency Unlocked | WiFi Setup |
 
 See [Device Errors](/lockbox/errors) for detailed troubleshooting.
@@ -195,6 +190,7 @@ See [Device Errors](/lockbox/errors) for detailed troubleshooting.
 │            Lock Screen (timer display)               │
 │  └── Enter Button ──────► Lock Menu                 │
 │      ├── Go Back                                    │
+│      ├── Vote Link* ────► QR Code                   │
 │      ├── Sleep ─────────► Confirm ──► Deep Sleep    │
 │      ├── WiFi Settings ─► WiFi Portal               │
 │      ├── Take A Break* ─► Confirm ──► Break Timer   │
@@ -206,15 +202,19 @@ See [Device Errors](/lockbox/errors) for detailed troubleshooting.
 ```
 
 ## Related guides
+
 **[Button Controls](/lockbox/technical/button-controls)**
 
 Detailed button and encoder functions.
+
 **[Quick Start](/lockbox/quick-start)**
 
 Getting started with your Lockbox.
+
 **[Device States](/lockbox/device-states)**
 
 Understanding device operational modes.
+
 **[Device Errors](/lockbox/errors)**
 
 Troubleshooting error screens.

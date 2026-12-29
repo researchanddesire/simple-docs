@@ -1,26 +1,22 @@
 ---
 title: "Connectivity Troubleshooting"
-description: "If your Lockbox and the dashboard are showing different states — for example, the dashboard says \"Offline\" while your device shows a green connection indicator, or your lock session isn't behaving as expected — this guide covers the most common causes and fixes."
+description: "What to do when your Lockbox isn't connecting or syncing: the dashboard says \"Offline\" while the box shows a green dot, a lock doesn't arrive, or the box unlocks unexpectedly."
 ---
 
 ## Dashboard shows offline but device shows connected
 
-Your Lockbox shows a green dot when it has both WiFi and MQTT broker connectivity. The dashboard may take up to 60 seconds to reflect the device's actual status.
+Your Lockbox shows a green dot at its Wi-Fi symbol when it is connected to both your Wi-Fi and the dashboard. The green dot at the [lock symbol](/lockbox/using/symbols#lock-icon) only means that the backplate is on. The dashboard may take up to 60 seconds to reflect the device's actual status.
 
 **Try these steps in order:**
 
 1. **Wait up to 60 seconds** — The dashboard polls for device status periodically and may lag behind the actual connection state.
-2. **Hard reboot with resync** — Force the device to re-establish its connection and pull the latest lock state from the server.
-**[Hard Reboot Procedure](/lockbox/technical/button-controls#hard-reboot-with-resync)**
-
-Press and hold the Enter/Lock button for 10 seconds to force a full resync.
-
-3. **Check for alpha firmware** — If you're enrolled in the alpha program, alpha firmware can occasionally cause sync issues. Consider [returning to stable firmware](/lockbox/support/alpha-updates#leaving-the-alpha-program) using the web flasher.
-4. **Remove and re-pair** — As a last resort, remove the device from your account (Settings → Devices), then re-pair it using the pairing code on your Lockbox.
+2. **Restart the Lockbox from its menu** — It connects again and gets the latest lock state from the server. See [Restart with resync](/lockbox/technical/button-controls#hard-reboot-with-resync).
+3. **Go back to the tested version** — If you chose **Beta** or **Alpha** for your Lockbox in the dashboard, choose **Production** again. See [Go back to the tested version](/lockbox/support/alpha-updates#leaving-the-alpha-program).
+4. **Remove and re-pair** — As a last resort, open [Device settings](https://dashboard.researchanddesire.com/app/settings) in the dashboard, select **Unpair** next to your Lockbox, then [pair it again](/lockbox/quick-start/pairing) with the code on its screen.
 
 <Callout type="info" title={"Note"}>
 
-If your lock session is stuck in a "pending" state along with this issue, ask your keyholder to abandon the session from the dashboard so you can start fresh after resolving the connectivity problem.
+Does the dashboard show a new lock that never appears on the box? As long as its card says **Waiting for device…** or **Awaiting acceptance…**, you can take the lock back yourself: select the arrow next to the button on the card, then **Abandon session**. Start it again once the box is online.
 
 </Callout>
 
@@ -37,7 +33,7 @@ If your Lockbox unlocks unexpectedly or lock commands from the dashboard aren't 
 
 **How to fix:**
 
-Perform a [hard reboot with resync](/lockbox/technical/button-controls#hard-reboot-with-resync) by pressing and holding the **Enter/Lock** button for 10 seconds. This forces the device to restart, reconnect to WiFi, and pull the latest lock state from the server.
+[Restart the Lockbox from its menu](/lockbox/technical/button-controls#hard-reboot-with-resync). It then reconnects to WiFi and gets the latest lock state from the server.
 
 <Callout type="info" title={"Note"}>
 
@@ -49,14 +45,15 @@ If the issue persists after resyncing, contact [support@researchanddesire.com](m
 
 ## Alpha firmware sync issues
 
-Alpha firmware receives early-access features that may occasionally introduce sync regressions. If you're experiencing connectivity or sync problems while enrolled in the alpha program:
+Alpha firmware receives early-access features that may occasionally introduce sync regressions. If you're experiencing connectivity or sync problems since you chose **Beta** or **Alpha** in the dashboard:
 
-1. **Hard reboot with resync** — Press and hold the **Enter/Lock** button for 10 seconds to [force a resync](/lockbox/technical/button-controls#hard-reboot-with-resync)
+1. **Restart the Lockbox from its menu** — This [forces a resync](/lockbox/technical/button-controls#hard-reboot-with-resync)
 2. **Abandon and restart the lock** — If your keyholder can access the dashboard, have them abandon the stuck session so you can start a new one
-3. **Reflash to stable firmware** — If issues persist, use the web flasher to [return to stable firmware](/lockbox/support/alpha-updates#leaving-the-alpha-program). After flashing, you may need to remove the device from your account (Settings → Devices) and re-pair it
-**[Alpha Updates](/lockbox/support/alpha-updates)**
+3. **Go back to the tested version** — Choose **Production** again in the dashboard, see [Go back to the tested version](/lockbox/support/alpha-updates#leaving-the-alpha-program)
 
-How to enroll in or leave the alpha program.
+**[Get New Versions Early](/lockbox/support/alpha-updates)**
+
+Choose how early your Lockbox gets new versions, or go back to the tested one.
 
 **[Firmware Flashing](/lockbox/support/flashing)**
 
@@ -68,14 +65,14 @@ Step-by-step firmware flashing instructions.
 
 Both codes mean your Lockbox joined your Wi-Fi network but could not reach the R+D servers:
 
-- **E-LOCK-11: Server Connection Failed** — "Could not connect to the messaging server within 30 seconds. You can retry or skip for now." The Lockbox could not connect to the messaging server that keeps it in sync with the dashboard.
+- **E-LOCK-11: Server Connection Failed** — "Could not connect to the messaging server within 30 seconds." The Lockbox could not connect to the messaging server that keeps it in sync with the dashboard.
 - **E-LOCK-12: Server Unreachable** — "Wi-Fi is connected, but the dashboard health check failed. Check your internet connection or try again later." The Lockbox could not reach the dashboard.
 
 **Try these steps in order:**
 
 1. **Select Retry** on the device. Brief router or server interruptions often clear on a second attempt.
 2. **Check your internet connection** — Make sure another device on the same Wi-Fi network can load websites. Restart your router if it cannot.
-3. **Test with a phone hotspot** — Some work, school, hotel, and VPN networks block the secure connection the Lockbox uses (for E-LOCK-11, MQTT over TLS on port 8883). [Connect the Lockbox to a hotspot](/lockbox/quick-start/wifi-setup). If it connects, your usual network is blocking the Lockbox; ask the network administrator to allow outbound port 8883, or use a different network.
+3. **Test with a phone hotspot** — Some work, school, hotel, and VPN networks block the secure connection the Lockbox uses (for E-LOCK-11, MQTT over TLS on port 8883). [Get to the menu](/lockbox/quick-start/wifi-setup#no-menu) and connect the Lockbox to a hotspot. If it connects, your usual network is blocking the Lockbox; ask the network administrator to allow outbound port 8883, or use a different network.
 4. **Try again later** — If the R+D servers are temporarily unavailable, the error clears once they are reachable again.
 
 For Wi-Fi errors such as "E-LOCK-10: Wi-Fi Login Failed", see [E-LOCK-10: Could Not Connect to Wi-Fi](/lockbox/errors/e-lock-10).
@@ -86,7 +83,7 @@ For Wi-Fi errors such as "E-LOCK-10: Wi-Fi Login Failed", see [E-LOCK-10: Could 
 
 Contact [support@researchanddesire.com](mailto:support@researchanddesire.com) if:
 
-- A hard reboot does not resolve the sync issue
+- A restart does not resolve the sync issue
 - Your lock session is stuck and your keyholder cannot abandon it
 - You removed your keyholder during an active session and your lock is stuck (support can abandon the lock on your behalf)
 - The dashboard consistently shows incorrect lock state after multiple resync attempts

@@ -93,11 +93,12 @@ In deep sleep, your device cannot receive keyholder commands until it wakes up. 
 Deep sleep only activates when **all** of these conditions are true:
 - Device has been inactive for 10 minutes
 - Device is **not** connected to USB power
-- Device is not in certain protected states (calibration, WiFi setup)
+- No lock timer is about to end
 
 ### Wake from deep sleep
 
-- Press the Enter or Back button
+- Press the right button (**Lock/Enter**). On a few Lockboxes, it's the left button (**Back**) instead
+- Plug in the USB cable
 - Automatic timer wake if a lock timer is nearing completion
 
 <Callout type="info" title={"Info"}>
@@ -119,7 +120,7 @@ This ensures your device remains reachable for dashboard commands while charging
 
 ## Timer-based wake
 
-For timed locks, your device calculates an optimal wake time so it wakes from deep sleep before your lock timer expires, ensuring you don't miss the unlock.
+For timed locks, your device calculates an optimal wake time so it wakes from deep sleep before your lock timer expires, ensuring you don't miss the unlock. It doesn't do this [for the end of a break](/lockbox/device-states/take-a-break#if-the-screen-is-dark-when-you-come-back).
 
 ## Power consumption
 
@@ -127,7 +128,7 @@ Your device uses progressively less power as it moves into deeper sleep statesâ€
 
 <Callout type="idea" title={"Tip"}>
 
-For maximum battery life during extended locks, keep the device off the charger when not needed. It will automatically enter deep sleep and wake for important events.
+For maximum battery life during extended locks, keep the device off the charger when not needed. It will automatically enter deep sleep and wake for important events. Charge it before the battery runs empty: [after that](/lockbox/device-states/restarting#after-a-hard-reset-or-an-empty-battery), a timer that you set on the device itself never ends.
 
 </Callout>
 
@@ -141,12 +142,15 @@ Every user interaction resets the idle timer. Tracked interactions include:
 - Sensor state changes (while actively monitoring)
 
 ## Related guides
+
 **[Sleep Mode](/lockbox/device-states/sleep-mode)**
 
 User-friendly guide to automatic and manual sleep modes.
+
 **[Button Controls](/lockbox/technical/button-controls)**
 
 How button presses wake the device and their functions.
+
 **[Offline Mode](/lockbox/technical/offline-mode)**
 
 What happens when deep sleep disconnects WiFi.
