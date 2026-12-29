@@ -13,13 +13,7 @@ Endurance Mode is ideal for building stamina and control. If you're just getting
 
 - Your trainer is paired with your dashboard account. See <a href="/dtt/quick-start/pairing/pairing-guide">Pairing your Trainer</a>.
 - Your trainer is connected to Wi‑Fi so results upload automatically. See <a href="/dtt/quick-start/pairing/wifi-setup">Connect to Wi‑Fi</a>.
-- You've selected a toy and completed calibration (if required for your firmware stream).
-
-<Callout type="warning" title={"Warning"}>
-
-Calibration is moving to the cloud in the current beta. If you're on the beta firmware and don't see local calibration controls, check the status and guidance in <a href="/dtt/software-2.0-preview">Software 2.0.0 Beta Preview</a>.
-
-</Callout>
+- You've [set your default toy](/dtt/quick-start/using-toys).
 
 ## How Endurance Mode works
 
@@ -40,9 +34,9 @@ During training, the LED strip provides real-time feedback on your position:
 
 | LED Color | Meaning |
 |-----------|---------|
-| **Green** | You're in the target zone — hold this position |
-| **Yellow** | You're ahead of the target (too shallow) |
-| **Red** | You're behind the target or out of position |
+| **Green** | You're deep enough — hold this position |
+| **Red** | Go deeper |
+| **Blue** | Go down to the zone |
 
 <Callout type="info" title={"Note"}>
 
@@ -56,13 +50,15 @@ Keep the LED green to maximize your time in zone and achieve the best score.
 
 From the dashboard, open a training template configured for Endurance Mode. You can also browse community templates under <a href="/dtt/quick-start/templates">Shareable Templates</a>.
 
-### Step 2: Set targets (depth, duration)
+### Step 2: Set the time
 
-Pick a comfortable depth target and duration. Start with shorter holds (10–30 seconds) and increase as your stamina improves.
+Fill in **Duration (s)**. Start with shorter holds (10–30 seconds) and increase as your stamina improves.
+
+There is no field for the depth, because the Trainer measures yours with each toy. While you hold, the green zone gets a little smaller, so that you have to stay deeper. How much smaller is set by **Depth increase**, for the whole template. With **Off**, it keeps its size.
 
 ### Step 3: Prepare and calibrate
 
-Attach your toy securely. If calibration is available, run it now so the trainer accurately measures your position.
+Attach your toy securely. The first time you use a toy, the trainer measures the tip and your depth. See [Calibration](/dtt/technical/calibration).
 
 ### Step 4: Start training and hold position
 
@@ -84,7 +80,7 @@ Your score is based on how much time you spent in the target zone versus total a
 
 - Scoring formula: `Time in Zone ÷ Active Time`
 - Breaking position pauses the countdown and reduces your overall score.
-- Visit <a href="https://dashboard.researchanddesire.com/leaderboards/points">Points</a> for examples and how other modes compare.
+- Every two seconds bring one point at a full grade: a minute with a grade of 80% brings 24 points. A longer toy [brings more](/dtt/quick-start/checking-results#leaderboards-and-points).
 
 <Callout type="info" title={"Note"}>
 
@@ -102,7 +98,7 @@ Short breaks are counted as time outside the zone. Aim for longer, uninterrupted
 
 <Callout type="warning" title={"Warning"}>
 
-Stop immediately if you feel pain, dizziness, nausea, or shortness of breath. Resume only when comfortable, and decrease depth or duration targets for the next attempt.
+Stop immediately if you feel pain, dizziness, nausea, or shortness of breath. Resume only when comfortable, and make the next attempt shorter.
 
 </Callout>
 
@@ -112,7 +108,7 @@ Stop immediately if you feel pain, dizziness, nausea, or shortness of breath. Re
 
 - Lower the target by 5–10 seconds and build back up gradually.
 - Focus on relaxation and steady nasal breathing before starting.
-- Try a shallower depth target first.
+- If the depth is the problem, [measure it again](/dtt/technical/calibration#how-to-reset-calibration-for-a-toy), and stop where it's comfortable.
 
 </Callout>
 
@@ -130,16 +126,16 @@ Small movements near the zone boundary cause color changes. Try to settle into a
 
 <Callout type="info" title={"Results aren't appearing on the dashboard"}>
 
-- Confirm the trainer is connected to Wi‑Fi. See <a href="/dtt/quick-start/pairing/wifi-setup">Connect to Wi‑Fi</a>.
-- Power‑cycle the trainer, then run a short test session.
-- Check <a href="/dtt/quick-start/checking-results">Checking Your Results</a> for where to find uploads.
+See [My session isn't in the dashboard](/dtt/quick-start/checking-results#troubleshooting).
 
 </Callout>
 
 ## Related guides
+
 **[Repetition Mode](/dtt/training-modes/repetition)**
 
 Build rhythm and consistency with paced movements.
-**[Points and leaderboards](https://dashboard.researchanddesire.com/leaderboards/points)**
 
-Understand how points are calculated and climb the ranks.
+**[Points and leaderboards](/dtt/quick-start/checking-results#leaderboards-and-points)**
+
+How points are counted, and how the weekly leaderboard works.

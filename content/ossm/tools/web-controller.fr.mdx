@@ -1,10 +1,34 @@
 ---
-title: "OSSM BLE Contrôleur"
-description: "Contrôlez un OSSM à partir du bureau Chrome ou Edge via les anciens canaux Web Bluetooth."
+title: "OSSM Web Controller"
+description: "Contrôlez votre OSSM depuis Chrome ou Edge par Bluetooth, sans télécommande."
 ---
 
 import { OssmBleController } from "@repo/device-tools/ossm-ble-controller";
 
-Contrôlez un OSSM directement à partir d'un navigateur de bureau compatible sur les anciens canaux OSSM Web Bluetooth.
+Contrôlez votre OSSM depuis votre navigateur, par Bluetooth. Cela fonctionne avec Chrome et Edge, sur un ordinateur ou un téléphone Android, mais pas avec Safari ou Firefox, ni sur un iPhone ou un iPad. Vous n'avez pas besoin de compte.
+
+1. Branchez l'OSSM sur son alimentation et laissez-le terminer sa prise d'origine.
+2. Sélectionnez **Connect**, puis choisissez votre OSSM dans la liste du navigateur. [Et s'il n'y est pas ?](#not-in-the-list)
+3. Sélectionnez **Simple Penetration** ou **Stroke Engine**, puis augmentez **Speed** lentement.
+
+<Callout type="warn" title="Sachez comment l'arrêter">
+
+**STOP**, au-dessus des réglages, arrête l'OSSM, même pendant sa prise d'origine. Si vous fermez cette page ou si la connexion est perdue, un OSSM à jour ralentit et s'arrête de lui-même, mais une prise d'origine déjà commencée va jusqu'au bout. Avec un [micrologiciel antérieur à la version 1.0.80](/ossm#firmware-version), il peut redémarrer en plein mouvement et refaire sa prise d'origine. Restez donc à distance jusqu'à ce qu'il soit immobile, et [installez le micrologiciel actuel](/ossm/tools/web-flasher). En cas d'urgence, débranchez l'alimentation.
+
+</Callout>
 
 <OssmBleController />
+
+## Si votre OSSM n'est pas dans la liste [#not-in-the-list]
+
+Votre OSSM n'accepte qu'une connexion Bluetooth à la fois. Tant qu'une télécommande sans fil, une autre application ou un autre onglet du navigateur y est connecté, rien d'autre ne peut le trouver.
+
+1. Éteignez la télécommande sans fil, puis fermez les autres applications et les autres onglets qui utilisent l'OSSM.
+2. Vérifiez que l'OSSM est alimenté et attendez qu'il ait terminé sa prise d'origine.
+3. Rapprochez votre ordinateur ou votre téléphone de l'OSSM.
+4. Sur un téléphone Android, la liste peut vous demander une autorisation, ou d'activer la localisation. Acceptez les deux.
+5. Il n'y est toujours pas ? Débranchez l'OSSM pendant dix secondes, rebranchez-le et laissez-le terminer sa prise d'origine. Sélectionnez ensuite **Connect** encore une fois.
+
+Si cela ne suffit pas, [installez le micrologiciel actuel avec un câble USB](/ossm/tools/web-flasher). Les très anciennes versions n'ont pas de Bluetooth.
+
+La télécommande filaire peut rester connectée, car elle a son propre câble. Son menu montre si l'OSSM est libre : avec de petits points à côté du symbole Bluetooth, il peut être trouvé. Sans ces points, quelque chose y est déjà connecté.

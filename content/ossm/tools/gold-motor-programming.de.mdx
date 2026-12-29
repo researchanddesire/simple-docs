@@ -1,22 +1,57 @@
 ---
-title: „Gold Motor-Programmiertool“
-description: „Programmieren Sie einen Goldmotor OSSM mit Web Serial und Modbus RTU.“
+title: "Programmiertool für den Gold Motor"
+description: "Schließen Sie vier Jumperkabel an und programmieren Sie den Gold Motor Ihres OSSM."
 ---
 
 import { GoldMotorControl } from "@repo/device-tools/gold-motor-control";
 
-Konfigurieren oder stellen Sie die OSSM-Standardeinstellungen auf einem Gold Motor (57AIM-Serie) direkt über einen unterstützten Desktop-Browser wieder her.
+Mit diesem Tool stellen Sie die OSSM-Standardeinstellungen auf einem Gold Motor (57AIM-Serie) wieder her. Es ändert die Einstellungen des Motors, nicht die Firmware.
 
-<Callout type="info" title="Dies ist ein Motorprogrammierer, kein Firmware-Flasher">
+## Was Sie brauchen
 
-Dieses Tool liest und schreibt Motorkonfigurationsregister über Modbus RTU. Es lädt keine Firmware herunter und verwendet daher nicht den Firmware-Manifest-Pfad Supabase.
+Einen Gold Motor, den [USB-RS485-Adapter von CERRXIAN (B09JMT9D59)](https://www.amazon.com/dp/B09JMT9D59), vier Arduino-Jumperkabel mit Buchse, einen Seitenschneider und eine Abisolierzange, einen kleinen Schraubendreher, das 24-V-Netzteil des Motors und einen Desktop-Computer mit Chrome oder Edge.
+
+## Die Kabel anschließen
+
+<Callout type="warn" title="Schalten Sie vorher alles aus">
+
+Ziehen Sie das USB-Kabel ab und trennen Sie die Stromversorgung des Motors. Lassen Sie alle anderen Signalkabel des Motors abgezogen.
 
 </Callout>
 
-<Callout type="warn" title="Trennen Sie zuerst das OSSM-Signalkabel">
+1. Schneiden Sie von jedem Jumperkabel ein Ende ab und isolieren Sie es ab. Klemmen Sie die abisolierten Enden in die beschrifteten Schraubklemmen des Adapters.
+2. Stecken Sie die Buchsen direkt auf die Stifte am Anschluss des Motors, wie im Bild gezeigt. **Verwenden Sie keinen 10-poligen Stecker.**
 
-Entfernen Sie vor dem Programmieren den vierpoligen Signalstecker der Referenzplatine OSSM. Versorgen Sie den Motor mit 20–36 V Gleichstrom und schließen Sie ihn über einen RS485-USB-Adapter an. Verwenden Sie Chrome oder Edge auf einem Desktop-Computer.
+![Vier Jumperkabel mit Buchse verbinden den Adapter mit dem Motor: 5V mit Pin 10, GND mit Pin 6, A+ mit Pin 2 und B− mit Pin 3. Beim Blick auf den Anschluss des Motors, mit der Verriegelung oben, liegen die Pins 6 bis 10 in der oberen Reihe und die Pins 1 bis 5 in der unteren.](./img/gold-motor-female-jumper-wiring.svg)
 
-</Callout>
+| Klemme am Adapter | Pin am Motor | Signal des Motors |
+| --- | --- | --- |
+| 5V | 10 | 485_5V |
+| GND | 6 | COM |
+| A+ | 2 | 485A |
+| B− | 3 | 485B |
+
+Schließen Sie an die anderen Pins nichts an. Prüfen Sie die vier Verbindungen, bevor Sie den Strom einschalten.
+
+**Der Motor hat seine eigene Stromversorgung:** Schließen Sie das 24-V-Netzteil an die Stromanschlüsse des Motors an. Legen Sie niemals 24 V an den Adapter oder an diese Pins.
+
+## Den Motor programmieren
+
+1. Achten Sie darauf, dass sich die Motorwelle frei drehen kann. Stecken Sie den Adapter in den Computer und schalten Sie die Stromversorgung des Motors ein.
+2. Klicken Sie unten im Tool auf **Connect to Motor** und wählen Sie den Adapter in der Liste des Browsers. Dort heißt er **USB Serial** oder hat **CH340** im Namen. [Was tun, wenn er dort nicht steht?](#not-in-the-list) Klicken Sie auf **Read Registers** und prüfen Sie, ob Zahlen erscheinen und kein Fehler gemeldet wird.
+3. Klicken Sie auf **Reset fields to OSSM Standard**. Lassen Sie die **Advanced Settings** geschlossen und klicken Sie dann einmal auf **Write Settings**. Warten Sie, bis die Einstellungen dreimal geschrieben und wieder ausgelesen sind.
+4. Prüfen Sie die Standardwerte: **0x0B = 800**, **0x18 = 600**, **0x05 = 3000**, **0x07 = 3000** und **0x09 = 1**.
+5. Klicken Sie auf **Disconnect**, ziehen Sie das USB-Kabel ab und schalten Sie die Stromversorgung des Motors aus. Schließen Sie beides wieder an, klicken Sie auf **Connect to Motor** und dann auf **Read Registers**, um zu prüfen, ob der Motor die Einstellungen behalten hat. Trennen Sie das USB-Kabel und die Stromversorgung des Motors, bevor Sie die Jumperkabel abziehen.
 
 <GoldMotorControl />
+
+## Wenn der Adapter nicht in der Liste steht [#not-in-the-list]
+
+Die Liste des Browsers zeigt alle Anschlüsse Ihres Computers. Mit einem falschen zeigt **Read Registers** keine Zahlen. Der Adapter von CERRXIAN heißt **USB Serial** oder hat **CH340** im Namen, und er erscheint, wenn Sie ihn einstecken. **COM1** oder ein Name mit **Bluetooth** ist nie der Adapter.
+
+1. Stecken Sie den Adapter direkt in den Computer, nicht in einen USB-Hub.
+2. **Windows:** Installieren Sie den [Treiber vom Hersteller des Chips im Adapter](https://www.wch-ic.com/downloads/CH341SER_EXE.html). Ziehen Sie den Adapter danach ab und stecken Sie ihn wieder ein.
+3. **Mac:** macOS bringt den Treiber schon mit. Haben Sie früher selbst einen installiert, entfernen Sie ihn, denn die beiden können sich stören.
+4. **Linux:** Vielleicht darf Ihr Benutzer keine seriellen Anschlüsse verwenden. Nehmen Sie ihn in die Gruppe `dialout` auf, melden Sie sich ab und wieder an.
+
+Mit Handys und Tablets lässt sich der Adapter nicht verwenden.

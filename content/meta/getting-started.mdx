@@ -1,64 +1,36 @@
 ---
 title: "Getting Started"
-description: "This guide is for contributors who want to help with documentation and do not want to spend time learning the tooling first."
+description: "Correct a page of these guides in your browser. You need a free GitHub account, and nothing else."
 ---
 
-## What you need
+Every page of these guides is a text file on [GitHub](https://github.com/researchanddesire/simple-docs). You can change it in your browser. We read every change before it goes live.
 
-- A copy of this repository on your computer
-- Node.js LTS
-- Any text editor you like
+## Correct a page
 
-VS Code is a good choice if you want a simple editor with a file list and Markdown support.
+1. Open the page, and point at its title or at the heading above the part that you want to change. A small pencil appears next to it. On a phone, the pencil is always there.
+2. Select the pencil. GitHub opens the text at that line. Sign in if it asks you to.
+3. If GitHub says that you need to fork the repository first, do that. It makes a copy in your own account.
+4. Change the text.
+5. Select **Commit changes...**, say in a few words what you changed, and select **Propose changes**.
+6. Select **Create pull request**. GitHub then asks what you changed and how you checked it. Select **Create pull request** once more.
 
-## Install Node.js if needed
+## What happens then
 
-If Node.js is not already installed on your machine:
+A short check makes sure that the page has a title and that its pictures exist. Then we read your change. If we have a question, we ask it there. Once we accept the change, it is live within a few minutes.
 
-- macOS: install it from [nodejs.org](https://nodejs.org/) or with Homebrew using `brew install node`
-- Windows: install it from [nodejs.org](https://nodejs.org/)
-- Linux: install it with your package manager or from [nodejs.org](https://nodejs.org/)
+## How the text is written
 
-You can verify the install with:
+| You want | Write |
+| --- | --- |
+| The name of a button or a menu | `**Settings**` |
+| A link to another page | `[Wi-Fi setup](/lockbox/quick-start/wifi-setup)` |
+| A heading | `## Before you start` |
+| A step in a list | `1. Open the menu.` |
 
-```bash
-node --version
-npm --version
-```
+Lines such as `<Callout ...>` and `</Callout>` draw a box around the text between them. Leave these lines as they are, and change only the text.
 
-## Start the preview
+The [Writing Guide](/meta/writing-guide) has more advice. If you want to add a page or change several at once, see [Contributing](/meta/contributing).
 
-Use the script that matches your operating system:
+## You don't want to change it yourself?
 
-- macOS: `./start-docs.command`
-- Windows: `.\start-docs.bat`
-- Linux: `./start-docs.sh`
-
-On macOS and Windows, you can double-click the script if that feels easier.
-The first run will install the docs tools for you.
-
-When the preview is ready, open [http://localhost:8000](http://localhost:8000).
-
-## Make a change
-
-1. Open the `docs/` folder.
-2. Pick a Markdown file.
-3. Change the wording, add steps, or fix an error.
-4. Save your changes and review the result in the browser.
-
-## Add a new page
-
-1. Copy `templates/page-template.md`.
-2. Save the copy inside `docs/`.
-3. Add the page to `docs/meta.json` so it appears in the sidebar.
-4. Refresh the preview and make sure the new page opens correctly.
-
-## Check your work
-
-Use the script for your operating system:
-
-- macOS: `./check-docs.command`
-- Windows: `.\check-docs.bat`
-- Linux: `./check-docs.sh`
-
-If the check passes, your docs are ready to share.
+[Tell us on GitHub](https://github.com/researchanddesire/simple-docs/issues/new/choose), or write to [support@researchanddesire.com](mailto:support@researchanddesire.com). Send us the address of the page, and tell us what is wrong.
