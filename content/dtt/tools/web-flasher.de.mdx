@@ -1,32 +1,36 @@
 ---
-title: „DTT Web Flasher“
-description: „Installieren oder stellen Sie stabile Deep Throat Trainer-Firmware über USB mit einem unterstützten Desktop-Browser wieder her.“
+title: "DTT Web Flasher"
+description: "Installieren Sie stabile Firmware für den Deep Throat Trainer über USB, oder stellen Sie einen Trainer wieder her."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Verwenden Sie dieses Tool, um die Deep Throat Trainer-Firmware direkt von einem Desktop-Browser über USB zu installieren oder wiederherzustellen. Beenden Sie die körperliche Sitzung und nehmen Sie das Spielzeug aus dem Gebrauch, bevor Sie den Trainer anschließen.
+Mit diesem Tool installieren Sie die Firmware des Deep Throat Trainers neu, im Browser eines Computers und mit einem USB-Kabel. Beenden Sie vorher Ihre Session und nehmen Sie das Spielzeug ab.
 
 <Callout type="info" title="Verwenden Sie Chrome oder Edge auf einem Desktop-Computer">
 
-Verbinden Sie den Trainer mit einem datenfähigen USB-Kabel. Web Serial ist in Safari, Firefox oder mobilen Browsern nicht verfügbar. Trainer, die vor dem 1. Juli 2025 gekauft wurden, unterstützen das Flashen von USB nicht.
+Verbinden Sie den Trainer mit einem datenfähigen USB-Kabel. Web Serial ist in Safari, Firefox oder mobilen Browsern nicht verfügbar. Trainer, die vor dem 1. Juli 2025 gekauft wurden, lassen sich nicht über USB flashen. Sie bekommen jedes Update über WLAN.
 
 </Callout>
 
-## Vor dem Blinken
+## Vor dem Flashen
 
 - Verwenden Sie Chrome oder Edge auf einem Desktop-Computer.
-- Verwenden Sie ein nachweislich datenfähiges USB-C-Kabel. Ein reines Ladekabel kann nicht blinken.
-- Wählen Sie **Produktion (stabil)**, es sei denn, der Support gibt Ihnen einen genauen Entwicklungszweig und Commit.
-- Lassen Sie alle Optionen **Gerät löschen** deaktiviert. Der aktuelle Dashboard-Flasher erzwingt absichtlich die Installation von DTT, um die Kopplung auf dem Gerät, Wi-Fi, Kalibrierung und gespeicherte Einstellungen beizubehalten.
+- Verwenden Sie ein nachweislich datenfähiges USB-C-Kabel. Mit einem reinen Ladekabel geht es nicht.
+- Lassen Sie **Production (Stable)** ausgewählt, sofern der Support Sie nicht um eine andere Auswahl bittet.
+- Der Trainer behält Kopplung, WLAN, Kalibrierung und Einstellungen. Es wird nichts gelöscht.
 - Lassen Sie den Computer bis zum Abschluss eingeschaltet und das Kabel angeschlossen.
 
 ## Überprüfen und wiederherstellen
 
-Trennen Sie nach einer erfolgreichen Installation die Verbindung zu USB, starten Sie den Trainer neu und lassen Sie den Preflight beenden. Bestätigen Sie vor einer physischen Sitzung die Kopplung, Wi-Fi, das Spielzeug, die Kalibrierung und die aktive Vorlage.
+Ziehen Sie nach der Installation das USB-Kabel ab, schalten Sie den Trainer aus und wieder ein und warten Sie, bis „Getting ready...“ verschwunden ist. Prüfen Sie vor einer Session auf dem Bildschirm, ob das richtige Spielzeug und die richtige Vorlage geladen sind.
 
-Wenn der Browser das serielle Gerät nicht finden kann, versuchen Sie es mit einem anderen Datenkabel oder einem anderen USB-Anschluss. Wenn die Installation wiederholt fehlschlägt oder der Trainer nicht mehr startet, halten Sie an und senden Sie eine E-Mail an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) mit dem Kaufdatum der Hardware, dem Browser, dem Betriebssystem, dem ausgewählten Kanal und der Nachricht des Installationsprogramms.
+Wenn „Failed to initialize“ erscheint, haben Sie wahrscheinlich einen anderen Anschluss gewählt, nicht den Trainer. Sein Anschluss hat meistens **CP2102** oder **CP210x** im Namen. **COM1** oder ein Name mit **Bluetooth** ist nie der Trainer. Wählen Sie **Back** und schließen Sie das Fenster mit dem **X** in der Ecke. Wählen Sie dann noch einmal **Connect & Flash** und den richtigen Anschluss. Die BOOT-Taste, von der die Meldung spricht, brauchen Sie nicht.
 
-Nach der Auswahl des USB-Geräts misst der Flasher dessen Flash-Speicher und wählt automatisch die freigegebene Firmware für **4 MB (V1)** oder **16 MB (V2)** im gewählten Kanal. Wenn die Kapazität nicht erkannt wird oder kein passendes Installationspaket verfügbar ist, stoppt der Vorgang, bevor Firmware geschrieben wird.
+Wenn in der Liste des Browsers kein neuer Anschluss erscheint, versuchen Sie es mit einem anderen Datenkabel oder einem anderen USB-Anschluss. Hilft das nicht, schließen Sie die Liste, ohne einen Anschluss auszuwählen. Die Seite sagt Ihnen dann auf Englisch, was Sie noch prüfen können, mit Links zu den USB-Treibern, die manche Computer brauchen.
+
+Wenn der Trainer nach der Installation nicht startet, installieren Sie die Firmware noch einmal. Startet er auch dann nicht oder schlägt die Installation wiederholt fehl, hören Sie auf und schreiben Sie an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) mit dem Kaufdatum der Hardware, dem Browser, dem Betriebssystem, dem ausgewählten Kanal und der Nachricht des Installationsprogramms.
+
+Es gibt zwei Ausführungen des Trainers, V1 und V2. Das Tool erkennt, welche angeschlossen ist, und wählt die passende Firmware selbst. Gelingt das nicht, bricht es ab, bevor es etwas am Trainer ändert.
 
 <DeviceFlasher device="dtt" />

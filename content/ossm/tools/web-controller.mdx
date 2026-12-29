@@ -1,10 +1,34 @@
 ---
-title: "OSSM BLE Controller"
-description: "Control an OSSM from desktop Chrome or Edge over the legacy Web Bluetooth channels."
+title: "OSSM Web Controller"
+description: "Control your OSSM from Chrome or Edge over Bluetooth, without a remote."
 ---
 
 import { OssmBleController } from "@repo/device-tools/ossm-ble-controller";
 
-Control an OSSM directly from a compatible desktop browser over the legacy OSSM Web Bluetooth channels.
+Control your OSSM from your browser, over Bluetooth. This works in Chrome and Edge, on a computer or an Android phone. It does not work in Safari or Firefox, or on an iPhone or iPad. You don't need an account.
+
+1. Connect your OSSM to power and let it home.
+2. Select **Connect** and choose your OSSM in the browser's list. [What if it isn't there?](#not-in-the-list)
+3. Select **Simple Penetration** or **Stroke Engine**, then raise **Speed** slowly.
+
+<Callout type="warn" title="Know how to stop it">
+
+**STOP**, above the controls, stops the OSSM, also while it homes. If you close this page or lose the connection, an up-to-date OSSM slows down and stops by itself, but a homing that has begun goes on to its end. With [firmware older than 1.0.80](/ossm#firmware-version), it can restart in the middle and home again. So keep clear until it stands still, and [install the current firmware](/ossm/tools/web-flasher). In an emergency, unplug the power supply.
+
+</Callout>
 
 <OssmBleController />
+
+## If your OSSM isn't in the list [#not-in-the-list]
+
+Your OSSM takes only one Bluetooth connection at a time. While a Wireless Remote, another app or another browser tab is connected to it, nothing else can find it.
+
+1. Turn the Wireless Remote off, and close other apps and browser tabs that use the OSSM.
+2. Check that the OSSM has power, and wait until it has homed.
+3. Move your computer or phone closer to the OSSM.
+4. On an Android phone, the list may ask you for a permission, or to switch **Location** on. Allow both.
+5. Still not there? Unplug the OSSM for ten seconds, plug it in again and let it home. Then select **Connect** once more.
+
+If that doesn't help, [install the current firmware with a USB cable](/ossm/tools/web-flasher). Very old versions have no Bluetooth.
+
+The Wired Remote can stay connected, because it has its own cable. Its menu shows whether the OSSM is free: with small dots beside the Bluetooth symbol, it can be found. Without the dots, something is connected to it already.
