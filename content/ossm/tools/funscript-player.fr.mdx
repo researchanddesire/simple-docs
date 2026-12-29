@@ -9,13 +9,15 @@ Lisez une vidéo ou un MP3 local et un Funscript en synchronisation par Web Blue
 
 1. Branchez l'OSSM sur son alimentation. Attendez qu'il ait terminé sa prise d'origine et que son écran affiche le menu.
 2. Choisissez votre vidéo ou votre MP3, puis le Funscript qui va avec.
-3. Sélectionnez **Connect to OSSM**, puis choisissez votre OSSM dans la liste du navigateur ([il n'y est pas ?](/ossm/tools/web-controller#not-in-the-list)). L'écran de l'OSSM affiche alors **Streaming (beta)** à la place du menu.
+3. Sélectionnez **Connect to OSSM**, puis choisissez votre OSSM dans la liste du navigateur ([il n'y est pas ?](/ossm/tools/web-controller#not-in-the-list)). L'écran de l'OSSM affiche alors **Streaming (beta)** à la place du menu. À partir de là, la ligne au-dessus de **STOP** vous dit en anglais ce qu'il faut faire ensuite.
 4. Augmentez un peu **Max Speed**. Le réglage part de 0, et à 0 l'OSSM ne bouge pas.
 5. Lancez la vidéo.
 
 <Callout type="warn" title="Outil expérimental">
 
-Utilisez Chrome ou Edge sur un ordinateur avec Bluetooth. Commencez avec une **Max Speed** basse et ne laissez jamais l'OSSM sans surveillance. Pour l'arrêter, mettez la vidéo en pause, ou maintenez enfoncé le bouton droit de la télécommande filaire. En cas d'urgence, débranchez l'alimentation.
+Utilisez Chrome ou Edge sur un ordinateur avec Bluetooth. Commencez avec une **Max Speed** basse et ne laissez jamais l'OSSM sans surveillance.
+
+**STOP**, en bas du lecteur, arrête l'OSSM et met la vidéo en pause, même pendant la prise d'origine. Vous l'arrêtez aussi en maintenant enfoncé le bouton droit de la télécommande filaire. En cas d'urgence, débranchez l'alimentation. En plein écran, vous ne voyez que la vidéo : mettez-la en pause, ou quittez le plein écran pour retrouver **STOP**.
 
 La vidéo recommence quand elle se termine, et l'OSSM continue avec elle. Même pendant une pause de la vidéo, l'OSSM bouge si vous changez **Max Stroke Length** ou **Max Depth**.
 
@@ -25,8 +27,9 @@ La vidéo recommence quand elle se termine, et l'OSSM continue avec elle. Même 
 
 ## Si l'OSSM ne bouge pas
 
-- **Max Speed** est à 0. Le réglage revient à 0 à chaque connexion.
-- L'écran de l'OSSM affiche son menu au lieu de **Streaming (beta)**. Cela arrive si vous vous connectez pendant sa prise d'origine, ou après l'avoir arrêté avec le bouton droit. Sélectionnez **Disconnect**, puis de nouveau **Connect to OSSM**. Si l'OSSM fait alors une prise d'origine, attendez qu'elle soit terminée et recommencez une fois.
+- **Max Speed** est à 0. Le réglage revient à 0 à chaque connexion et après **STOP**.
+- Le lecteur affiche « Your OSSM is waiting ». L'OSSM attend dans son menu après sa prise d'origine, et après chaque arrêt. Sélectionnez **Go on**. S'il fait alors une prise d'origine, attendez qu'elle soit terminée et sélectionnez de nouveau **Go on**.
+- Le lecteur affiche « Turn the speed knob down ». Tournez le bouton gauche de la télécommande filaire jusqu'au minimum.
 - « Failed to parse funscript » s'affiche au-dessus du lecteur. Ce fichier ne contient aucun mouvement. Choisissez celui dont le nom se termine par `.funscript`.
 
 ## À quoi servent les réglages

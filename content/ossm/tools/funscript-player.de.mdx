@@ -9,13 +9,15 @@ Spielen Sie ein lokales Video oder eine MP3 und ein Funscript synchron über Web
 
 1. Schließen Sie den OSSM an den Strom an. Warten Sie, bis er seine Referenzfahrt beendet hat und sein Bildschirm das Menü zeigt.
 2. Wählen Sie Ihr Video oder Ihre MP3 und das Funscript dazu.
-3. Wählen Sie **Connect to OSSM** und dann Ihren OSSM in der Liste des Browsers ([er steht nicht da?](/ossm/tools/web-controller#not-in-the-list)). Auf dem Bildschirm des OSSM steht danach **Streaming (beta)** statt des Menüs.
+3. Wählen Sie **Connect to OSSM** und dann Ihren OSSM in der Liste des Browsers ([er steht nicht da?](/ossm/tools/web-controller#not-in-the-list)). Auf dem Bildschirm des OSSM steht danach **Streaming (beta)** statt des Menüs. Die Zeile über **STOP** sagt Ihnen von nun an auf Englisch, was als Nächstes kommt.
 4. Erhöhen Sie **Max Speed** ein wenig. Der Regler beginnt bei 0, und bei 0 bewegt sich der OSSM nicht.
 5. Starten Sie das Video.
 
 <Callout type="warn" title="Experimentelles Werkzeug">
 
-Verwenden Sie Chrome oder Edge auf einem Computer mit Bluetooth. Beginnen Sie mit einer niedrigen **Max Speed** und lassen Sie den OSSM niemals unbeaufsichtigt. Um ihn anzuhalten, pausieren Sie das Video, oder halten Sie den rechten Knopf der kabelgebundenen Fernbedienung gedrückt. Ziehen Sie im Notfall das Netzteil ab.
+Verwenden Sie Chrome oder Edge auf einem Computer mit Bluetooth. Beginnen Sie mit einer niedrigen **Max Speed** und lassen Sie den OSSM niemals unbeaufsichtigt.
+
+**STOP** am unteren Rand des Players hält den OSSM an und pausiert das Video, auch während der OSSM seine Referenzfahrt macht. Auch der rechte Knopf der kabelgebundenen Fernbedienung hält ihn an, wenn Sie ihn gedrückt halten. Ziehen Sie im Notfall das Netzteil ab. Im Vollbild sehen Sie nur das Video: Pausieren Sie es dort, oder verlassen Sie das Vollbild, um **STOP** zu erreichen.
 
 Am Ende beginnt das Video von vorn, und der OSSM bewegt sich weiter. Auch während das Video pausiert, bewegt sich der OSSM, wenn Sie **Max Stroke Length** oder **Max Depth** ändern.
 
@@ -25,8 +27,9 @@ Am Ende beginnt das Video von vorn, und der OSSM bewegt sich weiter. Auch währe
 
 ## Wenn sich der OSSM nicht bewegt
 
-- **Max Speed** steht auf 0. Bei jeder neuen Verbindung beginnt der Regler wieder bei 0.
-- Auf dem Bildschirm des OSSM steht das Menü statt **Streaming (beta)**. Das passiert, wenn der OSSM beim Verbinden noch seine Referenzfahrt macht oder wenn Sie ihn vorher mit dem rechten Knopf angehalten haben. Wählen Sie **Disconnect** und dann wieder **Connect to OSSM**. Macht der OSSM jetzt eine Referenzfahrt, warten Sie, bis sie zu Ende ist, und wiederholen Sie das einmal.
+- **Max Speed** steht auf 0. Bei jeder neuen Verbindung und nach **STOP** beginnt der Regler wieder bei 0.
+- Im Player steht „Your OSSM is waiting“. Der OSSM wartet in seinem Menü, wenn er seine Referenzfahrt beendet hat und wenn Sie ihn angehalten haben. Wählen Sie **Go on**. Macht er jetzt eine Referenzfahrt, warten Sie, bis sie zu Ende ist, und wählen Sie noch einmal **Go on**.
+- Im Player steht „Turn the speed knob down“. Drehen Sie den linken Knopf der kabelgebundenen Fernbedienung ganz herunter.
 - Über dem Player steht „Failed to parse funscript“. In dieser Datei stehen keine Bewegungen. Wählen Sie die Datei, deren Name auf `.funscript` endet.
 
 ## Was die Einstellungen tun
