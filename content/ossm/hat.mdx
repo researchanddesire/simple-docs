@@ -85,7 +85,8 @@ When the OSSM has found the Hat, every remote offers **Warm Up Mode**. The Wired
 | --- | --- | --- |
 | The Hat won't go onto the pins | It's shifted over by one pin, or your board can't take a Hat | Lift it off and line up every pin with a socket. Never force it. V2.4 boards don't take a Hat. |
 | The OSSM doesn't seem to use the Hat | The motor was off or unplugged at startup, or the OSSM has old firmware | Unplug the OSSM, check the cable, connect the motor, then power up again. If that doesn't help, [install the current firmware](/ossm/tools/web-flasher). |
-| The OSSM stops in the middle of a session | The motor's reports dropped out, often from a loose cable | Unplug the OSSM. Reseat the Hat and both cable ends, then restart. |
+| The OSSM stops in the middle of a session, or the screen says "OSSM HAT feedback lost", "OSSM HAT feedback unavailable" or "Waiting for fresh OSSM HAT telemetry" | The motor's reports dropped out, often from a loose cable | Unplug the OSSM. Reseat the Hat and both cable ends, then restart. "RS485" in a message means this cable. |
+| The screen says "Motor is pressing on something and could not be freed" | The motor still pushes against something, for example since the last session | Unplug the power supply and free the rail. Then plug the power supply in again. |
 | The problem keeps coming back | A faulty cable, Hat, or motor port | Contact support with your firmware version and what happened. |
 
 ## Safety and getting help
