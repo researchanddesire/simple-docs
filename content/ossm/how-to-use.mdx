@@ -180,7 +180,7 @@ Below is a list of the patterns that come with the device and a description of w
 
 ## Connecting Your Device to WiFi
 
-Connecting your OSSM to WiFi enables it to receive firmware updates as they are released. This ensures your device is always up to date! The WiFi is built into the OSSM itself, so it doesn't matter which remote you have.
+Connecting your OSSM to WiFi enables it to receive firmware updates as they are released. This ensures your device is always up to date! It also lets the dashboard [keep a record of your sessions](#looking-back-at-your-sessions). The WiFi is built into the OSSM itself, so it doesn't matter which remote you have.
 
 <Callout type="warning" title={"The OSSM is compatible only with a 2.4GHz network."} />
 
@@ -213,9 +213,11 @@ If you select **Pairing** or **Update** while the OSSM is not connected to WiFi,
 If you are pairing your OSSM with your R+D Dashboard account using Chrome or Edge, the Dashboard can send your WiFi details to the OSSM over Bluetooth:
 
 1. Connect your OSSM to power and let it home. Don't start a mode yet: while one is open, the OSSM takes no new network
-2. In the R+D Dashboard, select "Pair an OSSM", then open the "Auto (Bluetooth)" tab
+2. In the R+D Dashboard, open [Device settings](https://dashboard.researchanddesire.com/app/settings), select "Pair an OSSM", then open the "Auto (Bluetooth)" tab
 3. Select "Scan for OSSM" and choose your OSSM in the browser's device list
 4. Choose your WiFi network or enter it manually, then select "Pair & Send WiFi"
+
+If no list opens when you select "Scan for OSSM", your browser can't use Bluetooth. Turn Bluetooth on in the settings of your computer or phone. Brave and Opera keep it off for all websites, so use Chrome or Edge instead.
 
 If your OSSM does not appear in the Bluetooth device list, see [what helps](/ossm/tools/web-controller#not-in-the-list), or use Option #1.
 
@@ -228,6 +230,27 @@ The Wireless Remote's own "WiFi Settings" menu and its "RADR Setup" network conn
 If you select **Pairing** or **Update OSSM** from the Wireless Remote's OSSM menu while the OSSM is not on WiFi, the remote shows **WiFi Required**. Connect the OSSM with Option #1 or #2, then try again.
 
 If that page offers a **Share Wi-Fi** button and the remote itself is on WiFi, you can press the button instead and wait about 30 seconds. Remotes with older firmware have it. With current firmware, the remote does not pass its WiFi password on to your OSSM.
+
+</Callout>
+
+## Pairing Your OSSM with Your Account [#pair-with-your-account]
+
+You don't need an account to play. With one, the [R+D Dashboard](https://dashboard.researchanddesire.com) can [keep a record of your sessions](#looking-back-at-your-sessions).
+
+If you connected your OSSM to WiFi with [Option #2](#wifi-setup-option-2-rd-dashboard), it is in your account already. If not, pair it with the code on your remote:
+
+1. Connect your OSSM to WiFi with [Option #1](#wifi-setup-option-1-wired-remote)
+2. On the Wired Remote, turn the right knob to **Pairing** and press it. On the Wireless Remote, select **Pairing** in the **OSSM** tab of the main menu. The screen shows a code of six letters and numbers, and a QR code
+3. Scan the QR code with your phone's camera. The dashboard opens, asks you to sign in if you haven't yet, and shows the OSSM you scanned. Select **Pair OSSM**
+4. Leave the code on the screen of the remote. Within about ten seconds, it tells you that your OSSM is paired
+
+You can also type the code. Open [Device settings](https://dashboard.researchanddesire.com/app/settings) in the dashboard and select **Pair an OSSM**, or **Review OSSM tutorial** if you already have one. Then open the **Enter Code** tab, type the code and select **Pair device**.
+
+<Callout type="info" title={"If pairing doesn't work"}>
+
+- **The dashboard doesn't accept the code.** A code works for a few minutes only. Leave the page on the remote, select **Pairing** again, and use the new code.
+- **The remote shows no code and says that the OSSM is paired.** It belongs to an account already. Look for it under **Paired devices** in your [Device settings](https://dashboard.researchanddesire.com/app/settings). If it isn't there, it belongs to another account, and the owner has to unpair it first.
+- **The remote says "Pairing Failed".** The line below says why. If the OSSM could not reach the server or the dashboard, check that your WiFi has internet. If it is low on memory ("Not enough memory"), unplug it and plug it in again, keep clear until it has homed, then try once more.
 
 </Callout>
 
@@ -285,4 +308,19 @@ Unplugging always stops the OSSM. A remote may not: while the OSSM homes, the Wi
 </Callout>
 
 <Callout type="success" title={"You have completed the OSSM Pre-play Safety Checklist!"} />
+
+## Looking Back at Your Sessions
+
+The [R+D Dashboard](https://dashboard.researchanddesire.com) can keep a record of your sessions. For that, your OSSM has to be [paired with your account](#pair-with-your-account) and on WiFi while you play.
+
+1. Open your OSSM in the dashboard. The page shows your last session and your totals
+2. Select **Activity History** to see all your sessions, and how long each of them was
+3. Select **View data** beside a session to see its chart
+
+<Callout type="info" title={"Is a session missing?"}>
+
+- Only play in [**Stroke Engine**](#stroke-engine-patterns--sensation) is recorded, whichever remote you use. With an [OSSM Hat](/ossm/hat), **Warm Up Mode** counts as well. **Simple Penetration** and **Streaming** are not recorded.
+- What you play without WiFi is not added later.
+
+</Callout>
 
