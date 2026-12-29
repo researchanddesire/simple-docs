@@ -5,12 +5,41 @@ description: "Speel een lokale video of mp3 en een Funscript synchroon af via We
 
 import { OssmFunscriptPlayer } from "@repo/device-tools/ossm-funscript-player";
 
-Speel een lokale video of mp3 en een Funscript synchroon af via Web Bluetooth. De bestanden blijven in uw browser en worden niet geüpload.
+Speel een lokale video of mp3 en een Funscript synchroon af via Web Bluetooth. Een Funscript is een bestand met de bewegingen voor één bepaalde video. De bestanden blijven in uw browser en worden niet geüpload.
+
+1. Sluit de OSSM aan op de stroom. Wacht tot hij klaar is met homen en zijn scherm het menu toont.
+2. Kies uw video of mp3 en het Funscript dat erbij hoort.
+3. Kies **Connect to OSSM** en daarna uw OSSM in de lijst van de browser. Op het scherm van de OSSM staat dan **Streaming (beta)** in plaats van het menu.
+4. Verhoog **Max Speed** een beetje. De regelaar begint bij 0, en bij 0 beweegt de OSSM niet.
+5. Start de video.
 
 <Callout type="warn" title="Experimenteel hulpmiddel">
 
 Gebruik Chrome of Edge op een computer met Bluetooth. Begin met een lage **Max Speed** en laat de OSSM nooit onbeheerd achter. Om hem te stoppen, pauzeert u de video of houdt u de rechterknop van de bedrade afstandsbediening ingedrukt. Trek in een noodgeval de voeding los.
 
+Aan het einde begint de video opnieuw, en de OSSM beweegt verder. Ook terwijl de video op pauze staat, beweegt de OSSM als u **Max Stroke Length** of **Max Depth** verandert.
+
 </Callout>
 
 <OssmFunscriptPlayer />
+
+## Als de OSSM niet beweegt
+
+- **Max Speed** staat op 0. Bij elke nieuwe verbinding begint de regelaar weer op 0.
+- Op het scherm van de OSSM staat het menu in plaats van **Streaming (beta)**. Dat gebeurt als u verbinding maakt terwijl de OSSM nog aan het homen is, of nadat u hem met de rechterknop hebt gestopt. Kies **Disconnect** en daarna opnieuw **Connect to OSSM**. Gaat de OSSM nu homen, wacht dan tot hij klaar is en herhaal dit één keer.
+- Boven de speler staat "Failed to parse funscript". In dat bestand staan geen bewegingen. Kies het bestand waarvan de naam op `.funscript` eindigt.
+
+## Wat de instellingen doen
+
+**Playback Settings** verschijnt zodra u verbonden bent. **Reverse** en **Simplified** staan onder de video. Als u ze verandert, gaat die op pauze.
+
+| Instelling | Wat ze doet |
+| --- | --- |
+| **Max Speed** | De hoogste snelheid die de OSSM mag halen. Een lage maakt snelle slagen korter |
+| **Max Stroke Length** | Hoe lang de langste slag is. Bij 100 gaat hij van helemaal buiten tot **Max Depth** |
+| **Max Depth** | Hoe ver de OSSM hoogstens naar binnen gaat |
+| **Max Acceleration** | Hoe abrupt de OSSM van richting mag veranderen. Lager is zachter en maakt snelle slagen ook korter |
+| **Device Buffer** | Hoe ver vooruit de slagen worden verstuurd. Meer helpt als de OSSM ongelijkmatig beweegt. Met minder staat hij na een pauze sneller stil |
+| **Time Offset** | Verhoog die als de OSSM later is dan de video. Verlaag die als hij eerder is |
+| **Reverse** | In wordt uit, en uit wordt in |
+| **Simplified** | **ON** verstuurt alleen de twee uiteinden van elke slag. **OFF** volgt elk punt van het Funscript |

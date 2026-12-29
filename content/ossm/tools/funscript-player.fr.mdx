@@ -5,12 +5,41 @@ description: "Lisez une vidéo ou un MP3 local et un Funscript en synchronisatio
 
 import { OssmFunscriptPlayer } from "@repo/device-tools/ossm-funscript-player";
 
-Lisez une vidéo ou un MP3 local et un Funscript en synchronisation par Web Bluetooth. Les fichiers restent dans votre navigateur et ne sont envoyés nulle part.
+Lisez une vidéo ou un MP3 local et un Funscript en synchronisation par Web Bluetooth. Un Funscript est un fichier qui contient les mouvements d'une vidéo précise. Les fichiers restent dans votre navigateur et ne sont envoyés nulle part.
+
+1. Branchez l'OSSM sur son alimentation. Attendez qu'il ait terminé sa prise d'origine et que son écran affiche le menu.
+2. Choisissez votre vidéo ou votre MP3, puis le Funscript qui va avec.
+3. Sélectionnez **Connect to OSSM**, puis choisissez votre OSSM dans la liste du navigateur. L'écran de l'OSSM affiche alors **Streaming (beta)** à la place du menu.
+4. Augmentez un peu **Max Speed**. Le réglage part de 0, et à 0 l'OSSM ne bouge pas.
+5. Lancez la vidéo.
 
 <Callout type="warn" title="Outil expérimental">
 
 Utilisez Chrome ou Edge sur un ordinateur avec Bluetooth. Commencez avec une **Max Speed** basse et ne laissez jamais l'OSSM sans surveillance. Pour l'arrêter, mettez la vidéo en pause, ou maintenez enfoncé le bouton droit de la télécommande filaire. En cas d'urgence, débranchez l'alimentation.
 
+La vidéo recommence quand elle se termine, et l'OSSM continue avec elle. Même pendant une pause de la vidéo, l'OSSM bouge si vous changez **Max Stroke Length** ou **Max Depth**.
+
 </Callout>
 
 <OssmFunscriptPlayer />
+
+## Si l'OSSM ne bouge pas
+
+- **Max Speed** est à 0. Le réglage revient à 0 à chaque connexion.
+- L'écran de l'OSSM affiche son menu au lieu de **Streaming (beta)**. Cela arrive si vous vous connectez pendant sa prise d'origine, ou après l'avoir arrêté avec le bouton droit. Sélectionnez **Disconnect**, puis de nouveau **Connect to OSSM**. Si l'OSSM fait alors une prise d'origine, attendez qu'elle soit terminée et recommencez une fois.
+- « Failed to parse funscript » s'affiche au-dessus du lecteur. Ce fichier ne contient aucun mouvement. Choisissez celui dont le nom se termine par `.funscript`.
+
+## À quoi servent les réglages
+
+**Playback Settings** apparaît une fois la connexion établie. **Reverse** et **Simplified** se trouvent sous la vidéo. Quand vous les changez, elle se met en pause.
+
+| Réglage | Ce qu'il fait |
+| --- | --- |
+| **Max Speed** | La vitesse maximale que l'OSSM peut atteindre. Si elle est basse, les mouvements rapides deviennent plus courts |
+| **Max Stroke Length** | La longueur du mouvement le plus long. À 100, il va de la position la plus reculée jusqu'à **Max Depth** |
+| **Max Depth** | Jusqu'où l'OSSM entre au maximum |
+| **Max Acceleration** | À quel point l'OSSM peut changer brusquement de sens. Moins, c'est plus doux, et les mouvements rapides deviennent aussi plus courts |
+| **Device Buffer** | Avec combien d'avance les mouvements sont envoyés. Plus d'avance aide si l'OSSM bouge par à-coups. Avec moins d'avance, il s'arrête plus vite après une pause |
+| **Time Offset** | Augmentez-le si l'OSSM est en retard sur la vidéo, réduisez-le s'il est en avance |
+| **Reverse** | Dedans devient dehors, et dehors devient dedans |
+| **Simplified** | **ON** n'envoie que les deux extrémités de chaque mouvement. **OFF** suit chaque point du Funscript |
