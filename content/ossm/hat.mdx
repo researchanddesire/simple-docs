@@ -1,0 +1,107 @@
+---
+title: "OSSM Hat"
+description: "The OSSM Hat is a small add-on board that reads how hard the OSSM's motor works. With it, you can limit the force and use Warm Up Mode."
+---
+
+## What is the OSSM Hat?
+
+The OSSM Hat is a small add-on board that reads how hard the OSSM's motor works, so that you can limit its force. The Hat connects directly to the pins of the OSSM controller board.
+
+![Illustration of the OSSM Hat from above: a green board with the R+D logo, a green 4-way screw terminal in its top-right corner with a four-wire RS485 cable, and four rows of solder joints in front of it](../img/ossm-hat-top.png)
+
+![Illustration of the underside of the OSSM Hat: four rows of sockets beside the screw terminal, the 3-pin row first](../img/ossm-hat-underside.png)
+
+*This is an illustration and is not exact.*
+
+## Compatibility - OSSM reference board
+
+The OSSM Hat is compatible with the following OSSM reference board versions:
+
+- V2.0
+- V2.1
+- V2.2
+- V2.3
+
+## Compatibility - motor
+
+The OSSM Hat is compatible with a 57AIM30 servo motor.
+
+![Illustration: four wires run from the OSSM Hat's screw terminal, one from each wire entry, to the RS485 connector on an upright black 57AIM30 servo motor with a silver shaft](../img/ossm-hat-to-motor.png)
+
+*This is an illustration and is not exact.*
+
+## Compatibility - firmware
+
+The OSSM Hat needs the firmware by Research + Desire, version 1.0.80 or newer. [Look up your version](/ossm#firmware-version) before you fit the Hat. If yours is older, or if your OSSM runs other firmware, [install the current firmware](/ossm/tools/web-flasher) first.
+
+## Installing the Hat
+
+For instructions on installing the OSSM Hat and routing its cable, see this build guide (coming soon).
+
+<Callout type="warning" title={"The OSSM Hat should be seated and its cable connected to the motor's white terminal before the device receives power."} />
+
+## Set a force limit
+
+With a Hat, you can limit how hard the OSSM pushes. **There is no limit until you set one.** Only **Warm Up Mode**, a gentle start into Stroke Engine, begins with a limit: 30%.
+
+| Remote | Where you set the limit |
+| --- | --- |
+| Wired Remote | Select **Warm Up Mode** in the menu, and turn the right knob. Press the knob to go on to Stroke, Depth, and Sensation. In the other modes, this remote can't set a limit. |
+| Wireless Remote | Select **Warm Up Mode** or any other mode. Press a bumper until the **Force** tab is open, and turn the right knob. |
+| Web Controller | Select **Warm Up Mode** or any other mode, and move the **Force Limit** slider. |
+
+- At 100% there is no limit. The lower the value, the less the OSSM pushes.
+- When something holds the OSSM back harder than the limit allows, that stroke ends there, and the OSSM goes on with the next one. The speed stays as you set it.
+- Each time you select a mode, the limit begins again: at 30% in Warm Up Mode, and at no limit in the other modes.
+
+<Callout type="warning" title={"The force limit is not an emergency stop"}>
+
+The OSSM can pass the limit for a moment, above all at high speed. While it homes, there is no limit at all. In an emergency, unplug the power supply.
+
+</Callout>
+
+## What the Hat does during use
+
+The Hat connects the OSSM to the motor's own data port. Through it, the OSSM sets how hard the motor may push, and reads the motor's reports:
+
+| What the Hat reads | What the Hat tells the OSSM |
+| --- | --- |
+| Position | Exactly where the motor is |
+| Current | How hard the motor is working |
+| Speed | How fast the motor is turning |
+| Voltage | How much power is reaching the motor |
+| Temperature | How warm the motor is |
+| Alarm | Whether the motor is reporting a fault |
+
+If those reports go missing or fail, the OSSM stops motion. Without a Hat, the OSSM can't limit its force.
+
+## Troubleshooting
+
+Start by checking the cable and whether the motor was powered at startup. Unplug the OSSM before touching anything inside.
+
+When the OSSM has found the Hat, every remote offers **Warm Up Mode**. The Wired Remote also shows a small top hat beside the WiFi symbol.
+
+| Problem | Likely cause | What to do |
+| --- | --- | --- |
+| The Hat won't go onto the pins | It's shifted over by one pin, or your board can't take a Hat | Lift it off and line up every pin with a socket. Never force it. V2.4 boards don't take a Hat. |
+| The OSSM doesn't seem to use the Hat | The motor was off or unplugged at startup, or the OSSM has old firmware | Unplug the OSSM, check the cable, connect the motor, then power up again. If that doesn't help, [install the current firmware](/ossm/tools/web-flasher). |
+| The OSSM stops in the middle of a session, or the screen says "OSSM HAT feedback lost", "OSSM HAT feedback unavailable" or "Waiting for fresh OSSM HAT telemetry" | The motor's reports dropped out, often from a loose cable | Unplug the OSSM. Reseat the Hat and both cable ends, then restart. "RS485" in a message means this cable. |
+| The screen says "Motor is pressing on something and could not be freed" | The motor still pushes against something, for example since the last session | Unplug the power supply and free the rail. Then plug the power supply in again. |
+| The problem keeps coming back | A faulty cable, Hat, or motor port | Contact support with your firmware version and what happened. |
+
+## Safety and getting help
+
+The Hat adds a safety backstop, but it doesn't replace your usual safety habits:
+
+- Unplug the OSSM before fitting, removing or adjusting the Hat or its cable
+- Route the OSSM Hat cable so that it is clear of any moving parts
+- Keep liquids away from the machine
+- Always be able to stop the machine or move away from it, whether or not a Hat is fitted
+
+---
+
+Questions or problems: [support@researchanddesire.com](mailto:support@researchanddesire.com)
+
+General documentation: [docs.researchanddesire.com/ossm](https://docs.researchanddesire.com/ossm)
+
+Build guides: [ohai.researchanddesire.com/ossm/build-guides](https://ohai.researchanddesire.com/ossm/build-guides)

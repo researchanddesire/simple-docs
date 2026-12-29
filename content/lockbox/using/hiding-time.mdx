@@ -1,18 +1,18 @@
 ---
 title: "Hiding the Remaining Time"
-description: "The Chastity Lockbox includes a \"Hide Display Time\" feature that conceals how much time remains in your session. This adds an element of uncertainty and anticipation to your experience."
+description: "Keep the time left on a lock a secret from the wearer. The countdown is hidden on the Lockbox and on the dashboard."
 ---
 
-## What "Hide Display Time" Does
+## What gets hidden
 
-When you enable "Hide Display Time," the remaining lock time becomes hidden across all locations:
+When you turn off **Display time** for a lock, the wearer doesn't see how long it still runs:
 
 - **Dashboard Homepage** — Your main dashboard won't show the remaining time
 - **Lockbox Homepage** — The lockbox-specific page hides the countdown
 - **Lockbox Activity Table** — The activity log omits remaining time
 - **Public Voting Table** — Voters cannot see the remaining time
 - **Physical Device Display** — The lockbox screen hides the countdown
-- **Vote Notifications** — Time adjustments from votes display without specific durations
+- **Messages about votes** — They never say how long the lock still runs. Only the email about a vote says how much time it added or took off.
 
 <Callout type="info" title={"Info"}>
 
@@ -20,39 +20,31 @@ Your lock session continues to function normally even when the time is hidden. T
 
 </Callout>
 
-## Who Can Enable This Setting
+## Hide the time
 
-The "Hide Display Time" setting works differently depending on your lock scenario.
+You set this in a lock template, before the lock starts:
 
-## How to Enable "Hide Display Time"
+1. Open your Lockbox in the dashboard and select **Lock Sessions**. Select **New lockbox template**, or **Edit** next to one you have.
+2. Turn off **Display time** and save.
+3. [Start a lock](/lockbox/quick-start/start-a-lock) with this template.
 
-### Step 1: Navigate to lock template settings
+A keyholder can also change it while a lock is running: select the arrow next to the button on the card of the Lockbox, then **Modify session**.
 
-Go to the dashboard and open your lock template settings page.
+### Show it again near the end
 
-### Step 2: Find the display time option
-
-Locate the "Hide Display Time" setting within your lock template configuration.
-
-### Step 3: Enable the setting
-
-Toggle the "Hide Display Time" option to enabled.
-
-<Callout type="success" title={"Success"}>
-
-For self-lockers, enable this **before** starting your session. Keyholders can toggle it **at any time**.
-
-</Callout>
-
-### Step 4: Start or continue your lock
-
-Once enabled, all time displays hide across the dashboard and on your physical device.
+If the last hours shouldn't be a secret, turn on **Reveal timer near unlock** below **Display time** and choose how long before the end. From then on, the dashboard shows the countdown. The screen of the Lockbox keeps it hidden.
 
 ## Common Questions
 
+<Callout type="info" title={"How do I know when the time is up?"}>
+
+The screen of the Lockbox then shows **Ready to unlock**, as at the end of any other lock from the dashboard. Open it there with **Unlock now**. The dashboard goes on saying **Hidden**, unless the lock [shows its time near the end](#show-it-again-near-the-end).
+
+</Callout>
+
 <Callout type="info" title={"Can I re-enable the time display during an active lock?"}>
 
-If you're self-locked, you cannot change this setting during an active session. However, if you have a keyholder, they can toggle this setting on or off at any time during your lock session.
+If you hold the key yourself, you can only change this setting on a test lock. If you have a keyholder, they can turn it on or off at any time during your lock.
 
 </Callout>
 
@@ -64,20 +56,22 @@ Yes. Your keyholder always sees the remaining time on their end, even when it's 
 
 <Callout type="info" title={"What happens if someone votes on my lock?"}>
 
-Voting continues to work normally—people can still add or remove time from your lock. However, when votes are cast, you won't see any time information in the notifications. You'll know that a vote occurred, but not the specific time impact.
+Voting continues to work normally—people can still add or remove time from your lock. The message about a vote doesn't say how long the lock still runs. Only the email says how much time the vote added or took off.
 
 </Callout>
 
 <Callout type="info" title={"Can I see my lock history after the session ends?"}>
 
-Yes. Once your lock session completes, you can see the full history including all time information in your activity log.
+Yes, your activity log keeps every session. If the timer was hidden, its time stays hidden there as well: the log says **Duration hidden**. Your keyholder still sees it.
 
 </Callout>
 
 ## Related Pages
+
 **[Symbols on the Lockbox](/lockbox/using/symbols)**
 
 Learn what the icons and indicators on your lockbox display mean.
+
 **[How to Take a Break](/lockbox/using/take-a-break)**
 
 Understand how to pause your lock session when needed.

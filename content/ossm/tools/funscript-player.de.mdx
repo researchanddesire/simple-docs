@@ -1,16 +1,49 @@
 ---
-title: „OSSM Funscript Player“
-description: „Spielen Sie ein lokales Video und Funscript synchron über Web Bluetooth ab, ohne eine der beiden Dateien hochzuladen.“
+title: "OSSM Funscript Player"
+description: "Spielen Sie ein lokales Video oder eine MP3 und ein Funscript synchron über Web Bluetooth ab, ohne eine der Dateien hochzuladen."
 ---
 
 import { OssmFunscriptPlayer } from "@repo/device-tools/ossm-funscript-player";
 
-Spielen Sie ein lokales Video und Funscript synchron über Web Bluetooth ab. Dateien verbleiben in Ihrem Browser und werden nicht hochgeladen.
+Spielen Sie ein lokales Video oder eine MP3 und ein Funscript synchron über Web Bluetooth ab. Ein Funscript ist eine Datei mit den Bewegungen zu einem bestimmten Video. Die Dateien bleiben in Ihrem Browser und werden nicht hochgeladen.
+
+1. Schließen Sie den OSSM an den Strom an. Warten Sie, bis er seine Referenzfahrt beendet hat und sein Bildschirm das Menü zeigt.
+2. Wählen Sie Ihr Video oder Ihre MP3 und das Funscript dazu.
+3. Wählen Sie **Connect to OSSM** und dann Ihren OSSM in der Liste des Browsers ([er steht nicht da?](/ossm/tools/web-controller#not-in-the-list)). Auf dem Bildschirm des OSSM steht danach **Streaming (beta)** statt des Menüs. Die Zeile über **STOP** sagt Ihnen von nun an auf Englisch, was als Nächstes kommt.
+4. Erhöhen Sie **Max Speed** ein wenig. Der Regler beginnt bei 0, und bei 0 bewegt sich der OSSM nicht.
+5. Starten Sie das Video.
 
 <Callout type="warn" title="Experimentelles Werkzeug">
 
-Verwenden Sie Chrome oder Edge auf einem Computer mit Bluetooth. Halten Sie den Not-Aus-Schalter in Reichweite, beginnen Sie mit einer niedrigen Geschwindigkeit und lassen Sie den OSSM niemals unbeaufsichtigt.
+Verwenden Sie Chrome oder Edge auf einem Computer mit Bluetooth. Beginnen Sie mit einer niedrigen **Max Speed** und lassen Sie den OSSM niemals unbeaufsichtigt.
+
+**STOP** am unteren Rand des Players hält den OSSM an und pausiert das Video, auch während der OSSM seine Referenzfahrt macht. Auch der rechte Knopf der kabelgebundenen Fernbedienung hält ihn an, wenn Sie ihn gedrückt halten. Ziehen Sie im Notfall das Netzteil ab. Im Vollbild sehen Sie nur das Video: Pausieren Sie es dort, oder verlassen Sie das Vollbild, um **STOP** zu erreichen.
+
+Am Ende beginnt das Video von vorn, und der OSSM bewegt sich weiter. Auch während das Video pausiert, bewegt sich der OSSM, wenn Sie **Max Stroke Length** oder **Max Depth** ändern.
 
 </Callout>
 
 <OssmFunscriptPlayer />
+
+## Wenn sich der OSSM nicht bewegt
+
+- **Max Speed** steht auf 0. Bei jeder neuen Verbindung und nach **STOP** beginnt der Regler wieder bei 0.
+- Im Player steht „Your OSSM is waiting“. Der OSSM wartet in seinem Menü, wenn er seine Referenzfahrt beendet hat und wenn Sie ihn angehalten haben. Wählen Sie **Go on**. Macht er jetzt eine Referenzfahrt, warten Sie, bis sie zu Ende ist, und wählen Sie noch einmal **Go on**.
+- Im Player steht „Turn the speed knob down“. Drehen Sie den linken Knopf der kabelgebundenen Fernbedienung ganz herunter.
+- Das Video pausiert von selbst, und im Player steht „The connection was lost“. Ein aktueller OSSM wird dann von selbst langsamer und hält an. Mit einer [älteren Firmware als 1.0.80](/ossm#firmware-version) kann er mittendrin neu starten und wieder eine Referenzfahrt machen. Halten Sie deshalb Abstand, bis er stillsteht, und [installieren Sie die aktuelle Firmware](/ossm/tools/web-flasher). Sie hilft dagegen. Wählen Sie **Connect again** und starten Sie danach das Video.
+- Über dem Player steht „Failed to parse funscript“. In dieser Datei stehen keine Bewegungen. Wählen Sie die Datei, deren Name auf `.funscript` endet.
+
+## Was die Einstellungen tun
+
+**Playback Settings** erscheint, sobald Sie verbunden sind. **Reverse** und **Simplified** stehen unter dem Video. Wenn Sie sie ändern, pausiert es.
+
+| Einstellung | Was sie tut |
+| --- | --- |
+| **Max Speed** | Das höchste Tempo, das der OSSM erreichen darf. Ein niedriges macht schnelle Hübe kürzer |
+| **Max Stroke Length** | Wie lang der längste Hub ist. Bei 100 geht er von ganz außen bis zur **Max Depth** |
+| **Max Depth** | Wie weit der OSSM höchstens hineingeht |
+| **Max Acceleration** | Wie ruckartig der OSSM die Richtung wechseln darf. Weniger ist sanfter und macht schnelle Hübe ebenfalls kürzer |
+| **Device Buffer** | Wie weit im Voraus die Hübe geschickt werden. Mehr hilft, wenn sich der OSSM ungleichmäßig bewegt. Mit weniger steht er nach einer Pause schneller still |
+| **Time Offset** | Erhöhen Sie ihn, wenn der OSSM später dran ist als das Video. Verringern Sie ihn, wenn er zu früh ist |
+| **Reverse** | Aus rein wird raus, und aus raus wird rein |
+| **Simplified** | **ON** schickt nur die beiden Enden jedes Hubs. **OFF** folgt jedem Punkt des Funscripts |

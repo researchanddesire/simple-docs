@@ -1,10 +1,34 @@
 ---
-title: "OSSM BLE-controller"
-description: "Bedien een OSSM vanaf desktop Chrome of Edge via de oudere Web Bluetooth kanalen."
+title: "OSSM Web Controller"
+description: "Bedien uw OSSM met Chrome of Edge via Bluetooth, zonder afstandsbediening."
 ---
 
 import { OssmBleController } from "@repo/device-tools/ossm-ble-controller";
 
-Bedien een OSSM rechtstreeks vanuit een compatibele desktopbrowser via de oudere OSSM Web Bluetooth kanalen.
+Bedien uw OSSM vanuit uw browser, via Bluetooth. Dat werkt met Chrome en Edge, op een computer of een Android-telefoon, maar niet met Safari of Firefox en niet op een iPhone of iPad. U hebt geen account nodig.
+
+1. Sluit de OSSM aan op de stroom en wacht tot hij klaar is met homen.
+2. Kies **Connect** en daarna uw OSSM in de lijst van de browser. [Wat als hij er niet bij staat?](#not-in-the-list)
+3. Kies **Simple Penetration** of **Stroke Engine** en verhoog **Speed** langzaam.
+
+<Callout type="warn" title="Weet hoe u hem stopt">
+
+**STOP**, boven de regelaars, stopt de OSSM, ook terwijl hij aan het homen is. Als u deze pagina sluit of de verbinding wegvalt, vertraagt een bijgewerkte OSSM en stopt hij vanzelf. Was hij al aan het homen, dan maakt hij dat eerst af. Met [oudere firmware dan 1.0.80](/ossm#firmware-version) kan hij middenin opnieuw opstarten en weer gaan homen. Blijf dus uit de buurt tot hij stilstaat, en [installeer de huidige firmware](/ossm/tools/web-flasher). Trek in een noodgeval de voeding los.
+
+</Callout>
 
 <OssmBleController />
+
+## Als uw OSSM niet in de lijst staat [#not-in-the-list]
+
+Uw OSSM staat maar één Bluetooth-verbinding tegelijk toe. Zolang een draadloze afstandsbediening, een andere app of een ander browsertabblad ermee verbonden is, kan niets anders hem vinden.
+
+1. Zet de draadloze afstandsbediening uit en sluit andere apps en browsertabbladen die de OSSM gebruiken.
+2. Controleer of de OSSM stroom heeft en wacht tot hij klaar is met homen.
+3. Ga met uw computer of telefoon dichter bij de OSSM staan.
+4. Op een Android-telefoon vraagt de lijst u misschien om toestemming, of om de locatie in te schakelen. Sta beide toe.
+5. Staat hij er nog steeds niet bij? Haal de OSSM tien seconden van de stroom, sluit hem weer aan en laat hem homen. Kies dan nog een keer **Connect**.
+
+Helpt dat niet, [installeer dan de huidige firmware met een USB-kabel](/ossm/tools/web-flasher). Heel oude versies hebben geen Bluetooth.
+
+De bedrade afstandsbediening kan verbonden blijven, want die heeft een eigen kabel. Het menu op het scherm laat zien of de OSSM vrij is: met kleine puntjes naast het Bluetooth-symbool is hij te vinden. Zonder de puntjes is er al iets mee verbonden.

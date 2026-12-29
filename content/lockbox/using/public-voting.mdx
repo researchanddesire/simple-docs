@@ -7,16 +7,19 @@ Share a voting link so visitors can add or remove time from an active session.
 
 ## Enable and share
 
-1. On the Lockbox page, open the current session's actions menu and select **Modify session**. To configure a future session, edit or create a Lockbox template instead.
+1. Edit or create the Lockbox template that you will start the lock from. To change a lock that is already running, open the current session's actions menu on the Lockbox page instead, and select **Modify session**.
 2. Turn on **Enable public voting on lock duration**.
 3. Select the settings button beside the switch and review the settings below.
-4. Save. For an active session, return to its actions menu and select **Copy public voting link**.
+4. Save. Once the lock is running, open the current session's actions menu and select **Copy public voting link**.
 5. Share the link with your visitors.
+
+To vote, visitors need an account in the Dashboard. It's free, and the page behind the link helps them create one.
 
 | Setting | Effect |
 | --- | --- |
 | **Increase Time Unit** | Time added by one upvote. |
-| **Decrease Time Unit** | Time removed by one downvote. |
+| **Votes can remove time** | It's on until you turn it off. Then votes can only add time, and visitors can't spend their XP to make the lock shorter either. A keyholder can still remove time. |
+| **Decrease Time Unit** | Time removed by one downvote. It's only there while **Votes can remove time** is on, like the minimum lock duration. |
 | **Minimum / Maximum Lock Duration** | Limits how far votes can change the session's duration. Without limits, votes can continue adding or removing time. |
 | **Show in Public Links** | Adds the session to the public directory. Leaving it off does not block the direct link. |
 
@@ -28,13 +31,13 @@ Votes change the session deadline. Each time unit must be at least **15 minutes*
 
 <Callout type="info" title="Session settings and templates are separate">
 
-Changing a template does not change the current session. **Modify session** is available to an R+D session keyholder, or for a test or pending session. A normal active-session wearer may only have add-time controls.
+Changing a template does not change the current session. While a lock is running, only its keyholder can change these settings, with **Modify session**. The wearer can only add time, except on a test lock.
 
 </Callout>
 
 <Callout type="info" title="Using Chaster?">
 
-New Chaster-created sessions start with Dashboard voting off; existing sessions keep their setting. Follow [Voting with Chaster](/lockbox/chaster/voting) for setup and sync warnings. Dashboard votes do not count toward Chaster's required Share links visits.
+New Chaster-created sessions start with Dashboard voting off; existing sessions keep their setting. Follow [Voting with Chaster](/lockbox/chaster/voting) to choose and set up your link. Dashboard votes do not count toward Chaster's required Share links visits.
 
 </Callout>
 
@@ -49,12 +52,12 @@ flowchart TD
     B --> D["Turn off Show in Public Links"]
     D --> E["Direct-link voting remains available"]
     C --> F["Turn off Enable public voting<br/>on lock duration"]
-    F --> G["Ordinary public access is restricted"]
+    F --> G["Nobody can vote any more:<br/>the link says Lock not found"]
 `} />
 
 <Callout type="warning" title="Hiding is not disabling">
 
-Anyone with the direct link can still vote while public voting is on. Past votes stay in your activity history after voting is turned off. Chaster Share links is configured separately.
+Anyone with the direct link can still vote while public voting is on. Your profile in the Dashboard shows the session too, to everybody who is signed in. Past votes stay in your activity history after voting is turned off. Chaster Share links are configured separately.
 
 </Callout>
 
@@ -63,23 +66,36 @@ Anyone with the direct link can still vote while public voting is on. Past votes
 | Problem | What to check |
 | --- | --- |
 | No voting switch or **Modify session** option | Open a template or a session you have permission to modify. Add-time access alone does not allow editing voting settings. |
+| **Failed to save lock configuration** | The lock still waits for **Accept** on the Lockbox, or it is on a break. Make your change once the box is locked. |
 | No **Copy public voting link** option | Enable voting on the current active session and save. A template setting alone is not enough. |
 | The link is inactive | The session must be active. Ended or abandoned sessions cannot receive votes. |
+| A visitor cannot vote at all | They have to sign in first, or create a free account. Nobody can vote on their own session. |
 | A visitor cannot vote again | Wait until the next voting time shown on the page. |
+| The page says **Votes can only add time to this lock** | **Votes can remove time** is off for this lock. Its keyholder can turn it on again with **Modify session**. |
+| A vote fails in the phone app | Open the voting link in a browser and vote there. |
 | Votes change too much time | Review both time units and the minimum and maximum duration. |
-| A Dashboard vote reports a Chaster sync error | Check both deadlines before retrying; Dashboard changes may remain. See [Voting with Chaster](/lockbox/chaster/voting). |
+| A vote reports an error from Chaster | Chaster refused the change or could not be reached. The time in the Dashboard may have changed all the same, so compare it with the time on Chaster. See [Voting with Chaster](/lockbox/chaster/voting#if-a-vote-does-not-work). |
 
 ## Optional vote activity
 
 On the Lockbox page, **👍** counts votes to add time and **👎** counts votes to remove it. Counters appear when voting is enabled or a vote has been recorded.
 
-For individual votes, open **Session activity → View more**. Each entry shows the vote direction, voter, and time alongside other session events. Signed-in voters appear by username; visitors who are not signed in appear as **Anonymous**.
+For individual votes, open **Session activity → View more**. Each entry shows the vote direction, voter, and time alongside other session events. Voters appear by username.
 
 ## Optional voting limits and privacy
 
-- Repeat votes are limited by account and IP address. When both are detected, the stricter limit applies. Follow the next voting time shown on the page.
+- Each person can vote once every 24 hours on the same session. After a vote, the page shows how many hours are left until the next one.
 - The public link shows session details. Review its public view before sharing.
 
 ## Optional points and rewards
 
 Session owners and voters earn points from public voting. Point values decrease as more votes are cast throughout the day.
+
+## Give training points to a lock
+
+If the session has **Enable Deepthroat Training** and **Votes can remove time** turned on, the page behind the link also shows **Support with DTT XP**. There, visitors can spend their own XP to make the lock shorter:
+
+1. Enter an amount under **XP to donate**. The page shows how much time it takes off.
+2. Select **Donate XP**.
+
+This works as often as they like. A lock never gets shorter than its minimum lock duration, and at least 15 minutes always stay. Close to that limit, less time comes off than the page shows, but all the XP are spent. Nobody can do this on their own session.

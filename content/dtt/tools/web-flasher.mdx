@@ -5,11 +5,11 @@ description: "Install or recover stable Deep Throat Trainer firmware over USB wi
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Use this tool to install or recover Deep Throat Trainer firmware directly from a desktop browser over USB. Finish the physical session and remove the toy from use before connecting the Trainer.
+Use this tool to install the Trainer's firmware again, from a browser on your computer and with a USB cable. End your session and take the toy off before you connect the Trainer.
 
 <Callout type="info" title="Use Chrome or Edge on a desktop computer">
 
-Connect the Trainer with a data-capable USB cable. Web Serial is not available in Safari, Firefox, or mobile browsers. Trainers purchased before July 1, 2025 do not support USB flashing.
+Connect the Trainer with a data-capable USB cable. Web Serial is not available in Safari, Firefox, or mobile browsers. Trainers purchased before July 1, 2025 do not support USB flashing. They get every update over Wi-Fi.
 
 </Callout>
 
@@ -17,16 +17,20 @@ Connect the Trainer with a data-capable USB cable. Web Serial is not available i
 
 - Use Chrome or Edge on a desktop computer.
 - Use a known-good data-capable USB-C cable; a charge-only cable cannot flash.
-- Select **Production (Stable)** unless support gives you an exact development branch and commit.
-- Leave any **Erase device** option unchecked. The current dashboard flasher deliberately forces DTT installs to preserve on-device pairing, Wi-Fi, calibration, and saved settings.
+- Keep **Production (Stable)** selected, unless support asks you to use another one.
+- Your Trainer keeps its pairing, Wi-Fi, calibration and settings. Nothing on it is erased.
 - Keep the computer awake and the cable connected until completion.
 
 ## Verify and recover
 
-After a successful install, disconnect USB, restart the Trainer, and let preflight finish. Confirm pairing, Wi-Fi, toy, calibration, and active template before a physical session.
+After the installation, unplug the USB cable, turn the Trainer off and on, and wait until "Getting ready..." is gone. Before you start a session, check on its screen that the right toy and template are loaded.
 
-If the browser cannot find the serial device, try a different data cable or USB port. If installation fails repeatedly or the Trainer no longer boots, stop and email [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) with the hardware purchase date, browser, operating system, selected channel, and installer message.
+If the installer says "Failed to initialize", you probably chose another port, not the Trainer. Its port usually has **CP2102** or **CP210x** in its name. **COM1** or a name with **Bluetooth** is never the Trainer. Select **Back** and close the window with the **X** in its corner. Then select **Connect & Flash** again and choose the right port. You don't need the BOOT button that the message speaks of.
 
-After you choose the USB device, the flasher measures its flash capacity and automatically selects the approved **4 MB (V1)** or **16 MB (V2)** firmware for your chosen channel. If the capacity cannot be detected or a matching installer is unavailable, flashing stops before any firmware is written.
+If no new port appears in the browser's list, or the list says "No compatible devices found", try a different data cable or USB port. If that doesn't help, close the list without choosing a port. The page then tells you what else to check, with links to the USB drivers that some computers need.
+
+If the Trainer doesn't start after the installation, install the firmware once more. If it still doesn't start, or the installation fails repeatedly, stop and email [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) with the hardware purchase date, browser, operating system, selected channel, and installer message.
+
+There are two kinds of Trainer, V1 and V2. The tool finds out which one you connected and picks the right firmware by itself. If it can't, it stops before it changes anything on the Trainer.
 
 <DeviceFlasher device="dtt" />

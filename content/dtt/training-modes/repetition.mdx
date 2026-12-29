@@ -13,13 +13,7 @@ Repetition Mode is ideal for developing smooth, repeatable motion. If you’re j
 
 - Your trainer is paired with your dashboard account. See <a href="/dtt/quick-start/pairing/pairing-guide">Pairing your Trainer</a>.
 - Your trainer is connected to Wi‑Fi so results upload automatically. See <a href="/dtt/quick-start/pairing/wifi-setup">Connect to Wi‑Fi</a>.
-- You’ve selected a toy and completed calibration (if required for your firmware stream).
-
-<Callout type="warning" title={"Warning"}>
-
-Calibration is moving to the cloud in the current beta. If you’re on the beta firmware and don’t see local calibration controls, check the status and guidance in <a href="/dtt/software-2.0-preview">Software 2.0.0 Beta Preview</a>.
-
-</Callout>
+- You’ve [set your default toy](/dtt/quick-start/using-toys).
 
 ## How Repetition Mode works
 
@@ -30,7 +24,7 @@ Calibration is moving to the cloud in the current beta. If you’re on the beta 
 
 <Callout type="idea" title={"Tip"}>
 
-Start with slower target speeds and shallow depths. Increase speed and depth in small steps as your accuracy improves.
+Start with a low speed, and with **Depth increase** set to **Off** or **Easy**. Make it harder in small steps as your accuracy improves.
 
 </Callout>
 
@@ -40,13 +34,15 @@ Start with slower target speeds and shallow depths. Increase speed and depth in 
 
 From the dashboard, open a training template configured for Repetition Mode. You can also browse community templates under <a href="/dtt/quick-start/templates">Shareable Templates</a>.
 
-### Step 2: Set targets (speed, depth, reps)
+### Step 2: Set the speed and the reps
 
-Pick a comfortable speed and depth target, then set your repetition count. If your plan calls for progression, increase one variable at a time between sets.
+Fill in **Speed (mm/s)** and **Repetitions per segment**. If you want to make it harder, change one thing at a time.
+
+There is no field for the depth, because the Trainer measures yours with each toy. With every rep, the target goes a little deeper than that. How much deeper is set by **Depth increase**, for the whole template. With **Off**, the target stays at your measured depth.
 
 ### Step 3: Prepare and calibrate
 
-Attach your toy securely. If calibration is available, run it now so the trainer knows the toy tip position and your current comfortable depth.
+Attach your toy securely. The first time you use a toy, the trainer measures the tip and your depth. See [Calibration](/dtt/technical/calibration).
 
 ### Step 4: Start training and follow the target
 
@@ -54,7 +50,7 @@ Begin the session. Insert to the indicated depth in sync with the on‑screen cu
 
 <Callout type="success" title={"Success"}>
 
-You’re on track when the target stays green and your accuracy indicator remains high.
+You’re on track when the light stays green.
 
 </Callout>
 
@@ -66,8 +62,8 @@ When you complete the set, your grade and points upload to the dashboard. See <a
 
 Every repetition contributes to your score. When you maintain high accuracy, your points increase quickly.
 
-- Scoring formula for points: `repetitions × 2 × accuracy`
-- Visit <a href="https://dashboard.researchanddesire.com/leaderboards/points">Points</a> for examples and how other modes compare.
+- Each rep brings two points at a full grade: ten reps with a grade of 80% bring 16 points.
+- A longer toy [brings more](/dtt/quick-start/checking-results#leaderboards-and-points).
 
 <Callout type="info" title={"Note"}>
 
@@ -79,12 +75,12 @@ On‑device you’ll see a grade based on how long you stayed “in the zone.”
 
 - Breathe steadily and match the target before increasing speed or depth.
 - Use shorter sets (8–12 reps) with brief rests to maintain form.
-- If your accuracy drops, reduce speed or depth and rebuild consistency.
+- If your accuracy drops, reduce the speed and rebuild consistency.
 - Consider enabling Hands‑Free Mode in the template if available to minimize button presses during longer sessions. See <a href="/dtt/faqs">FAQs</a>.
 
 <Callout type="warning" title={"Warning"}>
 
-Stop immediately if you feel pain, lightheadedness, or nausea. Resume only when comfortable, and decrease speed/depth targets for the next set.
+Stop immediately if you feel pain, lightheadedness, or nausea. Resume only when comfortable, and make the next set slower or shorter.
 
 </Callout>
 
@@ -111,12 +107,12 @@ Stop immediately if you feel pain, lightheadedness, or nausea. Resume only when 
 <Callout type="info" title={"Suggested starter settings"}>
 
 - Speed: 35–50 mm/s
-- Depth: Shallow to moderate based on your comfort
+- Depth increase: Easy
 - Reps per set: 8–12
 
 <Callout type="idea" title={"Tip"}>
 
-If you have the vibrator accessory and stay in the green zone for the full rep, you’ll feel a brief confirmation buzz. Use it as a positive reinforcement cue.
+If you have the vibrator accessory, it runs while you’re in the green zone.
 
 </Callout>
 
@@ -127,28 +123,28 @@ If you have the vibrator accessory and stay in the green zone for the full rep, 
 
 <Callout type="info" title={"The target freezes or slows unexpectedly"}>
 
-This indicates you’re out of sync. Reduce your speed slightly and focus on matching the target depth before increasing pace.
+You’ve left the zone. The target waits while you aren’t deep enough, and slows down while you’re ahead of it. If this happens often, choose a lower speed.
 
 </Callout>
 
-<Callout type="info" title={"Calibration option is missing"}>
+<Callout type="info" title={"The Trainer doesn’t ask for a calibration"}>
 
-You may be on the beta firmware where calibration is handled in the cloud. Check the current status in <a href="/dtt/software-2.0-preview">Software 2.0.0 Beta Preview</a> and proceed with the default calibration if prompted.
+It measures each toy once and remembers it. To measure again, see [Calibration](/dtt/technical/calibration#how-to-reset-calibration-for-a-toy).
 
 </Callout>
 
 <Callout type="info" title={"Results aren’t appearing on the dashboard"}>
 
-- Confirm the trainer is connected to Wi‑Fi and shows “online.” See <a href="/dtt/quick-start/pairing/wifi-setup">Connect to Wi‑Fi</a>.
-- Power‑cycle the trainer, then run a short 1–2 rep test set.
-- Check <a href="/dtt/quick-start/checking-results">Checking Your Results</a> for where to find uploads.
+See [My session isn’t in the dashboard](/dtt/quick-start/checking-results#troubleshooting).
 
 </Callout>
 
 ## Related guides
-**[Points and leaderboards](https://dashboard.researchanddesire.com/leaderboards/points)**
 
-Understand how points are calculated across modes and how to climb.
+**[Points and leaderboards](/dtt/quick-start/checking-results#leaderboards-and-points)**
+
+How points are counted, and how the weekly leaderboard works.
+
 **[Pair and connect your trainer](/dtt/quick-start/pairing/pairing-guide)**
 
 Get connected so results upload automatically after each set.

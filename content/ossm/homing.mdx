@@ -1,0 +1,77 @@
+---
+title: "When Homing Goes Wrong"
+description: "OSSM not moving, stuck or noisy? What to check when the rail doesn't move, keeps pushing at its end, or you see \"Homing took too long\" or \"Stroke too short\"."
+---
+
+Every time you connect the power, your OSSM homes: its rail moves slowly to one end and then to the other, and the OSSM measures the distance. There are no switches at the ends. The OSSM notices an end because the motor has to push harder there. When something is wrong with the motor, the belt or the rail, it can't find an end, and it stops with an error.
+
+<Callout type="error" title={"Unplug the power supply before you reach near the rail"}>
+
+After an error or a stop, the motor can go on pressing, and the rail can begin to move again. It's safe only when the power supply is unplugged.
+
+</Callout>
+
+## Watch It Once
+
+1. Unplug the power supply. Take the toy off and clear everything out of the way of the rail
+2. Step back, plug the power supply in again and watch
+3. Look at the rail, listen to the motor, and read the screen of the Wired Remote. To stop the OSSM, unplug the power supply
+
+Then look below for what you saw. The messages appear only on the Wired Remote. Without one, go by the rail and the motor. If a message names the HAT or RS485, see [Troubleshooting](/ossm/hat#troubleshooting) on the page about the OSSM Hat.
+
+## "Homing Took Too Long" or "Homing Travel Ended"
+
+The full messages are "Homing took too long. Please check your wiring and try again." and "Homing travel ended without detecting the end stop. Check motor power and wiring." They mean the same: the OSSM didn't find an end of the rail.
+
+### The Rail Doesn't Move
+
+- Check that the 24V power supply is plugged in, at the wall and at the OSSM. A USB cable powers the board and the remote, but not the motor
+- Check that a light is on at the motor
+- Unplug the power supply and check the motor's cable at both ends: the plug at the motor, and on the board's case the plug at **CONTROL** and the red and black wires beside it. All of them must be pushed in or screwed down firmly
+- If all of this is fine, the motor may have lost its settings: see the next section
+
+### The Rail Crawls or the Motor Hisses
+
+The motor has probably lost its settings, so it moves much more slowly than the OSSM expects. Restore them with the [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming). Installing the firmware again doesn't change them.
+
+### The Rail Reaches an End and Keeps Pushing
+
+Unplug the power supply. The belt may be loose or slipping, so that the motor goes on turning after the rail has stopped: see [Check the Belt](#check-the-belt).
+
+## "Stroke Too Short"
+
+The OSSM measured 50 mm (2 inches) of travel or less. Something stopped the rail before it reached its end:
+
+- Clear everything out of the way of the rail, the toy and the cables too
+- [Check the belt](#check-the-belt)
+
+## The OSSM Restarts by Itself at the End of the Rail
+
+If the screen shows the start-up logo again when the rail reaches an end, the power supply is probably too weak. Use the 24V 5A power supply that comes with the OSSM. With a USB-C adapter, use a charger of 65W or more.
+
+## The Screen Stays on "Measuring Stroke"
+
+Homing is over within a minute or two. If the screen still shows **Measuring Stroke** after that, your OSSM probably has an old firmware. Install the current one with the [OSSM web flasher](/ossm/tools/web-flasher).
+
+## Check the Belt
+
+Unplug the power supply first.
+
+1. Push and pull the rail by hand, all the way in both directions. It must slide smoothly and catch nowhere
+2. Look at the belt under the rail. It must be taut and must not sag. If it does, turn in the screw at the back end of the rail, the end without the toy. Turn it by hand, without a tool, and not too tight
+3. Look at the belt and at the printed parts that hold it at both ends of the rail. If one of them is cracked, or the belt is worn or lacks teeth, stop using the OSSM and write to us
+
+Steps 23 to 26 of the Actuator guide show how the belt is fastened and tightened. You find it among the [build guides](https://ohai.researchanddesire.com/ossm/build-guides).
+
+## Try Again
+
+Keep clear of the rail. Then press the right knob of the Wired Remote: the screen shows **Get Help**. Press it once more, and the OSSM restarts and homes. You can also unplug the power supply and plug it in again.
+
+## If It Still Doesn't Work
+
+Email [support@researchanddesire.com](mailto:support@researchanddesire.com). These help us most:
+
+- The message on the screen
+- [Your firmware version](/ossm#firmware-version)
+- A photo of the label on your power supply
+- A video of 20 to 30 seconds with sound. Start it before you plug the power supply in, and show the rail and the screen

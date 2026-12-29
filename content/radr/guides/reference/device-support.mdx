@@ -1,11 +1,11 @@
 ---
 title: "Device Support"
-description: "Device Support"
+description: "See which devices the RADR wireless remote can control, from the OSSM to third-party Bluetooth toys, and how well each has been tested."
 ---
 
 ## Overview
 
-RADR supports Research And Desire devices first, followed by popular third‑party toys via direct integrations and the Buttplug.io Bluetooth protocol. We continuously evaluate, implement, and validate support across 2025–2026.
+RADR is made for the OSSM. It can also control the vibration of Lovense toys, as an experiment. We keep testing devices and adding new ones.
 
 <Callout type="info" title={"Info"}>
 
@@ -30,7 +30,7 @@ For the smoothest setup, keep your device firmware up to date and follow the [Qu
 
 <Callout type="info" title={"Info"}>
 
-Device support is continuously expanding. RADR uses a dynamic device registry that can be updated via firmware updates without changing the core application, allowing new devices to be added more frequently.
+New devices come with the updates of RADR, so [keep it up to date](/radr/guides/user-guide/updating-your-device).
 
 </Callout>
 
@@ -44,11 +44,11 @@ Experimental devices can behave unexpectedly. Start at the lowest intensity, and
 
 ### Step 1: Charge and update
 
-Charge your RADR via USB‑C. If your OSSM or RADR needs an update, flash using the <a href="/ossm/tools/">Web Flasher</a>.
+Charge your RADR via USB‑C. To update it, select **Settings > Update Device** (see [Updating Your Device](/radr/guides/user-guide/updating-your-device)). To update an OSSM that is on WiFi, select **Update** in the menu on its Wired Remote, or **Update OSSM** in RADR's OSSM menu.
 
 <Callout type="success" title={"Success"}>
 
-Device powers on and shows the home screen.
+RADR turns on and searches for devices.
 
 </Callout>
 
@@ -88,13 +88,13 @@ Deepthroat Trainer integrations focus on cross‑device experiences and are roll
 
 ## Buttplug.io devices
 
-Through our partnership with Buttplug.io, RADR supports Bluetooth devices that speak the Buttplug protocol. Check their public compatibility list for the most current coverage. Feature availability varies by model; in many cases RADR provides vibration control only. Every device in this section is **Experimental** until we have evidence that it works with RADR.
+Through our partnership with Buttplug.io, RADR has their list of Bluetooth toys. So far it can control the toys of one brand on that list, **Lovense**, and only their vibration. Toys of other brands don't appear in RADR's search, even if Buttplug.io supports them. Every device in this section is **Experimental** until we have evidence that it works with RADR.
 
 ### Lovense (experimental)
 
 <Callout type="warning" title={"Experimental"}>
 
-All Lovense support is experimental. No Lovense device is confirmed on current RADR firmware, and some firmware versions fail to connect to Lovense toys at all. We are testing a fix.
+All Lovense support is experimental. No Lovense device is confirmed on current RADR firmware yet. Older firmware can't connect to Lovense toys at all, so [update RADR](/radr/guides/user-guide/updating-your-device) first. If RADR finds your OSSM but never a toy after that, install its firmware once [with a USB cable](/radr/guides/user-guide/updating-your-device#update-with-a-usb-cable). This also brings the device library, the list of toys that RADR looks for.
 
 RADR sends one vibration level (0–16) to every Lovense model. Rotation, air pumps, thrusting, battery level and other features are not controlled.
 
@@ -137,11 +137,13 @@ RADR sends one vibration level (0–16) to every Lovense model. Rotation, air pu
 
 Does your device work with RADR? Email support@researchanddesire.com with the device model and, if you can, a short video of RADR controlling it. When we have evidence that a device works, we remove its Experimental label.
 
-Tell us when a device does not work, too. Include the device model, your RADR firmware version, and what you saw on the RADR screen.
+Tell us when a device does not work, too. Include the device model, whether **Settings > Update Device** says **Up to Date**, and what you saw on the RADR screen.
 
 </Callout>
 
 ### Other brands (pending support)
+
+RADR can't control these toys yet.
 
 <Callout type="info" title={"We‑Vibe"}>
 
@@ -208,7 +210,7 @@ Tell us when a device does not work, too. Include the device model, your RADR fi
 
 </Callout>
 
-For the broader upstream compatibility list, see the [Buttplug.io device support documentation](https://buttplug.io).
+[Buttplug.io](https://buttplug.io) supports many more devices. RADR can't control those yet either.
 
 ## Troubleshooting
 
@@ -217,7 +219,7 @@ For the broader upstream compatibility list, see the [Buttplug.io device support
 - Ensure it's a supported model and is powered on/in pairing mode
 - Move the device within 1–2 meters of RADR
 - Power‑cycle both RADR and the device, then rescan
-- Update firmware where applicable: <a href="/ossm/tools/">Flashing your OSSM</a>
+- Update RADR and, if that is the device you are looking for, your OSSM: see [Step 1](#step-1-charge-and-update)
 
 </Callout>
 
