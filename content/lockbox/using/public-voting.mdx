@@ -18,6 +18,7 @@ To vote, visitors need an account in the Dashboard. It's free, and the page behi
 | Setting | Effect |
 | --- | --- |
 | **Increase Time Unit** | Time added by one upvote. |
+| **Votes can remove time** | It's on until you turn it off. Then votes can only add time, and visitors can't spend their XP to make the lock shorter either. A keyholder can still remove time. |
 | **Decrease Time Unit** | Time removed by one downvote. |
 | **Minimum / Maximum Lock Duration** | Limits how far votes can change the session's duration. Without limits, votes can continue adding or removing time. |
 | **Show in Public Links** | Adds the session to the public directory. Leaving it off does not block the direct link. |
@@ -70,6 +71,7 @@ Anyone with the direct link can still vote while public voting is on. Your profi
 | The link is inactive | The session must be active. Ended or abandoned sessions cannot receive votes. |
 | A visitor cannot vote at all | They have to sign in first, or create a free account. Nobody can vote on their own session. |
 | A visitor cannot vote again | Wait until the next voting time shown on the page. |
+| The page says **Votes can only add time to this lock** | **Votes can remove time** is off for this lock. |
 | A vote fails in the phone app | Open the voting link in a browser and vote there. |
 | Votes change too much time | Review both time units and the minimum and maximum duration. |
 | A vote reports an error from Chaster | Chaster refused the change or could not be reached. The time in the Dashboard may have changed all the same, so compare it with the time on Chaster. See [Voting with Chaster](/lockbox/chaster/voting#if-a-vote-does-not-work). |
@@ -91,7 +93,7 @@ Session owners and voters earn points from public voting. Point values decrease 
 
 ## Give training points to a lock
 
-If the session has **Enable Deepthroat Training** turned on, the page behind the link also shows **Support with DTT XP**. There, visitors can spend their own XP to make the lock shorter:
+If the session has **Enable Deepthroat Training** and **Votes can remove time** turned on, the page behind the link also shows **Support with DTT XP**. There, visitors can spend their own XP to make the lock shorter:
 
 1. Enter an amount under **XP to donate**. The page shows how much time it takes off.
 2. Select **Donate XP**.
