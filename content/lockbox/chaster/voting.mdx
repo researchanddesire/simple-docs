@@ -78,7 +78,7 @@ To change Chaster voting, edit its **Share links** extension separately.
 | A duration limit is reached | Review the minimum and maximum voting duration. |
 | A downvote fails during an opening | A vote cannot move the deadline before that opening ends. |
 | A vote fails in the phone app | Open the voting link in a browser and vote there. |
-| An error from Chaster appears | Chaster refused the change or could not be reached, so the time stays the same on both sides. The vote is used up; wait until the voting page allows another one. |
+| An error from Chaster appears | Chaster refused the change or could not be reached. Dashboard may have counted the vote and changed its own time all the same. Compare the time on both sides, and wait until the voting page allows another vote. |
 
 <Callout type="warning" title="Zero does not mean that the box is open">
 
@@ -94,13 +94,13 @@ sequenceDiagram
     participant D as Dashboard
     participant C as Chaster
     V->>D: Vote with the Dashboard link
-    D->>C: Ask for the time change
+    D->>D: Record vote and change deadline
+    D->>C: Request time adjustment
     alt Chaster accepts
         C-->>D: Time changed
-        D->>D: Change the deadline too
-    else Chaster refuses or cannot be reached
+    else Sync fails
         D-->>V: Show error
-        Note over D,C: The time stays the same<br/>on both sides
+        Note over D,C: Dashboard changes can remain<br/>Check both deadlines before retrying
     end
 `} />
 

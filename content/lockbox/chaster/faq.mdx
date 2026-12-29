@@ -34,9 +34,8 @@ If the lock has to wait for another reason, a note in its history on Chaster say
 | Note on Chaster | What it means | What to do |
 | --- | --- | --- |
 | **Waiting for the Lockbox** | The box is holding another lock. | Nothing. This lock is offered when the other one ends. |
-| **Not on the Lockbox yet** | The box takes no new lock before the time in the note (UTC). | Nothing. This lock is offered after that time. |
 | **Not offered: more than one Lockbox** | You have paired several Lockboxes, and Chaster does not say which one the lock is for. | Choose **Pull from Chaster**. The lock is offered on the Lockbox that was online most recently. |
-| **Not offered on the Lockbox** | Chaster does not share when the lock ends, usually because its timer is hidden. | Show the timer on Chaster, or ask your keyholder to. Then the lock is offered. After you have accepted it, the timer can be hidden again. |
+| **Not offered on the Lockbox** | Chaster does not share when the lock ends, usually because its timer is hidden. | Show the timer on Chaster, or ask your keyholder to. Then choose **Pull from Chaster**. After you have accepted the lock, the timer can be hidden again. |
 | **Offer on the Lockbox ended** | The offer was declined, taken back, ran out, or made way for another lock. The lock keeps running on Chaster. | Choose **Pull from Chaster** to get a new offer. |
 
 ### Does the ready confirmation mean my Lockbox is physically locked?
@@ -148,13 +147,7 @@ No. A lock started on Chaster takes its keyholder from Chaster. To use an R+D ke
 
 ### Do time changes stay in sync?
 
-Yes, in both directions. When you change the time in Dashboard, Chaster is asked first. If it refuses or cannot be reached, the time stays the same on both sides, and Dashboard says so.
-
-### Can training take time off a lock from Chaster?
-
-Yes, if you start the lock in Dashboard. Turn on **Enable Deepthroat Training** in the template before you start. The time then comes off on Chaster too. If your partner holds the key in Dashboard, they approve the time first. If somebody holds the key on Chaster, no time comes off.
-
-On a lock that you start on Chaster, training is off, and you can't turn it on. The exception is a test lock: once the box is locked, open the menu on the card of your Lockbox in Dashboard, select **Modify session**, and turn on **Enable Deepthroat Training**.
+Yes, in both directions. After an error, compare the time on both sides before you try again: Dashboard may have changed even if Chaster refused. **Pull from Chaster** brings Chaster's time back.
 
 ### What does Pull from Chaster do?
 
@@ -171,7 +164,7 @@ Check both platforms before confirming. If anything changes, refresh the preview
 
 ### Who can apply changes through Pull?
 
-The R+D account owner or a keyholder assigned to the current R+D session. After **Give Up Control**, the owner can only pull a lock while the Lockbox is free, and can't change one that is on it. Only the owner can connect their Chaster account.
+The R+D account owner or a keyholder assigned to the current R+D session. **Give Up Control** blocks the owner from applying changes. Only the owner can connect their Chaster account.
 
 ### Why can Pull not use my Chaster lock?
 
@@ -198,7 +191,7 @@ No. Use Chaster's **Share links** link for required visits. Dashboard sends time
 
 ### What if a Dashboard vote reports an error?
 
-The time has not changed on either side: Chaster is asked first, and it refused or could not be reached. The visitor's vote is used up all the same. They can vote again when the voting page allows it.
+Compare the time on both sides before you try again. Chaster refused the change or could not be reached, but Dashboard may have counted the vote and changed its own time all the same. The visitor can vote again when the voting page allows it.
 
 ### Does hiding the public listing stop voting?
 
@@ -206,11 +199,9 @@ No. **Show in Public Links** hides the directory entry. To stop the votes, turn 
 
 ## Accounts
 
-### Chaster says that my account isn't connected. What now? [#why-is-the-account-check-green-in-chaster-but-the-dashboard-says-not-connected]
+### Why is the account check green in Chaster but the dashboard says Not connected?
 
-On the setup page in Chaster, select **Link Account**, or **Connect Chaster** if the page says **Connect your Chaster account**. Dashboard opens at **Settings → Integrations**. Check that you are signed in to the R+D account that has your Lockbox, then select **Connect Chaster** and **Allow**. When you go back to Chaster, the check is green.
-
-**Connect your Chaster account** means that R+D has no access to your account on Chaster: you have not allowed it yet, or it has ended. See [what still works until you connect it](#do-i-need-to-connect-my-accounts-every-time).
+Complete **Connect Chaster** in Dashboard and check **Linked Account**. Chaster's account check recognizes the account association; Dashboard also checks authorization. Reload Chaster's **Locking method** panel if its checks have not updated.
 
 ### Why does Chaster say no Lockbox is linked?
 
@@ -267,7 +258,7 @@ If the setting changes on Chaster during a running lock, it can take a few hours
 
 Once the server receives the device event, it marks the Dashboard session abandoned and attempts to archive the Chaster lock. Check Chaster afterward: failed sync can leave it running. A hardware emergency opening is not reported automatically.
 
-For 24 hours afterward, no new lock can start on the box. A Chaster lock created during that time waits on Chaster and is offered on the Lockbox afterwards.
+For 24 hours afterward, no new lock can start on the box. A Chaster lock created during that time waits on Chaster. Choose **Pull from Chaster** afterwards, and it is offered on the Lockbox.
 
 ### What if I use Chaster's own emergency unlock?
 
@@ -277,12 +268,7 @@ The R+D session ends, and the Lockbox opens once it receives the change. The Loc
 
 ### Do I need to connect my accounts every time?
 
-No. The connection renews itself. If it is lost, for example because access was revoked on Chaster, Dashboard shows **Connect Chaster again**. Select **Connect Chaster**.
-
-Until then, changes on Chaster still reach the Lockbox, but the Lockbox cannot report back. You cannot start a break on the box or in Dashboard. A note in the lock's history on Chaster says what is left to do there:
-
-- **The Lockbox is locked again**: you have locked the box after a break. End the break on Chaster too.
-- **The Lockbox is open**: the lock has ended on your Lockbox. End it on Chaster yourself.
+No. Authorization refreshes automatically when possible. Use **Connect Chaster** again if it cannot refresh or access has been revoked.
 
 ### What access does Connect Chaster request?
 
