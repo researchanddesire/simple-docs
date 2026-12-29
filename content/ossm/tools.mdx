@@ -31,7 +31,7 @@ Stop all motion, move people clear, disconnect OSSM motor power, and connect onl
 
 1. Open the flasher for the exact device.
 2. Under **Approved channel**, keep **Production (Stable)** unless support asked you to use another one. The version that will be installed is shown next to it. For the OSSM, also keep **Official R+D firmware**.
-3. Select **Connect & Flash** and choose the serial port that appears when the device is connected.
+3. Select **Connect & Flash** and choose the serial port that appears when the device is connected. It has the name of a chip inside the device: **CP2102 USB to UART Bridge Controller**, or another name with **CP210x**. **COM1** or a name with **Bluetooth** is not your device.
 4. Confirm the device and installation. If you see an **Erase device** box, leave it unchecked, so that the device keeps its Wi-Fi and settings. Do not unplug, close the tab, or let the computer sleep.
 5. Wait for the installer to report completion.
 
@@ -44,7 +44,8 @@ Stop all motion, move people clear, disconnect OSSM motor power, and connect onl
 
 ## If flashing fails
 
-- Keep the installer open and reconnect the cable to identify the correct serial port.
+- "Failed to initialize" usually means that you chose another port, not your device. See [what to do then](/ossm/tools/web-flasher#failed-to-initialize).
+- Not sure which port it is? Leave the browser's list open, and unplug and reconnect the USB cable. The port that goes and comes back is your device.
 - If no new port appears in the browser's list, or the list says "No compatible devices found", close it without choosing one. The page then tells you what to check, with links to the USB drivers that some computers need.
 - Try another known data-capable cable or direct computer port; avoid an unpowered hub.
 - On Linux, the port can be in the list and still not open. Your user then needs access to serial ports: often that means joining the group `dialout`, and signing in to the computer again.

@@ -30,4 +30,6 @@ Under **Approved channel**, keep **Production (Stable)** unless support asked yo
 
 After a successful flash, turn RADR off and on again and check that it starts and looks for devices. RADR does not show its version. If it is on WiFi, **Settings > Update Device** says **Up to Date** when you have the latest one. Then connect your OSSM or toy again. Start at the lowest setting with nothing attached, and check that you can stop it.
 
+If the installer says "Failed to initialize", you probably chose another port, not the RADR. Its port has **CP2102** or **CP210x** in its name. **COM1** or a name with **Bluetooth** is never the RADR. Check that the RADR is turned on, select **Back** and close the window with the **X** in its corner. Then select **Connect & Flash** again and choose the right port. You don't need the BOOT button that the message speaks of.
+
 If no serial device appears, close other serial tools, reconnect the cable, try another data-capable cable or USB port, and reopen Chrome or Edge. If flashing fails repeatedly, stop retrying and send the browser, operating system, selected version, and last tool message to [support](https://www.researchanddesire.com/pages/contact-us).

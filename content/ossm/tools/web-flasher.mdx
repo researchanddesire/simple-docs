@@ -18,3 +18,13 @@ Flashing replaces the installed firmware. If the installer shows an **Erase devi
 After you choose the USB device, the flasher measures its flash capacity and automatically selects the approved **4 MB (V1)** or **16 MB (V2)** firmware for your chosen channel. If the capacity cannot be detected or a matching installer is unavailable, flashing stops before any firmware is written.
 
 <DeviceFlasher device="ossm" />
+
+## If it says "Failed to initialize" [#failed-to-initialize]
+
+No OSSM answered at the port that you chose. Usually it was another port: the browser's list shows every port of your computer, and none of them is called OSSM. Yours is the one with **CP2102** or **CP210x** in its name. It appears when you plug in the USB cable. **COM1** or a name with **Bluetooth** is never the OSSM.
+
+1. Select **Back**, then close the window with the **X** in its corner.
+2. Select **Connect & Flash** again and choose the right port.
+3. If your OSSM isn't in the list, or the message comes back, go through [If flashing fails](/ossm/tools#if-flashing-fails).
+
+The message also speaks of a BOOT button. The OSSM has none, and it doesn't need one.

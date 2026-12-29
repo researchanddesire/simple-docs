@@ -31,7 +31,7 @@ Stoppen Sie jede Bewegung, halten Sie alle Personen fern, trennen Sie die Stromv
 
 1. Öffnen Sie den Flasher für Ihr Gerät.
 2. Lassen Sie unter **Approved channel** die Auswahl **Production (Stable)** stehen, sofern der Support Sie nicht um eine andere bittet. Daneben steht die Version, die installiert wird. Lassen Sie beim OSSM auch **Official R+D firmware** ausgewählt.
-3. Wählen Sie **Connect & Flash** und dann den seriellen Anschluss, der erscheint, wenn das Gerät angeschlossen ist.
+3. Wählen Sie **Connect & Flash** und dann den seriellen Anschluss, der erscheint, wenn das Gerät angeschlossen ist. Er heißt nach einem Chip im Gerät: **CP2102 USB to UART Bridge Controller** oder ein anderer Name mit **CP210x**. **COM1** oder ein Name mit **Bluetooth** ist nicht Ihr Gerät.
 4. Bestätigen Sie das Gerät und die Installation. Wenn ein Kästchen **Erase device** erscheint, haken Sie es nicht an: So behält das Gerät sein WLAN und seine Einstellungen. Ziehen Sie das Kabel nicht ab, schließen Sie den Tab nicht und lassen Sie den Computer nicht in den Ruhezustand gehen.
 5. Warten Sie, bis das Installationsprogramm meldet, dass es fertig ist.
 
@@ -42,9 +42,10 @@ Stoppen Sie jede Bewegung, halten Sie alle Personen fern, trennen Sie die Stromv
 3. Richten Sie WLAN oder Kopplung nur dann neu ein, wenn das Gerät danach fragt.
 4. Lassen Sie den OSSM seine Referenzfahrt ohne Aufsatz machen, probieren Sie einen langsamen Hub und prüfen Sie, dass Sie ihn anhalten können, bevor Sie ihn benutzen.
 
-## Wenn das Flashen fehlschlägt
+## Wenn das Flashen fehlschlägt [#if-flashing-fails]
 
-- Lassen Sie das Installationsprogramm geöffnet und stecken Sie das Kabel neu ein, um den richtigen seriellen Anschluss zu erkennen.
+- „Failed to initialize“ heißt meistens, dass Sie einen anderen Anschluss gewählt haben, nicht Ihr Gerät. Hier steht, [was dann zu tun ist](/ossm/tools/web-flasher#failed-to-initialize).
+- Sie wissen nicht, welcher Anschluss es ist? Lassen Sie die Liste des Browsers offen, ziehen Sie das USB-Kabel ab und stecken Sie es wieder ein. Der Anschluss, der verschwindet und wiederkommt, ist Ihr Gerät.
 - Wenn in der Liste des Browsers kein neuer Anschluss erscheint, schließen Sie die Liste, ohne einen Anschluss auszuwählen. Die Seite sagt Ihnen dann auf Englisch, was Sie prüfen können, mit Links zu den USB-Treibern, die manche Computer brauchen.
 - Versuchen Sie es mit einem anderen Datenkabel oder einem Anschluss direkt am Computer. Vermeiden Sie einen Hub ohne eigene Stromversorgung.
 - Unter Linux kann der Anschluss in der Liste stehen und sich trotzdem nicht öffnen lassen. Ihr Benutzer braucht dann Zugriff auf serielle Anschlüsse: Oft heißt das, ihn in die Gruppe `dialout` aufzunehmen und sich neu am Computer anzumelden.

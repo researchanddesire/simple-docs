@@ -31,7 +31,7 @@ Arrêtez tout mouvement, éloignez les personnes, débranchez l'alimentation du 
 
 1. Ouvrez le flasheur de votre appareil.
 2. Sous **Approved channel**, gardez **Production (Stable)**, sauf si l'assistance vous demande un autre choix. La version qui sera installée est indiquée à côté. Pour l'OSSM, gardez aussi **Official R+D firmware**.
-3. Sélectionnez **Connect & Flash**, puis le port série qui apparaît lorsque l'appareil est connecté.
+3. Sélectionnez **Connect & Flash**, puis le port série qui apparaît lorsque l'appareil est connecté. Il porte le nom d'une puce de l'appareil : **CP2102 USB to UART Bridge Controller**, ou un autre nom avec **CP210x**. **COM1** ou un nom avec **Bluetooth** n'est pas votre appareil.
 4. Confirmez l'appareil et l'installation. Si une case **Erase device** apparaît, ne la cochez pas : l'appareil garde ainsi son Wi-Fi et ses réglages. Ne débranchez pas le câble, ne fermez pas l'onglet et ne laissez pas l'ordinateur se mettre en veille.
 5. Attendez que le programme d'installation indique qu'il a terminé.
 
@@ -42,9 +42,10 @@ Arrêtez tout mouvement, éloignez les personnes, débranchez l'alimentation du 
 3. Ne configurez à nouveau le Wi-Fi ou l'association que si l'appareil le demande.
 4. Laissez l'OSSM faire sa prise d'origine sans accessoire, essayez un mouvement lent et vérifiez que vous pouvez l'arrêter avant de l'utiliser.
 
-## Si le flashage échoue
+## Si le flashage échoue [#if-flashing-fails]
 
-- Gardez le programme d'installation ouvert et rebranchez le câble pour trouver le bon port série.
+- « Failed to initialize » signifie le plus souvent que vous avez choisi un autre port, et non votre appareil. Voyez [ce qu'il faut faire alors](/ossm/tools/web-flasher#failed-to-initialize).
+- Vous ne savez pas quel est le bon port ? Laissez la liste du navigateur ouverte, puis débranchez et rebranchez le câble USB. Le port qui disparaît et revient est votre appareil.
 - Si aucun nouveau port n'apparaît dans la liste du navigateur, fermez la liste sans choisir de port. La page vous indique alors, en anglais, ce qu'il faut vérifier, avec des liens vers les pilotes USB dont certains ordinateurs ont besoin.
 - Essayez un autre câble de données ou un port directement sur l'ordinateur ; évitez un hub non alimenté.
 - Sous Linux, le port peut figurer dans la liste et refuser de s'ouvrir. Votre utilisateur a alors besoin d'accéder aux ports série : il faut souvent l'ajouter au groupe `dialout`, puis se reconnecter à l'ordinateur.

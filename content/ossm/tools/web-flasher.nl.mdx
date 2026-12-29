@@ -18,3 +18,13 @@ Flashen vervangt de geïnstalleerde firmware. Toont het installatieprogramma een
 Na het kiezen van het USB-apparaat meet de flasher de capaciteit van het flashgeheugen en kiest automatisch de goedgekeurde firmware voor **4 MB (V1)** of **16 MB (V2)** in het gekozen kanaal. Als de capaciteit niet kan worden gedetecteerd of er geen passend installatiepakket beschikbaar is, stopt het proces voordat firmware wordt geschreven.
 
 <DeviceFlasher device="ossm" />
+
+## Als er "Failed to initialize" staat [#failed-to-initialize]
+
+Op de gekozen poort heeft geen OSSM geantwoord. Meestal was het een andere poort: de lijst van de browser toont alle poorten van uw computer, en geen daarvan heet OSSM. De uwe is die met **CP2102** of **CP210x** in de naam. Die verschijnt wanneer u de USB-kabel aansluit. **COM1** of een naam met **Bluetooth** is nooit de OSSM.
+
+1. Kies **Back** en sluit het venster daarna met de **X** in de hoek.
+2. Kies opnieuw **Connect & Flash** en daarna de juiste poort.
+3. Staat uw OSSM niet in de lijst of komt de melding terug, loop dan de punten onder [Als het flashen mislukt](/ossm/tools#if-flashing-fails) na.
+
+De melding noemt ook een BOOT-knop. De OSSM heeft er geen, en heeft die ook niet nodig.

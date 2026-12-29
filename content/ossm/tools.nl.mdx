@@ -31,7 +31,7 @@ Stop alle beweging, houd iedereen uit de buurt, koppel de voeding van de OSSM-mo
 
 1. Open de flasher voor uw apparaat.
 2. Laat onder **Approved channel** de keuze **Production (Stable)** staan, tenzij de ondersteuning u om een andere vraagt. Ernaast staat de versie die wordt geïnstalleerd. Laat bij de OSSM ook **Official R+D firmware** staan.
-3. Kies **Connect & Flash** en daarna de seriële poort die verschijnt wanneer het apparaat is aangesloten.
+3. Kies **Connect & Flash** en daarna de seriële poort die verschijnt wanneer het apparaat is aangesloten. Die heet naar een chip in het apparaat: **CP2102 USB to UART Bridge Controller**, of een andere naam met **CP210x**. **COM1** of een naam met **Bluetooth** is niet uw apparaat.
 4. Bevestig het apparaat en de installatie. Verschijnt er een vakje **Erase device**, vink het dan niet aan: zo houdt het apparaat zijn wifi en instellingen. Trek de kabel niet los, sluit het tabblad niet en laat de computer niet in slaapstand gaan.
 5. Wacht tot het installatieprogramma meldt dat het klaar is.
 
@@ -42,9 +42,10 @@ Stop alle beweging, houd iedereen uit de buurt, koppel de voeding van de OSSM-mo
 3. Stel wifi of de koppeling alleen opnieuw in als het apparaat daarom vraagt.
 4. Laat de OSSM zonder opzetstuk homen, probeer een langzame slag en controleer of u hem kunt stoppen voordat u hem gebruikt.
 
-## Als het flashen mislukt
+## Als het flashen mislukt [#if-flashing-fails]
 
-- Houd het installatieprogramma open en sluit de kabel opnieuw aan om de juiste seriële poort te vinden.
+- "Failed to initialize" betekent meestal dat u een andere poort hebt gekozen, niet uw apparaat. Lees [wat u dan doet](/ossm/tools/web-flasher#failed-to-initialize).
+- Weet u niet welke poort het is? Laat de lijst van de browser open, trek de USB-kabel los en sluit hem weer aan. De poort die verdwijnt en terugkomt, is uw apparaat.
 - Verschijnt er geen nieuwe poort in de lijst van de browser, sluit de lijst dan zonder een poort te kiezen. De pagina vertelt u dan in het Engels wat u kunt controleren, met links naar de USB-stuurprogramma's die sommige computers nodig hebben.
 - Probeer een andere datakabel of een poort rechtstreeks op de computer; vermijd een hub zonder eigen voeding.
 - Op Linux kan de poort in de lijst staan en toch niet opengaan. Uw gebruiker heeft dan toegang tot seriële poorten nodig: vaak betekent dat dat u hem aan de groep `dialout` toevoegt en opnieuw op de computer inlogt.

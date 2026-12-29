@@ -18,3 +18,13 @@ Das Flashen ersetzt die installierte Firmware. Wenn das Installationsprogramm ei
 Nach der Auswahl des USB-Geräts misst der Flasher dessen Flash-Speicher und wählt automatisch die freigegebene Firmware für **4 MB (V1)** oder **16 MB (V2)** im gewählten Kanal. Wenn die Kapazität nicht erkannt wird oder kein passendes Installationspaket verfügbar ist, stoppt der Vorgang, bevor Firmware geschrieben wird.
 
 <DeviceFlasher device="ossm" />
+
+## Wenn „Failed to initialize“ erscheint [#failed-to-initialize]
+
+Am gewählten Anschluss hat kein OSSM geantwortet. Meistens war es ein anderer Anschluss: Die Liste des Browsers zeigt alle Anschlüsse Ihres Computers, und keiner davon heißt OSSM. Ihrer ist der mit **CP2102** oder **CP210x** im Namen. Er erscheint, wenn Sie das USB-Kabel einstecken. **COM1** oder ein Name mit **Bluetooth** ist nie der OSSM.
+
+1. Wählen Sie **Back** und schließen Sie das Fenster dann mit dem **X** in der Ecke.
+2. Wählen Sie noch einmal **Connect & Flash** und dann den richtigen Anschluss.
+3. Steht Ihr OSSM nicht in der Liste oder kommt die Meldung wieder, gehen Sie die Punkte unter [Wenn das Flashen fehlschlägt](/ossm/tools#if-flashing-fails) durch.
+
+Die Meldung spricht auch von einer BOOT-Taste. Der OSSM hat keine, und er braucht auch keine.

@@ -8,7 +8,7 @@ import { OssmBleController } from "@repo/device-tools/ossm-ble-controller";
 Steuern Sie Ihren OSSM im Browser, über Bluetooth. Das geht mit Chrome und Edge, auf einem Computer oder einem Android-Handy, aber nicht mit Safari oder Firefox und nicht auf einem iPhone oder iPad. Sie brauchen dafür kein Konto.
 
 1. Schließen Sie den OSSM an den Strom an und warten Sie, bis er seine Referenzfahrt beendet hat.
-2. Wählen Sie **Connect** und dann Ihren OSSM in der Liste des Browsers.
+2. Wählen Sie **Connect** und dann Ihren OSSM in der Liste des Browsers. [Was tun, wenn er dort nicht steht?](#not-in-the-list)
 3. Wählen Sie **Simple Penetration** oder **Stroke Engine** und erhöhen Sie **Speed** langsam.
 
 <Callout type="warn" title="So halten Sie ihn an">
@@ -18,3 +18,17 @@ Steuern Sie Ihren OSSM im Browser, über Bluetooth. Das geht mit Chrome und Edge
 </Callout>
 
 <OssmBleController />
+
+## Wenn Ihr OSSM nicht in der Liste steht [#not-in-the-list]
+
+Ihr OSSM lässt immer nur eine Bluetooth-Verbindung zu. Solange eine kabellose Fernbedienung, eine andere App oder ein anderer Browser-Tab mit ihm verbunden ist, kann ihn sonst nichts finden.
+
+1. Schalten Sie die kabellose Fernbedienung aus und schließen Sie andere Apps und Browser-Tabs, die den OSSM benutzen.
+2. Prüfen Sie, ob der OSSM Strom hat, und warten Sie, bis er seine Referenzfahrt beendet hat.
+3. Gehen Sie mit dem Computer oder Handy näher an den OSSM heran.
+4. Auf einem Android-Handy fragt die Liste vielleicht nach einer Berechtigung oder bittet Sie, den Standort einzuschalten. Erlauben Sie beides.
+5. Steht er immer noch nicht da? Trennen Sie den OSSM zehn Sekunden lang vom Strom, schließen Sie ihn wieder an und warten Sie die Referenzfahrt ab. Wählen Sie dann noch einmal **Connect**.
+
+Hilft das nicht, [installieren Sie die aktuelle Firmware mit einem USB-Kabel](/ossm/tools/web-flasher). Sehr alte Versionen haben kein Bluetooth.
+
+Die kabelgebundene Fernbedienung kann verbunden bleiben, denn sie hat ihr eigenes Kabel. Ihr Menü zeigt, ob der OSSM frei ist: Mit kleinen Punkten neben dem Bluetooth-Symbol lässt er sich finden. Ohne die Punkte ist schon etwas mit ihm verbunden.

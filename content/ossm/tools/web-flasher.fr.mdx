@@ -18,3 +18,13 @@ Le flashage remplace le micrologiciel installé. Si le programme d'installation 
 Après la sélection du périphérique USB, l’outil mesure sa capacité de mémoire flash et sélectionne automatiquement le micrologiciel approuvé **4 Mo (V1)** ou **16 Mo (V2)** pour le canal choisi. Si la capacité ne peut pas être détectée ou si aucun programme d’installation compatible n’est disponible, l’opération s’arrête avant toute écriture du micrologiciel.
 
 <DeviceFlasher device="ossm" />
+
+## Si « Failed to initialize » s'affiche [#failed-to-initialize]
+
+Aucun OSSM n'a répondu sur le port choisi. Le plus souvent, c'était un autre port : la liste du navigateur montre tous les ports de votre ordinateur, et aucun ne s'appelle OSSM. Le vôtre est celui dont le nom contient **CP2102** ou **CP210x**. Il apparaît lorsque vous branchez le câble USB. **COM1** ou un nom avec **Bluetooth** n'est jamais l'OSSM.
+
+1. Sélectionnez **Back**, puis fermez la fenêtre avec le **X** dans le coin.
+2. Sélectionnez de nouveau **Connect & Flash** et choisissez le bon port.
+3. Si votre OSSM n'est pas dans la liste, ou si le message revient, suivez les points de [Si le flashage échoue](/ossm/tools#if-flashing-fails).
+
+Le message parle aussi d'un bouton BOOT. L'OSSM n'en a pas, et il n'en a pas besoin.
