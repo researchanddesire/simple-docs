@@ -38,9 +38,20 @@ Ne branchez rien sur les autres broches. Vérifiez les quatre connexions avant d
 ## Programmer le moteur
 
 1. Veillez à ce que l'arbre du moteur puisse tourner librement. Branchez l'adaptateur sur l'ordinateur et mettez le moteur sous tension.
-2. Dans l'outil ci-dessous, cliquez sur **Connect to Motor** et choisissez le port série de l'adaptateur. Cliquez sur **Read Registers** et vérifiez que des nombres s'affichent, sans message d'erreur.
+2. Dans l'outil ci-dessous, cliquez sur **Connect to Motor** et choisissez l'adaptateur dans la liste du navigateur. Il s'y appelle **USB Serial** ou a **CH340** dans son nom. [Et s'il n'y est pas ?](#not-in-the-list) Cliquez sur **Read Registers** et vérifiez que des nombres s'affichent, sans message d'erreur.
 3. Cliquez sur **Reset fields to OSSM Standard**. Laissez **Advanced Settings** fermé, puis cliquez une seule fois sur **Write Settings**. Attendez que les réglages soient écrits trois fois, puis relus.
 4. Vérifiez les valeurs standard : **0x0B = 800**, **0x18 = 600**, **0x05 = 3000**, **0x07 = 3000** et **0x09 = 1**.
 5. Cliquez sur **Disconnect**, débranchez l'USB et coupez l'alimentation du moteur. Rebranchez les deux, cliquez sur **Connect to Motor**, puis sur **Read Registers** pour vérifier que le moteur a gardé les réglages. Débranchez l'USB et l'alimentation du moteur avant de retirer les câbles jumper.
 
 <GoldMotorControl />
+
+## Si l'adaptateur n'est pas dans la liste [#not-in-the-list]
+
+La liste du navigateur montre tous les ports de votre ordinateur. Avec un mauvais port, l'outil indique que le moteur ne répond pas. L'adaptateur CERRXIAN s'appelle **USB Serial** ou a **CH340** dans son nom, et il apparaît lorsque vous le branchez. **COM1** ou un nom avec **Bluetooth** n'est jamais l'adaptateur.
+
+1. Branchez l'adaptateur directement sur l'ordinateur, pas sur un hub USB.
+2. **Windows :** installez le [pilote du fabricant de la puce de l'adaptateur](https://www.wch-ic.com/downloads/CH341SER_EXE.html). Débranchez ensuite l'adaptateur, puis rebranchez-le.
+3. **Mac :** macOS contient déjà le pilote. Si vous en avez installé un vous-même auparavant, supprimez-le, car les deux peuvent se gêner.
+4. **Linux :** votre utilisateur n'a peut-être pas le droit d'utiliser les ports série. Ajoutez-le au groupe `dialout`, puis fermez votre session et ouvrez-la de nouveau.
+
+L'adaptateur ne fonctionne pas avec un téléphone ou une tablette.

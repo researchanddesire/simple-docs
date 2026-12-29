@@ -38,9 +38,20 @@ Leave the other pins unconnected. Check the four connections before applying pow
 ## Program the motor
 
 1. Keep the motor shaft clear. Plug the adapter into the computer and switch on motor power.
-2. In the tool below, click **Connect to Motor** and select the adapter's serial port. Click **Read Registers** and confirm numeric values appear without errors.
+2. In the tool below, click **Connect to Motor** and choose the adapter in the browser's list. There it is called **USB Serial**, or has **CH340** in its name. [What if it isn't there?](#not-in-the-list) Click **Read Registers** and confirm numeric values appear without errors.
 3. Click **Reset fields to OSSM Standard**. Leave Advanced Settings closed, then click **Write Settings** once. Wait for all three write passes and the readback to finish.
 4. Check the standard values: **0x0B = 800**, **0x18 = 600**, **0x05 = 3000**, **0x07 = 3000**, and **0x09 = 1**.
 5. Click **Disconnect**, unplug USB, and switch off motor power. Reconnect both, connect in the tool, and click **Read Registers** to confirm the settings saved. Disconnect both power sources before removing the jumpers.
 
 <GoldMotorControl />
+
+## If the adapter isn't in the list [#not-in-the-list]
+
+The browser's list shows every port of your computer. With a wrong one, the tool says that the motor doesn't answer. The CERRXIAN adapter is called **USB Serial** or has **CH340** in its name, and it appears when you plug it in. **COM1** or a name with **Bluetooth** is never the adapter.
+
+1. Plug the adapter straight into the computer, not into a USB hub.
+2. **Windows:** install the [driver from the maker of the adapter's chip](https://www.wch-ic.com/downloads/CH341SER_EXE.html). Then unplug the adapter and plug it in again.
+3. **Mac:** macOS has the driver already. If you once installed one yourself, remove it, because the two can get in each other's way.
+4. **Linux:** your user may not be allowed to use serial ports. Add it to the group `dialout`, then log out and in again.
+
+Phones and tablets can't use the adapter.

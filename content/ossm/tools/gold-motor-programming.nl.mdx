@@ -38,9 +38,20 @@ Sluit niets aan op de andere pinnen. Controleer de vier verbindingen voordat u d
 ## De motor programmeren
 
 1. Zorg dat de motoras vrij kan draaien. Steek de adapter in de computer en schakel de voeding van de motor in.
-2. Klik hieronder in de tool op **Connect to Motor** en kies de seriële poort van de adapter. Klik op **Read Registers** en controleer of er getallen verschijnen, zonder foutmelding.
+2. Klik hieronder in de tool op **Connect to Motor** en kies de adapter in de lijst van de browser. Daar heet hij **USB Serial** of staat **CH340** in de naam. [Wat als hij er niet bij staat?](#not-in-the-list) Klik op **Read Registers** en controleer of er getallen verschijnen, zonder foutmelding.
 3. Klik op **Reset fields to OSSM Standard**. Laat **Advanced Settings** dicht en klik daarna één keer op **Write Settings**. Wacht tot de instellingen drie keer zijn geschreven en weer zijn uitgelezen.
 4. Controleer de standaardwaarden: **0x0B = 800**, **0x18 = 600**, **0x05 = 3000**, **0x07 = 3000** en **0x09 = 1**.
 5. Klik op **Disconnect**, koppel USB los en schakel de voeding van de motor uit. Sluit beide weer aan, klik op **Connect to Motor** en dan op **Read Registers** om te controleren of de motor de instellingen heeft bewaard. Koppel USB en de voeding van de motor los voordat u de jumperdraden verwijdert.
 
 <GoldMotorControl />
+
+## Als de adapter niet in de lijst staat [#not-in-the-list]
+
+De lijst van de browser toont alle poorten van uw computer. Met een verkeerde poort meldt de tool dat de motor niet antwoordt. De adapter van CERRXIAN heet **USB Serial** of heeft **CH340** in de naam, en hij verschijnt wanneer u hem aansluit. **COM1** of een naam met **Bluetooth** is nooit de adapter.
+
+1. Steek de adapter rechtstreeks in de computer, niet in een USB-hub.
+2. **Windows:** installeer de [driver van de maker van de chip in de adapter](https://www.wch-ic.com/downloads/CH341SER_EXE.html). Haal de adapter daarna los en sluit hem weer aan.
+3. **Mac:** macOS heeft de driver al. Hebt u er ooit zelf een geïnstalleerd, verwijder die dan, want de twee kunnen elkaar in de weg zitten.
+4. **Linux:** misschien mag uw gebruiker geen seriële poorten gebruiken. Voeg de gebruiker toe aan de groep `dialout`, log uit en log weer in.
+
+Met telefoons en tablets werkt de adapter niet.

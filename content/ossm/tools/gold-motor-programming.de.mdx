@@ -38,9 +38,20 @@ Schließen Sie an die anderen Pins nichts an. Prüfen Sie die vier Verbindungen,
 ## Den Motor programmieren
 
 1. Achten Sie darauf, dass sich die Motorwelle frei drehen kann. Stecken Sie den Adapter in den Computer und schalten Sie die Stromversorgung des Motors ein.
-2. Klicken Sie unten im Tool auf **Connect to Motor** und wählen Sie den seriellen Anschluss des Adapters aus. Klicken Sie auf **Read Registers** und prüfen Sie, ob Zahlen erscheinen und kein Fehler gemeldet wird.
+2. Klicken Sie unten im Tool auf **Connect to Motor** und wählen Sie den Adapter in der Liste des Browsers. Dort heißt er **USB Serial** oder hat **CH340** im Namen. [Was tun, wenn er dort nicht steht?](#not-in-the-list) Klicken Sie auf **Read Registers** und prüfen Sie, ob Zahlen erscheinen und kein Fehler gemeldet wird.
 3. Klicken Sie auf **Reset fields to OSSM Standard**. Lassen Sie die **Advanced Settings** geschlossen und klicken Sie dann einmal auf **Write Settings**. Warten Sie, bis die Einstellungen dreimal geschrieben und wieder ausgelesen sind.
 4. Prüfen Sie die Standardwerte: **0x0B = 800**, **0x18 = 600**, **0x05 = 3000**, **0x07 = 3000** und **0x09 = 1**.
 5. Klicken Sie auf **Disconnect**, ziehen Sie das USB-Kabel ab und schalten Sie die Stromversorgung des Motors aus. Schließen Sie beides wieder an, klicken Sie auf **Connect to Motor** und dann auf **Read Registers**, um zu prüfen, ob der Motor die Einstellungen behalten hat. Trennen Sie das USB-Kabel und die Stromversorgung des Motors, bevor Sie die Jumperkabel abziehen.
 
 <GoldMotorControl />
+
+## Wenn der Adapter nicht in der Liste steht [#not-in-the-list]
+
+Die Liste des Browsers zeigt alle Anschlüsse Ihres Computers. Mit einem falschen meldet das Tool, dass der Motor nicht antwortet. Der Adapter von CERRXIAN heißt **USB Serial** oder hat **CH340** im Namen, und er erscheint, wenn Sie ihn einstecken. **COM1** oder ein Name mit **Bluetooth** ist nie der Adapter.
+
+1. Stecken Sie den Adapter direkt in den Computer, nicht in einen USB-Hub.
+2. **Windows:** Installieren Sie den [Treiber vom Hersteller des Chips im Adapter](https://www.wch-ic.com/downloads/CH341SER_EXE.html). Ziehen Sie den Adapter danach ab und stecken Sie ihn wieder ein.
+3. **Mac:** macOS bringt den Treiber schon mit. Haben Sie früher selbst einen installiert, entfernen Sie ihn, denn die beiden können sich stören.
+4. **Linux:** Vielleicht darf Ihr Benutzer keine seriellen Anschlüsse verwenden. Nehmen Sie ihn in die Gruppe `dialout` auf, melden Sie sich ab und wieder an.
+
+Mit Handys und Tablets lässt sich der Adapter nicht verwenden.
