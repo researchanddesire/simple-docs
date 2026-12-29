@@ -5,7 +5,7 @@ description: "Install the current stable RADR firmware over USB, or recover a re
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Use this tool to install or recover RADR firmware directly from a desktop browser over USB-C.
+Use this tool to install or recover RADR firmware directly from a desktop browser over USB-C. It also brings the device library, the list of toys that RADR looks for.
 
 Does your RADR restart after a few seconds when you select **Settings > Update Device**, without saying **Up to Date**? Or does it say **Update Complete**? Then its firmware is too old to update over WiFi. Install the current one here once. After that, updates over WiFi work.
 
@@ -22,7 +22,7 @@ Web Serial is not available in Safari, Firefox, or mobile browsers. Use a data-c
 3. Use a USB data cable, not a charge-only cable, and connect directly to the computer when possible.
 4. Keep the browser tab open and the cable connected until the tool reports completion.
 
-Under **Approved channel**, keep **Production (Stable)** unless support asked you to use another one. The version that will be installed is shown next to it. If the installer shows an **Erase device** box, leave it unchecked, so that RADR keeps its Wi-Fi, its settings and its device library.
+Under **Approved channel**, keep **Production (Stable)** unless support asked you to use another one. The version that will be installed is shown next to it. Your Wi-Fi and your settings stay on the RADR.
 
 <DeviceFlasher device="radr" />
 

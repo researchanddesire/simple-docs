@@ -5,7 +5,7 @@ description: "Installez par USB le micrologiciel stable actuel de la RADR, ou r�
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel de la RADR par USB-C, directement depuis le navigateur d'un ordinateur.
+Utilisez cet outil pour installer ou récupérer le micrologiciel de la RADR par USB-C, directement depuis le navigateur d'un ordinateur. Il installe aussi la bibliothèque d'appareils, la liste des jouets que la RADR recherche.
 
 Avec **Settings > Update Device**, votre RADR redémarre-t-elle au bout de quelques secondes sans afficher **Up to Date** ? Ou affiche-t-elle **Update Complete** ? Son micrologiciel est alors trop ancien pour se mettre à jour par Wi-Fi. Installez ici une fois la version actuelle. Ensuite, les mises à jour par Wi-Fi fonctionnent.
 
@@ -22,7 +22,7 @@ Web Serial n'est pas disponible dans Safari, Firefox ou les navigateurs mobiles.
 3. Utilisez un câble de données USB, et non un câble de charge uniquement, et branchez-le si possible directement sur l'ordinateur.
 4. Gardez l'onglet ouvert et le câble branché jusqu'à ce que l'outil indique qu'il a terminé.
 
-Sous **Approved channel**, gardez **Production (Stable)**, sauf si l'assistance vous demande un autre choix. La version qui sera installée est indiquée à côté. Si le programme d'installation affiche une case **Erase device**, ne la cochez pas : la RADR garde ainsi son Wi-Fi, ses réglages et sa bibliothèque d'appareils.
+Sous **Approved channel**, gardez **Production (Stable)**, sauf si l'assistance vous demande un autre choix. La version qui sera installée est indiquée à côté. Votre Wi-Fi et vos réglages restent sur la RADR.
 
 <DeviceFlasher device="radr" />
 

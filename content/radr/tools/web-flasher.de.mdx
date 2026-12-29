@@ -5,7 +5,7 @@ description: "Installieren Sie die aktuelle stabile RADR-Firmware über USB, ode
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Mit diesem Tool installieren oder erneuern Sie die Firmware der RADR über USB-C, direkt im Browser eines Computers.
+Mit diesem Tool installieren oder erneuern Sie die Firmware der RADR über USB-C, direkt im Browser eines Computers. Dabei kommt auch die Gerätebibliothek mit, die Liste der Toys, nach denen die RADR sucht.
 
 Startet die RADR bei **Settings > Update Device** nach ein paar Sekunden neu, ohne **Up to Date** zu melden? Oder meldet sie **Update Complete**? Dann ist ihre Firmware zu alt für Updates über WLAN. Installieren Sie hier einmal die aktuelle. Danach funktionieren Updates über WLAN.
 
@@ -22,7 +22,7 @@ Web Serial gibt es nicht in Safari, Firefox oder Browsern auf dem Handy. Verwend
 3. Verwenden Sie ein USB-Datenkabel, kein reines Ladekabel, und schließen Sie es möglichst direkt am Computer an.
 4. Lassen Sie den Tab geöffnet und das Kabel angeschlossen, bis das Tool meldet, dass es fertig ist.
 
-Lassen Sie unter **Approved channel** die Auswahl **Production (Stable)** stehen, sofern der Support Sie nicht um eine andere bittet. Daneben steht die Version, die installiert wird. Wenn das Installationsprogramm ein Kästchen **Erase device** zeigt, haken Sie es nicht an: So behält die RADR ihr WLAN, ihre Einstellungen und ihre Gerätebibliothek.
+Lassen Sie unter **Approved channel** die Auswahl **Production (Stable)** stehen, sofern der Support Sie nicht um eine andere bittet. Daneben steht die Version, die installiert wird. Ihr WLAN und Ihre Einstellungen bleiben auf der RADR.
 
 <DeviceFlasher device="radr" />
 
