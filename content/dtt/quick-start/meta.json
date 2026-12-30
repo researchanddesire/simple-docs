@@ -2,9 +2,9 @@
   "title": "Setup Guides",
   "pages": [
     "pairing",
-    "[Add Your Toy](/dtt/quick-start/using-toys)",
     "[Your First Training](/dtt/quick-start/getting-started)",
     "[Checking Your Results](/dtt/quick-start/checking-results)",
+    "[Add Your Toy](/dtt/quick-start/using-toys)",
     "[Choose Your Trainings](/dtt/quick-start/templates)"
   ]
 }
