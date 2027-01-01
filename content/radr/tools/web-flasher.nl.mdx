@@ -1,35 +1,30 @@
 ---
-title: "RADR Web Flasher"
-description: "Installeer de huidige stabiele RADR-firmware via USB, of herstel een afstandsbediening die niet meer opstart."
+title: "Draadloze afstandsbediening repareren met een USB-kabel"
+description: "Installeer de software van uw draadloze afstandsbediening (RADR) opnieuw vanaf een computer, als hij niet start of niet via wifi wordt bijgewerkt."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Gebruik deze tool om RADR-firmware via USB-C te installeren of te herstellen, rechtstreeks vanuit de browser van een computer. De apparaatbibliotheek, de lijst met toys waar de RADR naar zoekt, komt dan ook mee.
+Met deze tool, ook wel web flasher genoemd, installeert u de software van uw draadloze afstandsbediening (RADR) opnieuw. Gebruik hem als de afstandsbediening niet meer start, als hij niet via wifi wordt bijgewerkt of als onze support u erom vraagt.
 
-Start de RADR bij **Settings > Update Device** na een paar seconden opnieuw op zonder **Up to Date** te melden? Of meldt hij **Update Complete**? Dan is zijn firmware te oud om via wifi bij te werken. Installeer hier één keer de huidige versie. Daarna werken updates via wifi.
+Start de afstandsbediening bij **Settings > Update Device** na een paar seconden opnieuw op zonder **Up to Date** te melden? Of meldt hij **Update Complete**? Dan is zijn software te oud om via wifi bij te werken. Installeer hier één keer de huidige versie. Daarna werken updates via wifi.
 
-<Callout type="info" title="Gebruik Chrome of Edge op een computer">
+Stop eerst het apparaat dat u met de afstandsbediening bedient, en zet het uit.
 
-Web Serial is niet beschikbaar in Safari, Firefox of mobiele browsers. Gebruik een USB-C-kabel die gegevens kan overdragen en sluit elke andere app die de seriële poort gebruikt.
+U hebt een computer met Chrome of Edge nodig, en een USB-C-kabel die ook gegevens doorgeeft. Veel kabels laden alleen op. Het werkt niet in Safari of Firefox, en ook niet op een telefoon.
 
-</Callout>
-
-## Voordat u verbinding maakt
-
-1. Stop het bediende apparaat en koppel het los.
-2. Zet de RADR aan.
-3. Gebruik een USB-datakabel, geen kabel die alleen oplaadt, en sluit hem indien mogelijk rechtstreeks op de computer aan.
-4. Houd het tabblad open en de kabel aangesloten totdat de tool meldt dat hij klaar is.
-
-Laat onder **Approved channel** de keuze **Production (Stable)** staan, tenzij de ondersteuning u om een andere vraagt. Ernaast staat de versie die wordt geïnstalleerd. Uw wifi en uw instellingen blijven op de RADR staan.
+De afstandsbediening houdt zijn wifi en zijn instellingen. De tool brengt ook de apparaatbibliotheek mee, de lijst met toys waar de afstandsbediening naar zoekt. U hoeft hier niet in te loggen.
 
 <DeviceFlasher device="radr" />
 
-## Controleren of herstellen
+## Na de installatie
 
-Zet de RADR na het flashen uit en weer aan en controleer of hij start en naar apparaten zoekt. Zijn versie toont hij niet. Is hij verbonden met wifi, dan staat er bij **Settings > Update Device** de melding **Up to Date** als u de nieuwste versie hebt. Verbind daarna uw OSSM of toy weer. Begin zonder opzetstuk op de laagste stand en controleer of u het apparaat kunt stoppen.
+De afstandsbediening start vanzelf opnieuw op en zoekt naar apparaten. Zijn versie toont hij niet. Is hij verbonden met wifi, dan staat er bij **Settings > Update Device** de melding **Up to Date** als u de nieuwste versie hebt.
 
-Staat er "Failed to initialize", dan hebt u waarschijnlijk een andere poort gekozen, niet de RADR. De poort van de RADR heeft **CP2102** of **CP210x** in de naam. **COM1** of een naam met **Bluetooth** is nooit de RADR. Controleer of de RADR aanstaat, kies **Back** en sluit het venster met de **X** in de hoek. Kies dan opnieuw **Connect & Flash** en daarna de juiste poort. De BOOT-knop die de melding noemt, hebt u niet nodig.
+Verbind daarna uw OSSM of toy weer. Begin zonder opzetstuk op de laagste stand en controleer of u het apparaat kunt stoppen.
 
-Verschijnt er geen serieel apparaat, sluit dan andere seriële tools, sluit de kabel opnieuw aan, probeer een andere datakabel of USB-poort en open Chrome of Edge opnieuw. Mislukt het flashen meerdere keren, stop dan en stuur de browser, het besturingssysteem, de gekozen versie en de laatste melding van de tool naar de [ondersteuning](https://www.researchanddesire.com/pages/contact-us).
+## Als het niet lukt
+
+Staat de afstandsbediening niet in de lijst van de browser, sluit de lijst dan zonder een poort te kiezen. Onder de knop vertelt **Staat je apparaat niet in de lijst?** u dan wat u kunt controleren: de kabel, de USB-poort en het stuurprogramma dat sommige computers nodig hebben.
+
+De tool zegt wat meestal helpt. Helpt dat ook niet, schrijf dan naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Stuur ons de melding die de tool toont en vertel ons welke computer en welke browser u gebruikt.

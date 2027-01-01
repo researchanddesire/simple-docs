@@ -1,50 +1,20 @@
 ---
 title: "OSSM Funscript Player"
-description: "Play a local video or MP3 and Funscript in sync over Web Bluetooth without uploading either file."
+description: "Play a video or an audio file, and your OSSM moves to the funscript that goes with it."
 ---
 
 import { OssmFunscriptPlayer } from "@repo/device-tools/ossm-funscript-player";
 
-Play a local video or MP3 and Funscript in sync over Web Bluetooth. A Funscript is a file with the movements for one particular video. Files remain in your browser and are not uploaded.
-
-1. Connect your OSSM to power. Wait until it has homed and its screen shows the menu.
-2. Choose your video or MP3, and the Funscript that goes with it.
-3. Select **Connect to OSSM** and choose your OSSM in the browser's list ([not there?](/ossm/tools/web-controller#not-in-the-list)). The OSSM's screen changes from the menu to **Streaming (beta)**. From now on, the line above **STOP** says what comes next.
-4. Start the video. The OSSM doesn't move yet, because **Max Speed** starts at 0.
-5. Raise **Max Speed** slowly, and the OSSM joins in.
+Play a video or an audio file, and your OSSM moves to the funscript that goes with it. A funscript is a file with the movements for one particular video. Both files stay on your device, and nothing is uploaded. Nothing at hand yet? Select **Load the example**: slow, short strokes for about a minute, without a picture or a sound. You need Chrome or Edge, on a computer or an Android phone.
 
 <Callout type="warn" title="Experimental tool">
 
-Use Chrome or Edge on a computer with Bluetooth. Begin with a low **Max Speed**, and never leave the OSSM unattended.
-
-**STOP**, at the bottom of the player, stops the OSSM and pauses the video. It also works while the OSSM homes. Holding the right knob on the Wired Remote stops it too. In an emergency, unplug the power supply. In full screen you only see the video: pause it there, or leave full screen to reach **STOP**.
-
-The video starts again when it ends, and the OSSM goes on with it. While the video is paused, the OSSM still moves when you change **Max Stroke Length** or **Max Depth**.
+Start at a low speed, and never leave the OSSM unattended. **STOP** stays in sight at the bottom while you are connected, and also works while the OSSM looks for both ends of its travel (homing). When you pause the video, the OSSM finishes its stroke and stands still. In an emergency, unplug the power supply.
 
 </Callout>
 
 <OssmFunscriptPlayer />
 
-## If the OSSM doesn't move
+Your OSSM isn't in the list that your browser shows? See [what helps](/ossm/tools/web-controller#not-in-the-list).
 
-- **Max Speed** is at 0. It goes back to 0 every time you connect, and after **STOP**.
-- The player says "Your OSSM is waiting". The OSSM waits in its menu after it has homed, and after you stopped it. Select **Go on**. If it homes now, wait until it is done and select **Go on** once more.
-- The player says "Turn the speed knob down". Turn the left knob on the Wired Remote all the way down.
-- The video pauses by itself, and the player says "The connection was lost". An up-to-date OSSM stops by itself then. With [firmware older than 1.0.80](/ossm#firmware-version), it can restart in the middle and home again. So keep clear until it stands still, and [install the current firmware](/ossm/tools/web-flasher), which helps against this. Select **Connect again**, then start the video.
-- The player says "The OSSM stopped with an error". [When Homing Goes Wrong](/ossm/homing) says what to check. Once the OSSM has restarted and homed, select **Connect again**.
-- "Failed to parse funscript" appears above the player. That file holds no movements. Choose the one whose name ends in `.funscript`.
-
-## What the settings do
-
-**Playback Settings** appears once you are connected. **Reverse** and **Simplified** are under the video. They pause it when you change them.
-
-| Setting | What it does |
-| --- | --- |
-| **Max Speed** | The highest speed the OSSM may reach. A low one makes quick strokes shorter |
-| **Max Stroke Length** | How long the longest stroke is. At 100 it goes from all the way out to **Max Depth** |
-| **Max Depth** | How far in the OSSM goes at most |
-| **Max Acceleration** | How abruptly the OSSM may change direction. Lower is gentler, and also makes quick strokes shorter |
-| **Device Buffer** | How far ahead the strokes are sent. More helps when the OSSM moves unevenly. With less, it stands still sooner after a pause |
-| **Time Offset** | Raise it if the OSSM is later than the video, lower it if it is earlier |
-| **Reverse** | In becomes out, and out becomes in |
-| **Simplified** | **ON** sends only the two ends of each stroke. **OFF** follows every point of the Funscript |
+The player says "Your OSSM reports a problem"? See [When Homing Goes Wrong](/ossm/homing).

@@ -9,7 +9,7 @@ So you've built your OSSM and you're wondering how to put it to good use! Let's 
 
 The OSSM comes with a bespoke 24V 5A DC power supply - this is what will power your machine during play.
 
-Here's how to connect your OSSM to power. Begin at the OSSM, and plug into the wall last. The other way round, the plug can spark when you push it into the OSSM:
+Here's how to connect your OSSM to power. Begin at the OSSM, and plug into the wall last. The other way round, the plug can spark when you push it into the OSSM.
 
 1. Pull the small green adapter off the barrel jack of the power supply, if there is one. You don't need it
 ![OSSM power supply, with labels for the barrel jack that goes into the OSSM and the socket plug that goes into the wall](../img/power-supply-annotated.png)
@@ -49,7 +49,7 @@ You can control your OSSM using one of three different remote types:
 
   1. Wired Remote ![Wired Remote: a small screen between two large knobs](../img/wired-remote.png)
   2. Wireless Remote (RADR) ![Wireless Remote: a screen between two knobs, with three buttons below the screen and two bumpers on top](../img/wireless-remote-unannotated.png)
-  3. Web Controller ![Web Controller: a STOP button, sliders for speed, stroke, depth and sensation, and a list of patterns](../img/web-controller-play-interface.png)
+  3. Web Controller ![Web Controller: sliders for speed, sensation, stroke length and depth, buttons for the patterns, and a wide STOP button at the bottom](../img/web-controller-play-interface.png)
 
 One of them is enough, and each of them works with every OSSM. You can add another remote at any time.
 
@@ -63,7 +63,7 @@ With some other apps, it's the other way round: the left knob limits their speed
 
 </Callout>
 
-If your OSSM has an [OSSM Hat](/ossm/hat), all three can also [limit its force](/ossm/hat#set-a-force-limit).
+If your OSSM has an [OSSM Hat](/ossm/hat), all three can also limit its force.
 
 Please note that the OSSM will home when:
 
@@ -171,11 +171,13 @@ The [Web Controller](/ossm/tools/web-controller) allows you to control your OSSM
 
 1. Connect your OSSM to power and let it home
 2. Open the Web Controller, select **Connect**, choose your OSSM in the browser's device list, and select **Pair**
-3. Select **Simple Penetration** or **Stroke Engine**, then raise **Speed** slowly
+3. Choose **Simple Penetration** or **Stroke Engine**, then raise **Speed** slowly
 
-**STOP** stops the OSSM, also while it homes, and returns it to its menu. If you close the page or lose the connection, an up-to-date OSSM stops by itself, but a homing that has begun goes on to its end. The Web Controller cannot change your OSSM's WiFi settings; to connect your OSSM to WiFi, see [Connecting Your Device to WiFi](#connecting-your-device-to-wifi). The interface for the Web Controller looks like this:
+**STOP** stays in sight at the bottom while you are connected. It stops the OSSM, also while it homes, and returns it to its menu. If you close the page or lose the connection, an up-to-date OSSM stops by itself, but a homing that has begun goes on to its end. The Web Controller cannot change your OSSM's WiFi settings; to connect your OSSM to WiFi, see [Connecting Your Device to WiFi](#connecting-your-device-to-wifi). The interface for the Web Controller looks like this:
 
-  ![Web Controller: a STOP button, sliders for speed, stroke, depth and sensation, and a list of patterns](../img/web-controller-play-interface.png)
+  ![Web Controller: sliders for speed, sensation, stroke length and depth, buttons for the patterns, and a wide STOP button at the bottom](../img/web-controller-play-interface.png)
+
+If your OSSM is [connected to your account](/dashboard/first-setup#ossm), the controller is in the [R+D Dashboard](https://dashboard.researchanddesire.com) too: open **OSSM** in the menu and select **Open the controller**.
 
 <Callout type="warning" title={"The Web Controller is not supported on iOS devices, nor is it supported on Firefox or Safari browsers."} />
 
@@ -187,7 +189,7 @@ Patterns provide you with a more exciting, spontaneous way to play with your OSS
 
 - Wireless Remote accesses patterns through the "Patterns" selection
 
-- Web Controller accesses patterns through the "Pattern" dropdown
+- Web Controller shows the patterns under "Pattern" once you have chosen "Stroke Engine"
 
 Below is a list of the patterns that come with the device and a description of what they do:
 
@@ -235,16 +237,15 @@ If you select **Pairing** or **Update** while the OSSM is not connected to WiFi,
 
 ### WiFi Setup Option #2 (R+D Dashboard)
 
-If you are pairing your OSSM with your R+D Dashboard account using Chrome or Edge, the Dashboard can send your WiFi details to the OSSM over Bluetooth:
+The [R+D Dashboard](https://dashboard.researchanddesire.com) can send your WiFi details to the OSSM over Bluetooth, and pair it with your account in one go. You need Chrome or Edge, on a computer or an Android phone.
 
 1. Connect your OSSM to power and let it home. Don't start a mode yet: while one is open, the OSSM takes no new network
-2. In the R+D Dashboard, open [Device settings](https://dashboard.researchanddesire.com/app/settings), select "Pair an OSSM", then open the "Auto (Bluetooth)" tab
-3. Select "Scan for OSSM" and choose your OSSM in the browser's device list
-4. Choose your WiFi network or enter it manually, then select "Pair & Send WiFi"
+2. In the R+D Dashboard, open **Settings** → **My Devices**, select **Add a device**, and choose **OSSM**. If you have just made your account, the dashboard asks **What are you setting up?** by itself: choose **OSSM** there
+3. Select **Find my OSSM** and choose your OSSM in the browser's device list
+4. Type the name of your WiFi network exactly as your phone shows it, and its password. If you have saved networks in the dashboard, choose one of them, or **Another network** to type the name
+5. Select **Connect it to Wi-Fi**. Within about 30 seconds, your OSSM joins the network and is added to your account. If it was online before, the dashboard may ask for the code on its screen as well: [get the code](/dashboard/first-setup#ossm) from the OSSM's menu and type it there
 
-If no list opens when you select "Scan for OSSM", your browser can't use Bluetooth. Turn Bluetooth on in the settings of your computer or phone. Brave and Opera keep it off for all websites, so use Chrome or Edge instead.
-
-If your OSSM does not appear in the Bluetooth device list, see [what helps](/ossm/tools/web-controller#not-in-the-list), or use Option #1.
+If your OSSM does not appear in the browser's list, see [what helps](/ossm/tools/web-controller#not-in-the-list), or use Option #1. All the steps are in [set up your OSSM](/dashboard/first-setup#ossm).
 
 ### The Wireless Remote does not connect your OSSM to WiFi
 
@@ -262,22 +263,7 @@ If that page offers a **Share Wi-Fi** button and the remote itself is on WiFi, y
 
 You don't need an account to play. With one, the [R+D Dashboard](https://dashboard.researchanddesire.com) can [keep a record of your sessions](#looking-back-at-your-sessions).
 
-If you connected your OSSM to WiFi with [Option #2](#wifi-setup-option-2-rd-dashboard), it is in your account already. If not, pair it with the code on your remote:
-
-1. Connect your OSSM to WiFi with [Option #1](#wifi-setup-option-1-wired-remote)
-2. On the Wired Remote, turn the right knob to **Pairing** and press it. On the Wireless Remote, select **Pairing** in the **OSSM** tab of the main menu. The screen shows a code of six letters and numbers, and a QR code
-3. Scan the QR code with your phone's camera. The dashboard opens, asks you to sign in if you haven't yet, and shows the OSSM you scanned. Select **Pair OSSM**
-4. Leave the code on the screen of the remote. Within about ten seconds, it tells you that your OSSM is paired
-
-You can also type the code. Open [Device settings](https://dashboard.researchanddesire.com/app/settings) in the dashboard and select **Pair an OSSM**, or **Review OSSM tutorial** if you already have one. Then open the **Enter Code** tab, type the code and select **Pair device**.
-
-<Callout type="info" title={"If pairing doesn't work"}>
-
-- **The dashboard doesn't accept the code.** A code works for a few minutes only. Leave the page on the remote, select **Pairing** again, and use the new code.
-- **The remote shows no code and says that the OSSM is paired.** It belongs to an account already. Look for it under **Paired devices** in your [Device settings](https://dashboard.researchanddesire.com/app/settings). If it isn't there, it belongs to another account, and the owner has to unpair it first.
-- **The remote says "Pairing Failed".** The line below says why. If the OSSM could not reach the server or the dashboard, check that your WiFi has internet. If it is low on memory ("Not enough memory"), unplug it and plug it in again, keep clear until it has homed, then try once more.
-
-</Callout>
+If you connected your OSSM to WiFi with [Option #2](#wifi-setup-option-2-rd-dashboard), it is in your account already, unless the dashboard asked for its code. In every other case, the dashboard needs the code on the screen of your remote. All the steps are in [set up your OSSM](/dashboard/first-setup#ossm).
 
 ## Mounting Your Toy
 
@@ -336,11 +322,13 @@ Unplugging always stops the OSSM. A remote may not: while the OSSM homes, the Wi
 
 ## Looking Back at Your Sessions
 
-The [R+D Dashboard](https://dashboard.researchanddesire.com) can keep a record of your sessions. For that, your OSSM has to be [paired with your account](#pair-with-your-account) and on WiFi while you play.
+The [R+D Dashboard](https://dashboard.researchanddesire.com) can keep a record of your sessions. For that, your OSSM has to be [connected to your account](/dashboard/first-setup#ossm) and on WiFi while you play.
 
-1. Open your OSSM in the dashboard. The page shows your last session and your totals
-2. Select **Activity History** to see all your sessions, and how long each of them was
-3. Select **View data** beside a session to see its chart
+1. In the dashboard, open **OSSM** in the menu. The page shows your last sessions and your totals
+2. Select **History** to see every session, newest first
+3. Open a session to see how long it was, the number of strokes, the distance, the top speed, and a chart of the speed from start to end
+
+Speeds are in percent of the fastest your OSSM can go. If you have more than one OSSM, the list shows the sessions of all of them. A partner [who has access](/dashboard/partners) sees the same record.
 
 <Callout type="info" title={"Is a session missing?"}>
 
@@ -348,4 +336,3 @@ The [R+D Dashboard](https://dashboard.researchanddesire.com) can keep a record o
 - What you play without WiFi is not added later.
 
 </Callout>
-

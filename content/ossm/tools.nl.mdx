@@ -1,56 +1,51 @@
 ---
-title: "OSSM-firmware flashen of herstellen"
-description: "OSSM- of RADR-firmware voorbereiden, installeren, controleren en herstellen met de ondersteunde browsertools."
+title: "Tools voor uw OSSM"
+description: "De OSSM vanuit de browser bedienen, funscripts afspelen, een Gold Motor instellen, of de OSSM of de draadloze afstandsbediening repareren met een USB-kabel."
 ---
 
-Flash de firmware om een apparaat te herstellen, wanneer bijwerken via wifi niet lukt, of wanneer onze ondersteuning u daarom vraagt. Voor dagelijks gebruik hoeft u niets te flashen.
+Deze tools werken in uw browser. U hebt er geen account voor nodig.
 
-## Kies het juiste gereedschap
+## Kies de juiste tool
 
-- [OSSM Web Flasher](/ossm/tools/web-flasher) voor de besturingskaart van de OSSM
-- [RADR Web Flasher](/radr/tools/web-flasher) voor de draadloze afstandsbediening
-- [OSSM Web Controller](/ossm/tools/web-controller) om de OSSM vanuit de browser te bedienen, zonder te flashen
-- [OSSM Funscript-speler](/ossm/tools/funscript-player) om lokale bestanden synchroon af te spelen
-- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) alleen voor ondersteunde motoren
+- [OSSM Web Controller](/ossm/tools/web-controller) om de OSSM vanuit de browser te bedienen
+- [OSSM Funscript-speler](/ossm/tools/funscript-player) om de OSSM te laten meebewegen met een video of een audiobestand
+- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) om een Gold Motor in te stellen, alleen voor ondersteunde motoren
+- [OSSM repareren met een USB-kabel](/ossm/tools/web-flasher), ook wel web flasher genoemd, om zijn software opnieuw te installeren
+- [Draadloze afstandsbediening repareren met een USB-kabel](/radr/tools/web-flasher) om de software van de afstandsbediening opnieuw te installeren
 
-## Vereisten
+Voor nieuwe versies hebt u geen kabel nodig. De OSSM installeert ze via wifi: kies **Update** in zijn menu. Alleen een OSSM met versie 1.0.34 of ouder heeft de kabel één keer nodig: via wifi kan hij de huidige versie niet krijgen, ook al staat er "No Update Available" op zijn scherm. [Zo vindt u uw versie](/ossm#firmware-version).
 
-- Chrome of Edge op een computer, met Web Serial
-- Een USB-datakabel, geen kabel die alleen oplaadt
-- Een stabiele stroomvoorziening van de computer en een ononderbroken USB-verbinding
-- De flasher voor precies uw apparaat
-- De naam en het wachtwoord van uw wifi, voor het geval dat u de wifi opnieuw moet instellen
+## Voor een reparatie
 
-<Callout type="error" title="Maak de machine veilig voordat u via USB flasht">
+U hebt nodig:
 
-Stop alle beweging, houd iedereen uit de buurt, koppel de voeding van de OSSM-motor los en sluit alleen de besturingskaart of de afstandsbediening aan via USB. Flash niet tijdens een sessie.
+- Een computer met Chrome of Edge
+- Een USB-kabel die ook gegevens doorgeeft. Veel kabels laden alleen op.
+- De naam en het wachtwoord van uw wifi, voor het geval dat het apparaat er daarna om vraagt
+
+<Callout type="error" title="Maak de OSSM eerst veilig">
+
+Stop alle beweging, haal de toy eraf en houd iedereen uit de buurt. Koppel dan de voeding van de OSSM los, en sluit die niet weer aan zolang de USB-kabel is aangesloten.
 
 </Callout>
 
-## Installeer stabiele firmware
+## Software installeren
 
-1. Open de flasher voor uw apparaat.
-2. Laat onder **Approved channel** de keuze **Production (Stable)** staan, tenzij de ondersteuning u om een andere vraagt. Ernaast staat de versie die wordt geïnstalleerd. Laat bij de OSSM ook **Official R+D firmware** staan.
-3. Kies **Connect & Flash** en daarna de seriële poort die verschijnt wanneer het apparaat is aangesloten. Die heet naar een chip in het apparaat: **CP2102 USB to UART Bridge Controller**, of een andere naam met **CP210x**. **COM1** of een naam met **Bluetooth** is niet uw apparaat.
-4. Bevestig het apparaat en de installatie. Verschijnt er een vakje **Erase device**, vink het dan niet aan: zo houdt het apparaat zijn wifi en instellingen. Trek de kabel niet los, sluit het tabblad niet en laat de computer niet in slaapstand gaan.
-5. Wacht tot het installatieprogramma meldt dat het klaar is.
+Open de pagina voor uw apparaat. De tool daar laat u elke stap zien. Hij zoekt zelf uit welke hardware in uw apparaat zit en neemt de versie die wij aanbevelen. De installatie duurt ongeveer twee minuten, en het apparaat houdt zijn wifi, zijn koppeling en zijn instellingen.
 
-## Controleer succes
+Kies alleen een andere versie als onze support u erom vraagt. Dat geldt ook voor alles op het apparaat wissen: daarna moet u het als een nieuw apparaat instellen.
 
-1. Koppel USB los, sluit de normale stroomvoorziening weer aan en start het apparaat opnieuw op. Zorg dat het bewegingsbereik vrij is.
-2. Controleer of het apparaat start. De OSSM toont bij het starten kort zijn firmwareversie, linksonder op het scherm van de bedrade afstandsbediening. De RADR toont zijn versie niet.
+## Controleer daarna het apparaat [#verify-success]
+
+1. Koppel de USB-kabel los. Houd de baan van de OSSM vrij en sluit dan zijn voeding weer aan. Hij beweegt vanzelf om de twee uiteinden van zijn baan te zoeken.
+2. Controleer of het apparaat start. De OSSM toont bij het starten kort zijn versie, linksonder op het scherm van de bedrade afstandsbediening. De draadloze afstandsbediening toont zijn versie niet.
 3. Stel wifi of de koppeling alleen opnieuw in als het apparaat daarom vraagt.
-4. Laat de OSSM zonder opzetstuk homen, probeer een langzame slag en controleer of u hem kunt stoppen voordat u hem gebruikt.
+4. Probeer een langzame slag zonder opzetstuk en controleer of u de OSSM kunt stoppen voordat u hem gebruikt.
 
-## Als het flashen mislukt [#if-flashing-fails]
+## Als het niet lukt
 
-- "Failed to initialize" betekent meestal dat u een andere poort hebt gekozen, niet uw apparaat. Lees [wat u dan doet](/ossm/tools/web-flasher#failed-to-initialize).
-- Weet u niet welke poort het is? Laat de lijst van de browser open, trek de USB-kabel los en sluit hem weer aan. De poort die verdwijnt en terugkomt, is uw apparaat.
-- Verschijnt er geen nieuwe poort in de lijst van de browser, sluit de lijst dan zonder een poort te kiezen. De pagina vertelt u dan in het Engels wat u kunt controleren, met links naar de USB-stuurprogramma's die sommige computers nodig hebben.
-- Probeer een andere datakabel of een poort rechtstreeks op de computer; vermijd een hub zonder eigen voeding.
-- Op Linux kan de poort in de lijst staan en toch niet opengaan. Uw gebruiker heeft dan toegang tot seriële poorten nodig: vaak betekent dat dat u hem aan de groep `dialout` toevoegt en opnieuw op de computer inlogt.
-- Sluit andere tabbladen of programma's die de seriële poort gebruiken.
-- Probeer het nog één keer met **Production (Stable)**. Probeer niet het ene kanaal na het andere.
-- Start het apparaat niet meer of mislukt het flashen opnieuw, stop dan en schrijf naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Vermeld het apparaat, de versie die u wilde installeren, uw browser en besturingssysteem, de melding van het installatieprogramma en of u het apparaat hebt gewist.
+De tool zegt wat meestal helpt, bijvoorbeeld een andere kabel, een andere USB-poort of een stuurprogramma voor uw computer. Stopt een installatie halverwege, dan start het apparaat misschien niet. Installeer de software dan opnieuw: dat herstelt het.
 
-Browsers en firmwareversies veranderen. Laatst beoordeeld op 24 december 2026.
+Lukt het nog steeds niet, schrijf dan naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Vermeld het apparaat, de melding van de tool, de versie die u wilde installeren, uw computer en uw browser, en vertel ons of u het apparaat hebt gewist.
+
+Browsers en de software van apparaten veranderen. Laatst gecontroleerd op 24 december 2026.

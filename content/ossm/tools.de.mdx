@@ -1,56 +1,51 @@
 ---
-title: "OSSM-Firmware flashen oder wiederherstellen"
-description: "OSSM- oder RADR-Firmware mit den unterstützten Browser-Tools vorbereiten, installieren, prüfen und wiederherstellen."
+title: "Tools für Ihre OSSM"
+description: "OSSM im Browser steuern, Funscripts abspielen, einen Gold Motor einrichten oder die OSSM und die kabellose Fernbedienung mit einem USB-Kabel reparieren."
 ---
 
-Flashen Sie die Firmware, um ein Gerät wiederherzustellen, wenn ein Update über WLAN nicht geht oder wenn unser Support Sie dazu auffordert. Für den täglichen Gebrauch müssen Sie nichts flashen.
+Diese Tools laufen in Ihrem Browser. Sie brauchen dafür kein Konto.
 
-## Wählen Sie das richtige Werkzeug
+## Wählen Sie das richtige Tool
 
-- [OSSM Web Flasher](/ossm/tools/web-flasher) für die Steuerplatine des OSSM
-- [RADR Web Flasher](/radr/tools/web-flasher) für die kabellose Fernbedienung
-- [OSSM Web Controller](/ossm/tools/web-controller) zum Steuern im Browser, ohne zu flashen
-- [OSSM Funscript Player](/ossm/tools/funscript-player) zum synchronen Abspielen lokaler Dateien
-- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) nur für unterstützte Motoren
+- [OSSM Web Controller](/ossm/tools/web-controller), um die OSSM im Browser zu steuern
+- [OSSM Funscript Player](/ossm/tools/funscript-player), damit sich die OSSM passend zu einem Video oder einer Audiodatei bewegt
+- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming), um einen Gold Motor einzurichten, nur für unterstützte Motoren
+- [OSSM mit einem USB-Kabel reparieren](/ossm/tools/web-flasher), auch Web Flasher genannt, um ihre Software neu zu installieren
+- [Kabellose Fernbedienung mit einem USB-Kabel reparieren](/radr/tools/web-flasher), um die Software der Fernbedienung neu zu installieren
 
-## Anforderungen
+Für neue Versionen brauchen Sie kein Kabel. Die OSSM installiert sie über WLAN: Wählen Sie **Update** in ihrem Menü. Nur eine OSSM mit Version 1.0.34 oder älter braucht einmal das Kabel: Über WLAN bekommt sie die aktuelle Version nicht, auch wenn auf ihrem Bildschirm „No Update Available“ steht. [So finden Sie Ihre Version](/ossm#firmware-version).
 
-- Chrome oder Edge auf einem Computer, mit Web Serial
-- Ein USB-Datenkabel, kein reines Ladekabel
-- Eine stabile Stromversorgung des Computers und eine durchgehende USB-Verbindung
-- Der Flasher für genau Ihr Gerät
-- Name und Passwort Ihres WLANs, falls Sie das WLAN neu einrichten müssen
+## Vor einer Reparatur
 
-<Callout type="error" title="Machen Sie die Maschine sicher, bevor Sie über USB flashen">
+Sie brauchen:
 
-Stoppen Sie jede Bewegung, halten Sie alle Personen fern, trennen Sie die Stromversorgung des OSSM-Motors und schließen Sie nur die Steuerplatine oder die Fernbedienung über USB an. Flashen Sie nicht während einer Sitzung.
+- Einen Computer mit Chrome oder Edge
+- Ein USB-Kabel, das auch Daten überträgt. Viele Kabel laden nur.
+- Name und Passwort Ihres WLANs, falls das Gerät danach fragt
+
+<Callout type="error" title="Machen Sie die OSSM zuerst sicher">
+
+Stoppen Sie jede Bewegung, nehmen Sie das Toy ab und halten Sie alle Personen fern. Ziehen Sie dann das Netzteil der OSSM ab, und schließen Sie es nicht wieder an, solange das USB-Kabel angeschlossen ist.
 
 </Callout>
 
-## Stabile Firmware installieren
+## Software installieren
 
-1. Öffnen Sie den Flasher für Ihr Gerät.
-2. Lassen Sie unter **Approved channel** die Auswahl **Production (Stable)** stehen, sofern der Support Sie nicht um eine andere bittet. Daneben steht die Version, die installiert wird. Lassen Sie beim OSSM auch **Official R+D firmware** ausgewählt.
-3. Wählen Sie **Connect & Flash** und dann den seriellen Anschluss, der erscheint, wenn das Gerät angeschlossen ist. Er heißt nach einem Chip im Gerät: **CP2102 USB to UART Bridge Controller** oder ein anderer Name mit **CP210x**. **COM1** oder ein Name mit **Bluetooth** ist nicht Ihr Gerät.
-4. Bestätigen Sie das Gerät und die Installation. Wenn ein Kästchen **Erase device** erscheint, haken Sie es nicht an: So behält das Gerät sein WLAN und seine Einstellungen. Ziehen Sie das Kabel nicht ab, schließen Sie den Tab nicht und lassen Sie den Computer nicht in den Ruhezustand gehen.
-5. Warten Sie, bis das Installationsprogramm meldet, dass es fertig ist.
+Öffnen Sie die Seite für Ihr Gerät. Das Tool dort zeigt Ihnen jeden Schritt. Es findet selbst heraus, welche Hardware im Gerät steckt, und nimmt die Version, die wir empfehlen. Die Installation dauert etwa zwei Minuten, und das Gerät behält sein WLAN, seine Kopplung und seine Einstellungen.
 
-## Erfolg überprüfen
+Wählen Sie eine andere Version nur dann, wenn unser Support Sie darum bittet. Das gilt auch dafür, alles auf dem Gerät zu löschen: Danach müssen Sie es wie ein neues einrichten.
 
-1. Trennen Sie USB, schließen Sie die normale Stromversorgung wieder an und starten Sie das Gerät neu. Der Bewegungsbereich muss dabei frei sein.
-2. Prüfen Sie, ob das Gerät startet. Der OSSM zeigt beim Start kurz seine Firmware-Version, unten links auf dem Bildschirm der kabelgebundenen Fernbedienung. Die RADR zeigt ihre Version nicht an.
+## Prüfen Sie das Gerät danach [#verify-success]
+
+1. Ziehen Sie das USB-Kabel ab. Halten Sie den Weg der OSSM frei und schließen Sie dann ihr Netzteil wieder an. Sie bewegt sich von selbst, um die beiden Enden ihres Wegs zu suchen.
+2. Prüfen Sie, ob das Gerät startet. Die OSSM zeigt beim Start kurz ihre Version, unten links auf dem Bildschirm der kabelgebundenen Fernbedienung. Die kabellose Fernbedienung zeigt ihre Version nicht an.
 3. Richten Sie WLAN oder Kopplung nur dann neu ein, wenn das Gerät danach fragt.
-4. Lassen Sie den OSSM seine Referenzfahrt ohne Aufsatz machen, probieren Sie einen langsamen Hub und prüfen Sie, dass Sie ihn anhalten können, bevor Sie ihn benutzen.
+4. Probieren Sie einen langsamen Hub ohne Aufsatz und prüfen Sie, dass Sie die OSSM anhalten können, bevor Sie sie benutzen.
 
-## Wenn das Flashen fehlschlägt [#if-flashing-fails]
+## Wenn es nicht klappt
 
-- „Failed to initialize“ heißt meistens, dass Sie einen anderen Anschluss gewählt haben, nicht Ihr Gerät. Hier steht, [was dann zu tun ist](/ossm/tools/web-flasher#failed-to-initialize).
-- Sie wissen nicht, welcher Anschluss es ist? Lassen Sie die Liste des Browsers offen, ziehen Sie das USB-Kabel ab und stecken Sie es wieder ein. Der Anschluss, der verschwindet und wiederkommt, ist Ihr Gerät.
-- Wenn in der Liste des Browsers kein neuer Anschluss erscheint, schließen Sie die Liste, ohne einen Anschluss auszuwählen. Die Seite sagt Ihnen dann auf Englisch, was Sie prüfen können, mit Links zu den USB-Treibern, die manche Computer brauchen.
-- Versuchen Sie es mit einem anderen Datenkabel oder einem Anschluss direkt am Computer. Vermeiden Sie einen Hub ohne eigene Stromversorgung.
-- Unter Linux kann der Anschluss in der Liste stehen und sich trotzdem nicht öffnen lassen. Ihr Benutzer braucht dann Zugriff auf serielle Anschlüsse: Oft heißt das, ihn in die Gruppe `dialout` aufzunehmen und sich neu am Computer anzumelden.
-- Schließen Sie andere Tabs oder Programme, die den seriellen Anschluss benutzen.
-- Versuchen Sie es noch einmal mit **Production (Stable)**. Probieren Sie nicht einen Kanal nach dem anderen aus.
-- Wenn das Gerät nicht mehr startet oder das Flashen wieder fehlschlägt, hören Sie auf und schreiben Sie an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Nennen Sie das Gerät, die Version, die Sie installieren wollten, Ihren Browser und Ihr Betriebssystem, die Meldung des Installationsprogramms und ob Sie das Gerät gelöscht haben.
+Das Tool sagt Ihnen, was meistens hilft, zum Beispiel ein anderes Kabel, ein anderer USB-Anschluss oder ein Treiber für Ihren Computer. Wenn eine Installation mittendrin abbricht, startet das Gerät vielleicht nicht. Installieren Sie die Software dann noch einmal: Das behebt es.
 
-Browser und Firmware-Versionen ändern sich. Zuletzt überprüft am 24. Dezember 2026.
+Klappt es immer noch nicht, schreiben Sie an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Nennen Sie das Gerät, die Meldung des Tools, die Version, die Sie installieren wollten, Ihren Computer und Ihren Browser, und sagen Sie uns, ob Sie das Gerät gelöscht haben.
+
+Browser und Gerätesoftware ändern sich. Zuletzt überprüft am 24. Dezember 2026.

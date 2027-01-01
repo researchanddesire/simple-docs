@@ -1,32 +1,30 @@
 ---
-title: "Flasheur Web OSSM"
-description: "Installez par USB le micrologiciel stable actuel de l'OSSM, ou récupérez une carte de contrôle qui ne démarre plus."
+title: "Réparer l'OSSM avec un câble USB"
+description: "Réinstallez le logiciel de votre OSSM depuis un ordinateur, si elle ne démarre pas ou ne se met pas à jour par Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel de l'OSSM par USB, directement depuis le navigateur d'un ordinateur.
+Cet outil, aussi appelé « web flasher », réinstalle le logiciel de votre OSSM. Utilisez-le si l'OSSM ne démarre plus, si elle ne se met pas à jour par Wi-Fi ou si notre support vous le demande.
 
-Avec le micrologiciel 1.0.34 ou plus ancien, votre OSSM en a besoin une fois : par Wi-Fi, il ne peut pas recevoir la version actuelle, même si son écran affiche « No Update Available ». [Trouver votre version](/ossm#firmware-version).
+Avec la version 1.0.34 ou plus ancienne, votre OSSM en a besoin une fois : par Wi-Fi, elle ne peut pas recevoir la version actuelle, même si son écran affiche « No Update Available ». [Trouver votre version](/ossm#firmware-version).
 
-<Callout type="warn" title="Flashez uniquement lorsque ce guide ou notre assistance vous le demande">
+<Callout type="warn" title="Sécurisez d'abord l'OSSM">
 
-Utilisez Chrome ou Edge, un câble USB compatible données et une alimentation stable. Arrêtez l'OSSM et débranchez l'alimentation de son moteur avant de brancher l'USB.
+Arrêtez l'OSSM, retirez le jouet et éloignez-vous d'elle. Débranchez ensuite son alimentation, et ne la rebranchez pas tant que le câble USB est branché.
 
 </Callout>
 
-Le flashage remplace le micrologiciel installé. Si le programme d'installation affiche une case **Erase device**, ne la cochez pas : l'OSSM garde ainsi son Wi-Fi et ses réglages. Avant de continuer, lisez [Flasher ou récupérer le micrologiciel de l'OSSM](/ossm/tools) pour la préparation, la vérification et la marche à suivre en cas d'échec.
+Il vous faut un ordinateur avec Chrome ou Edge, et un câble USB qui transmet aussi les données. Beaucoup de câbles ne font que charger. Cela ne fonctionne ni avec Safari ou Firefox, ni sur un téléphone.
 
-Après la sélection du périphérique USB, l’outil mesure sa capacité de mémoire flash et sélectionne automatiquement le micrologiciel approuvé **4 Mo (V1)** ou **16 Mo (V2)** pour le canal choisi. Si la capacité ne peut pas être détectée ou si aucun programme d’installation compatible n’est disponible, l’opération s’arrête avant toute écriture du micrologiciel.
+Votre OSSM garde son Wi-Fi et ses réglages, et elle reste dans votre compte. Vous n'avez pas besoin de vous connecter ici.
 
 <DeviceFlasher device="ossm" />
 
-## Si « Failed to initialize » s'affiche [#failed-to-initialize]
+Ensuite, [vérifiez l'OSSM](/ossm/tools#verify-success) avant de l'utiliser à nouveau.
 
-Aucun OSSM n'a répondu sur le port choisi. Le plus souvent, c'était un autre port : la liste du navigateur montre tous les ports de votre ordinateur, et aucun ne s'appelle OSSM. Le vôtre est celui dont le nom contient **CP2102** ou **CP210x**. Il apparaît lorsque vous branchez le câble USB. **COM1** ou un nom avec **Bluetooth** n'est jamais l'OSSM.
+## Si cela ne fonctionne pas
 
-1. Sélectionnez **Back**, puis fermez la fenêtre avec le **X** dans le coin.
-2. Sélectionnez de nouveau **Connect & Flash** et choisissez le bon port.
-3. Si votre OSSM n'est pas dans la liste, ou si le message revient, suivez les points de [Si le flashage échoue](/ossm/tools#if-flashing-fails).
+Si votre OSSM n'apparaît pas dans la liste du navigateur, fermez la liste sans choisir de port. Sous le bouton, **Votre appareil n'est pas dans la liste ?** vous indique alors ce qu'il faut vérifier : le câble, le port USB et le pilote dont certains ordinateurs ont besoin.
 
-Le message parle aussi d'un bouton BOOT. L'OSSM n'en a pas, et il n'en a pas besoin.
+L'outil vous indique ce qui aide le plus souvent. Si cela ne suffit pas, écrivez à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Envoyez-nous le message que l'outil affiche et dites-nous quel ordinateur et quel navigateur vous utilisez.

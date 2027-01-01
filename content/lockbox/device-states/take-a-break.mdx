@@ -5,7 +5,7 @@ description: "The Break feature allows you to temporarily access your key for es
 
 ## Accessing the break feature
 
-To start a break, open the lock menu by pressing the right (Enter/Lock) button once while your device is locked. If the screen was dark, the first press only wakes it; press again.
+To start a break, open the lock menu by pressing the right (Lock/Enter) button once while your device is locked. If the screen was dark, the first press only wakes it; press again.
 
 <Callout type="warning" title={"Warning"}>
 
@@ -52,27 +52,27 @@ The screen shows **YOU ARE LATE!** for a moment. After that:
 - The history of your Lockbox shows a missed break, and your keyholder can see it.
 - If the lock has a time for a late return, that time is added to it.
 
-If your key is still outside, ask your keyholder to [open the Lockbox for another break](/lockbox/quick-start/keyholder-guide#open-the-lockbox-for-a-break). They can do that a minute after the last one. If you hold the key yourself, the next break is possible once the time between two breaks has passed. You can also end a test lock yourself in the dashboard.
+If your key is still outside, ask your keyholder to [open the Lockbox for another break](/lockbox/quick-start/keyholder-guide#open-the-lockbox-for-a-break). They can do that a minute after the last one. If you hold the key yourself, the next break is possible once the time between two breaks has passed. You can also end a practice lock yourself in the dashboard.
 
 ## Choose when breaks are possible
 
-Breaks are part of the settings of a lock. Turn on **Enable hygiene breaks** in your template and select the gear icon beside it. While a lock runs, your keyholder finds the same settings in **Modify session**.
+Breaks are part of the rules of a lock. In a [saved lock](/lockbox/quick-start/start-a-lock#save-a-lock-you-use-often), open **Breaks** under **Rules** and turn on **Allow breaks**. While a lock runs, your keyholder finds the same rules under **More** → **Rules of this lock** on the card of the Lockbox.
 
-**When the lockee can take a break** has two choices:
+The switch **Breaks on fixed days** decides when a break is possible:
 
-| Choice | When a break is possible |
+| Breaks on fixed days | When a break is possible |
 | --- | --- |
-| **Some time after the last break** | The wait (**Regularity**) starts when the last break ends. For the first break, it starts with the lock. |
-| **On fixed days of the week** | From the same time on each of the days that you choose, for example every Saturday from 7:00 AM. How late or how long the last break was makes no difference. |
+| **Off** | After the **Time between breaks**. It starts when the last break ends. For the first break, it starts with the lock. |
+| **On** | From the same time on each of the days that you choose, for example every Saturday from 9:00 AM. How late or how long the last break was makes no difference. |
 
 With fixed days:
 
 - **A break that isn't taken** stays possible until it is.
 - **An extra break** that your keyholder opens the Lockbox for doesn't move the days.
 - **The time zone** is a setting too. When the clocks change in spring or fall, the breaks stay at the same time of day.
-- **If the Lockbox is offline** when a break ends, it only learns the next day once it is online again.
+- **If the Lockbox is offline** when a break ends, the wait on its screen can be wrong until it is online again.
 
-A lock that is linked to Chaster doesn't have this choice, because Chaster decides when a break is possible.
+A lock that runs on Chaster has no fixed days, not even if its saved lock does. Chaster decides when a break is possible, so change it there.
 
 ## Break restrictions
 
@@ -86,15 +86,15 @@ Your current lock session doesn't have breaks enabled, so you can't start one yo
 
 <Callout type="info" title={"Too Soon for a Break"}>
 
-You've recently taken a break and must wait before taking another. The screen shows how long you need to wait. The waiting period (configured by your Keyholder) is measured from when your last break ended. With breaks [on fixed days of the week](#choose-when-breaks-are-possible), it lasts until the next of these days. Your Keyholder can open the Lockbox for you before that.
+You've recently taken a break and must wait before taking another. The screen shows how long you need to wait. The waiting period (configured by your Keyholder) is measured from when your last break ended. With breaks [on fixed days](#choose-when-breaks-are-possible), it lasts until the next of these days. Your Keyholder can open the Lockbox for you before that.
 
 </Callout>
 
 <Callout type="info" title={"My weekly break gets later every time"}>
 
-That's because the wait starts at the end of your last break. With a break every 7 days, the next one is possible 7 days after you pressed **End Break**, so it's always a little later than the time before.
+That's because the wait starts at the end of your last break. With 7 days between breaks, the next one is possible 7 days after you pressed **End Break**, so it's always a little later than the time before.
 
-To keep the same day and time, choose [**On fixed days of the week**](#choose-when-breaks-are-possible). Your Keyholder can do that while the lock runs, with **Modify session**. If you hold the key yourself, change it in your template before you start the next lock.
+To keep the same day and time, turn on [**Breaks on fixed days**](#choose-when-breaks-are-possible). Your Keyholder can do that while the lock is running: they select **More** on the card of your Lockbox, then **Rules of this lock** and **Breaks**. If you hold the key yourself, change it in your [saved lock](/lockbox/quick-start/start-a-lock#save-a-lock-you-use-often) before you start the next lock.
 
 </Callout>
 

@@ -1,32 +1,30 @@
 ---
-title: "OSSM Web Flasher"
-description: "Install the current stable OSSM firmware over USB, or recover a control board that doesn't start any more."
+title: "Repair Your OSSM with a USB Cable"
+description: "Install the software of your OSSM again from a computer, for when it doesn't start or doesn't update over Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Use this tool to install or recover OSSM firmware directly from a desktop browser over USB.
+This tool, also called the web flasher, installs the software of your OSSM again. Use it when the OSSM doesn't start any more, when it doesn't update over Wi-Fi, or when our support asks you to.
 
-With firmware 1.0.34 or older, your OSSM needs it once: over Wi-Fi it can't get the current version, even if its screen says "No Update Available". [Look up your version](/ossm#firmware-version).
+With version 1.0.34 or older, your OSSM needs it once: over Wi-Fi it can't get the current version, even if its screen says "No Update Available". [Look up your version](/ossm#firmware-version).
 
-<Callout type="warn" title="Flash only when this guide or our support tells you to">
+<Callout type="warn" title="Make the OSSM safe first">
 
-Use Chrome or Edge, a data-capable USB cable, and stable power. Stop the OSSM and disconnect its motor power before connecting USB.
+Stop the OSSM, take the toy off and move away from it. Then unplug its power supply, and leave it unplugged for as long as the USB cable is connected.
 
 </Callout>
 
-Flashing replaces the installed firmware. If the installer shows an **Erase device** box, leave it unchecked, so that your OSSM keeps its Wi-Fi and settings. Read [Flash or recover OSSM firmware](/ossm/tools) for preparation, success checks, and failure recovery before continuing.
+You need a computer with Chrome or Edge, and a USB cable that carries data. Many cables only charge. It doesn't work in Safari or Firefox, or on a phone.
 
-After you choose the USB device, the flasher measures its flash capacity and automatically selects the approved **4 MB (V1)** or **16 MB (V2)** firmware for your chosen channel. If the capacity cannot be detected or a matching installer is unavailable, flashing stops before any firmware is written.
+Your OSSM keeps its Wi-Fi and its settings, and it stays in your account. You don't have to sign in here.
 
 <DeviceFlasher device="ossm" />
 
-## If it says "Failed to initialize" [#failed-to-initialize]
+Afterwards, [check your OSSM](/ossm/tools#verify-success) before you use it again.
 
-No OSSM answered at the port that you chose. Usually it was another port: the browser's list shows every port of your computer, and none of them is called OSSM. Yours is the one with **CP2102** or **CP210x** in its name. It appears when you plug in the USB cable. **COM1** or a name with **Bluetooth** is never the OSSM.
+## If it doesn't work
 
-1. Select **Back**, then close the window with the **X** in its corner.
-2. Select **Connect & Flash** again and choose the right port.
-3. If your OSSM isn't in the list, or the message comes back, go through [If flashing fails](/ossm/tools#if-flashing-fails).
+If your OSSM isn't in the browser's list, or the list says "No compatible devices found", close the list without choosing a port. Below the button, **Your device isn't in the list?** then tells you what to check: the cable, the USB port, and the driver that some computers need.
 
-The message also speaks of a BOOT button. The OSSM has none, and it doesn't need one.
+The tool tells you what usually helps. If that doesn't help either, write to [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Send us the message that the tool shows, and tell us which computer and which browser you use.

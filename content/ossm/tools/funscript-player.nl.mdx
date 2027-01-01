@@ -1,50 +1,20 @@
 ---
 title: "OSSM Funscript-speler"
-description: "Speel een lokale video of mp3 en een Funscript synchroon af via Web Bluetooth, zonder de bestanden te uploaden."
+description: "Speel een video of audiobestand af, en uw OSSM beweegt mee met het funscript dat erbij hoort."
 ---
 
 import { OssmFunscriptPlayer } from "@repo/device-tools/ossm-funscript-player";
 
-Speel een lokale video of mp3 en een Funscript synchroon af via Web Bluetooth. Een Funscript is een bestand met de bewegingen voor één bepaalde video. De bestanden blijven in uw browser en worden niet geüpload.
-
-1. Sluit de OSSM aan op de stroom. Wacht tot hij klaar is met homen en zijn scherm het menu toont.
-2. Kies uw video of mp3 en het Funscript dat erbij hoort.
-3. Kies **Connect to OSSM** en daarna uw OSSM in de lijst van de browser ([staat hij er niet bij?](/ossm/tools/web-controller#not-in-the-list)). Op het scherm van de OSSM staat dan **Streaming (beta)** in plaats van het menu. Vanaf nu zegt de regel boven **STOP** in het Engels wat de volgende stap is.
-4. Start de video. De OSSM beweegt nog niet, want **Max Speed** begint bij 0.
-5. Verhoog **Max Speed** langzaam. Dan doet de OSSM mee.
+Speel een video of audiobestand af, en uw OSSM beweegt mee met het funscript dat erbij hoort. Een funscript is een bestand met de bewegingen voor één bepaalde video. Beide bestanden blijven op uw apparaat en er wordt niets geüpload. Hebt u nog niets bij de hand? Kies **Voorbeeld laden**: ongeveer een minuut lang langzame, korte slagen, zonder beeld en zonder geluid. U hebt Chrome of Edge nodig, op een computer of een Android-telefoon.
 
 <Callout type="warn" title="Experimenteel hulpmiddel">
 
-Gebruik Chrome of Edge op een computer met Bluetooth. Begin met een lage **Max Speed** en laat de OSSM nooit onbeheerd achter.
-
-**STOP**, onder aan de speler, stopt de OSSM en pauzeert de video, ook tijdens het homen. U stopt hem ook als u de rechterknop van de bedrade afstandsbediening ingedrukt houdt. Trek in een noodgeval de voeding los. Op volledig scherm ziet u alleen de video: pauzeer die daar, of verlaat het volledige scherm om bij **STOP** te komen.
-
-Aan het einde begint de video opnieuw, en de OSSM beweegt verder. Ook terwijl de video op pauze staat, beweegt de OSSM als u **Max Stroke Length** of **Max Depth** verandert.
+Begin met een lage snelheid en laat de OSSM nooit onbeheerd achter. **STOP** blijft onderaan in beeld zolang u verbonden bent, en werkt ook terwijl de OSSM de twee uiteinden van zijn baan zoekt (homen). Zet u de video op pauze, dan maakt de OSSM zijn slag af en staat hij stil. Trek in een noodgeval de voeding los.
 
 </Callout>
 
 <OssmFunscriptPlayer />
 
-## Als de OSSM niet beweegt
+Staat uw OSSM niet in de lijst van de browser? Lees [wat dan helpt](/ossm/tools/web-controller#not-in-the-list).
 
-- **Max Speed** staat op 0. Bij elke nieuwe verbinding en na **STOP** begint de regelaar weer op 0.
-- In de speler staat "Your OSSM is waiting". De OSSM wacht in zijn menu nadat hij klaar is met homen, en nadat u hem hebt gestopt. Kies **Go on**. Gaat hij nu homen, wacht dan tot hij klaar is en kies nog een keer **Go on**.
-- In de speler staat "Turn the speed knob down". Draai de linkerknop van de bedrade afstandsbediening helemaal terug.
-- De video pauzeert vanzelf en in de speler staat "The connection was lost". Een bijgewerkte OSSM stopt dan vanzelf. Met [oudere firmware dan 1.0.80](/ossm#firmware-version) kan hij middenin opnieuw opstarten en weer gaan homen. Blijf dus uit de buurt tot hij stilstaat, en [installeer de huidige firmware](/ossm/tools/web-flasher). Die helpt daartegen. Kies **Connect again** en start daarna de video.
-- In de speler staat "The OSSM stopped with an error". Op de pagina [When Homing Goes Wrong](/ossm/homing) (in het Engels) staat wat u kunt controleren. Kies **Connect again** zodra de OSSM opnieuw is opgestart en klaar is met homen.
-- Boven de speler staat "Failed to parse funscript". In dat bestand staan geen bewegingen. Kies het bestand waarvan de naam op `.funscript` eindigt.
-
-## Wat de instellingen doen
-
-**Playback Settings** verschijnt zodra u verbonden bent. **Reverse** en **Simplified** staan onder de video. Als u ze verandert, gaat die op pauze.
-
-| Instelling | Wat ze doet |
-| --- | --- |
-| **Max Speed** | De hoogste snelheid die de OSSM mag halen. Een lage maakt snelle slagen korter |
-| **Max Stroke Length** | Hoe lang de langste slag is. Bij 100 gaat hij van helemaal buiten tot **Max Depth** |
-| **Max Depth** | Hoe ver de OSSM hoogstens naar binnen gaat |
-| **Max Acceleration** | Hoe abrupt de OSSM van richting mag veranderen. Lager is zachter en maakt snelle slagen ook korter |
-| **Device Buffer** | Hoe ver vooruit de slagen worden verstuurd. Meer helpt als de OSSM ongelijkmatig beweegt. Met minder staat hij na een pauze sneller stil |
-| **Time Offset** | Verhoog die als de OSSM later is dan de video. Verlaag die als hij eerder is |
-| **Reverse** | In wordt uit, en uit wordt in |
-| **Simplified** | **ON** verstuurt alleen de twee uiteinden van elke slag. **OFF** volgt elk punt van het Funscript |
+Staat in de speler "Je OSSM meldt een probleem"? Lees de pagina [When Homing Goes Wrong](/ossm/homing) (in het Engels).

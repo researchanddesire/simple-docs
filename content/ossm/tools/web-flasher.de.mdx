@@ -1,32 +1,30 @@
 ---
-title: "OSSM Web Flasher"
-description: "Installieren Sie die aktuelle stabile OSSM-Firmware über USB, oder stellen Sie eine Steuerplatine wieder her, die nicht mehr startet."
+title: "OSSM mit einem USB-Kabel reparieren"
+description: "Installieren Sie die Software Ihrer OSSM vom Computer aus neu, wenn sie nicht startet oder sich nicht über WLAN aktualisiert."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Mit diesem Tool installieren oder erneuern Sie die Firmware des OSSM über USB, direkt im Browser eines Computers.
+Mit diesem Tool, auch Web Flasher genannt, installieren Sie die Software Ihrer OSSM neu. Das hilft, wenn die OSSM nicht mehr startet, wenn sie sich nicht über WLAN aktualisiert oder wenn unser Support Sie darum bittet.
 
-Mit Firmware 1.0.34 oder älter braucht Ihr OSSM es einmal: Über WLAN bekommt er die aktuelle Version nicht, auch wenn auf seinem Bildschirm „No Update Available“ steht. [So finden Sie Ihre Version](/ossm#firmware-version).
+Mit Version 1.0.34 oder älter braucht Ihre OSSM es einmal: Über WLAN bekommt sie die aktuelle Version nicht, auch wenn auf ihrem Bildschirm „No Update Available“ steht. [So finden Sie Ihre Version](/ossm#firmware-version).
 
-<Callout type="warn" title="Nur flashen, wenn diese Anleitung oder unser Support Sie dazu auffordert">
+<Callout type="warn" title="Machen Sie die OSSM zuerst sicher">
 
-Verwenden Sie Chrome oder Edge, ein datenfähiges USB-Kabel und eine stabile Stromversorgung. Halten Sie den OSSM an und trennen Sie die Stromversorgung des Motors, bevor Sie USB anschließen.
+Halten Sie die OSSM an, nehmen Sie das Toy ab und gehen Sie auf Abstand. Ziehen Sie dann ihr Netzteil ab, und schließen Sie es nicht wieder an, solange das USB-Kabel angeschlossen ist.
 
 </Callout>
 
-Das Flashen ersetzt die installierte Firmware. Wenn das Installationsprogramm ein Kästchen **Erase device** zeigt, haken Sie es nicht an: So behält der OSSM sein WLAN und seine Einstellungen. Lesen Sie zuerst [OSSM-Firmware flashen oder wiederherstellen](/ossm/tools). Dort stehen die Vorbereitung, die Prüfung danach und was Sie tun können, wenn etwas fehlschlägt.
+Sie brauchen einen Computer mit Chrome oder Edge und ein USB-Kabel, das auch Daten überträgt. Viele Kabel laden nur. Mit Safari oder Firefox geht es nicht, und auch nicht auf einem Handy.
 
-Nach der Auswahl des USB-Geräts misst der Flasher dessen Flash-Speicher und wählt automatisch die freigegebene Firmware für **4 MB (V1)** oder **16 MB (V2)** im gewählten Kanal. Wenn die Kapazität nicht erkannt wird oder kein passendes Installationspaket verfügbar ist, stoppt der Vorgang, bevor Firmware geschrieben wird.
+Ihre OSSM behält ihr WLAN und ihre Einstellungen, und sie bleibt in Ihrem Konto. Sie müssen sich hier nicht anmelden.
 
 <DeviceFlasher device="ossm" />
 
-## Wenn „Failed to initialize“ erscheint [#failed-to-initialize]
+[Prüfen Sie die OSSM danach](/ossm/tools#verify-success), bevor Sie sie wieder benutzen.
 
-Am gewählten Anschluss hat kein OSSM geantwortet. Meistens war es ein anderer Anschluss: Die Liste des Browsers zeigt alle Anschlüsse Ihres Computers, und keiner davon heißt OSSM. Ihrer ist der mit **CP2102** oder **CP210x** im Namen. Er erscheint, wenn Sie das USB-Kabel einstecken. **COM1** oder ein Name mit **Bluetooth** ist nie der OSSM.
+## Wenn es nicht klappt
 
-1. Wählen Sie **Back** und schließen Sie das Fenster dann mit dem **X** in der Ecke.
-2. Wählen Sie noch einmal **Connect & Flash** und dann den richtigen Anschluss.
-3. Steht Ihr OSSM nicht in der Liste oder kommt die Meldung wieder, gehen Sie die Punkte unter [Wenn das Flashen fehlschlägt](/ossm/tools#if-flashing-fails) durch.
+Steht Ihre OSSM nicht in der Liste des Browsers, schließen Sie die Liste, ohne einen Anschluss auszuwählen. Unter dem Knopf sagt Ihnen **Das Gerät steht nicht in der Liste?** dann, was Sie prüfen können: das Kabel, den USB-Anschluss und den Treiber, den manche Computer brauchen.
 
-Die Meldung spricht auch von einer BOOT-Taste. Der OSSM hat keine, und er braucht auch keine.
+Das Tool sagt Ihnen, was meistens hilft. Wenn auch das nicht hilft, schreiben Sie an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Schicken Sie uns die Meldung, die das Tool anzeigt, und sagen Sie uns, welchen Computer und welchen Browser Sie benutzen.

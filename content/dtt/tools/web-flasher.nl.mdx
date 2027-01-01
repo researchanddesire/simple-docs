@@ -1,36 +1,36 @@
 ---
-title: "DTT Web Flasher"
-description: "Installeer of herstel stabiele Deep Throat Trainer-firmware via USB met een ondersteunde desktopbrowser."
+title: "Trainer repareren met een USB-kabel"
+description: "Installeer de software van uw Deepthroat Trainer opnieuw vanaf een computer, als hij niet start of niet via wifi wordt bijgewerkt."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Gebruik deze tool om de firmware van de Deep Throat Trainer opnieuw te installeren, vanuit de browser van een computer en met een USB-kabel. Beëindig eerst uw sessie en haal het speelgoed eraf voordat u de Trainer aansluit.
+Met deze tool, ook wel web flasher genoemd, installeert u de software van uw Trainer opnieuw. Gebruik hem als de Trainer niet meer start, als hij niet via wifi wordt bijgewerkt of als onze support u erom vraagt.
 
-<Callout type="info" title="Gebruik Chrome of Edge op een desktopcomputer">
+<Callout type="info" title="Dit hebt u nodig">
 
-Sluit de Trainer aan met een data-compatibele USB-kabel. Web Serial is niet beschikbaar in Safari, Firefox of mobiele browsers. Trainers die vóór 1 juli 2025 zijn aangeschaft, kunnen niet via USB worden geflasht. Zij krijgen updates alleen via wifi.
+- Een computer met Chrome of Edge. Het werkt niet in Safari of Firefox, en ook niet op een telefoon.
+- Een USB-C-kabel die ook gegevens doorgeeft. Veel kabels laden alleen op.
+- Een Trainer die op of na 1 juli 2025 is gekocht. Oudere kunt u zo niet repareren. [Schrijf ons](https://www.researchanddesire.com/pages/contact-us) in dat geval.
 
 </Callout>
 
-## Voordat u gaat flashen
-
-- Gebruik Chrome of Edge op een desktopcomputer.
-- Gebruik een USB-C-kabel die geschikt is voor data; met een kabel die alleen oplaadt lukt het niet.
-- Laat **Production (Stable)** staan, tenzij de ondersteuning u om een andere keuze vraagt.
-- De Trainer houdt zijn koppeling, wifi, kalibratie en instellingen. Er wordt niets gewist.
-- Houd de computer wakker en de kabel aangesloten tot voltooiing.
-
-## Verifieer en herstel
-
-Koppel na de installatie de USB-kabel los, zet de Trainer uit en weer aan en wacht tot "Getting ready..." verdwenen is. Controleer vóór een sessie op het scherm of het juiste speelgoed en de juiste sjabloon geladen zijn.
-
-Staat er "Failed to initialize", dan hebt u waarschijnlijk een andere poort gekozen, niet de Trainer. De poort van de Trainer heeft meestal **CP2102** of **CP210x** in de naam. **COM1** of een naam met **Bluetooth** is nooit de Trainer. Kies **Back** en sluit het venster met de **X** in de hoek. Kies dan opnieuw **Connect & Flash** en daarna de juiste poort. De BOOT-knop die de melding noemt, hebt u niet nodig.
-
-Verschijnt er geen nieuwe poort in de lijst van de browser, probeer dan een andere datakabel of USB-poort. Helpt dat niet, sluit de lijst dan zonder een poort te kiezen. De pagina vertelt u dan in het Engels wat u nog kunt controleren, met links naar de USB-stuurprogramma's die sommige computers nodig hebben.
-
-Start de Trainer na de installatie niet op, installeer de firmware dan nog één keer. Start hij dan nog steeds niet, of mislukt de installatie herhaaldelijk, stop dan en stuur een e-mail naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) met de aankoopdatum van de hardware, browser, besturingssysteem, geselecteerd kanaal en installatiebericht.
-
-Er zijn twee uitvoeringen van de Trainer, V1 en V2. De tool herkent welke is aangesloten en kiest zelf de juiste firmware. Lukt dat niet, dan stopt hij voordat er iets op de Trainer verandert.
+Stop eerst uw sessie en haal de toy eraf. Uw Trainer houdt zijn Trainer ID, zijn wifi, zijn kalibratie en zijn instellingen, en hij blijft in uw account. U hoeft hier niet in te loggen.
 
 <DeviceFlasher device="dtt" />
+
+## Na de installatie
+
+De Trainer start vanzelf opnieuw op en u kunt de kabel loskoppelen. Controleer voordat u weer traint of hij uw training en uw toy toont.
+
+## Als het niet lukt
+
+Staat uw Trainer niet in de lijst van de browser, sluit de lijst dan zonder een poort te kiezen. Onder de knop vertelt **Staat je apparaat niet in de lijst?** u dan wat u kunt controleren: de kabel, de USB-poort en het stuurprogramma dat sommige computers nodig hebben.
+
+De tool zegt wat meestal helpt. Start de Trainer na de installatie niet op, installeer de software dan nog één keer.
+
+Helpt dat ook niet, schrijf dan naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) en vertel ons:
+
+- welke melding de tool toont
+- wanneer u uw Trainer hebt gekocht
+- welke computer en welke browser u gebruikt

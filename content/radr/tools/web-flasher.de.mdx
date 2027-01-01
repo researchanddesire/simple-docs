@@ -1,35 +1,30 @@
 ---
-title: "RADR Web Flasher"
-description: "Installieren Sie die aktuelle stabile RADR-Firmware über USB, oder stellen Sie eine Fernbedienung wieder her, die nicht mehr startet."
+title: "Kabellose Fernbedienung mit einem USB-Kabel reparieren"
+description: "Installieren Sie die Software Ihrer kabellosen Fernbedienung (RADR) vom Computer aus neu, wenn sie nicht startet oder sich nicht über WLAN aktualisiert."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Mit diesem Tool installieren oder erneuern Sie die Firmware der RADR über USB-C, direkt im Browser eines Computers. Dabei kommt auch die Gerätebibliothek mit, die Liste der Toys, nach denen die RADR sucht.
+Mit diesem Tool, auch Web Flasher genannt, installieren Sie die Software Ihrer kabellosen Fernbedienung (RADR) neu. Das hilft, wenn die Fernbedienung nicht mehr startet, wenn sie sich nicht über WLAN aktualisiert oder wenn unser Support Sie darum bittet.
 
-Startet die RADR bei **Settings > Update Device** nach ein paar Sekunden neu, ohne **Up to Date** zu melden? Oder meldet sie **Update Complete**? Dann ist ihre Firmware zu alt für Updates über WLAN. Installieren Sie hier einmal die aktuelle. Danach funktionieren Updates über WLAN.
+Startet die Fernbedienung bei **Settings > Update Device** nach ein paar Sekunden neu, ohne **Up to Date** zu melden? Oder meldet sie **Update Complete**? Dann ist ihre Software zu alt für Updates über WLAN. Installieren Sie hier einmal die aktuelle. Danach funktionieren Updates über WLAN.
 
-<Callout type="info" title="Verwenden Sie Chrome oder Edge auf einem Computer">
+Halten Sie vorher das Gerät an, das Sie mit der Fernbedienung steuern, und schalten Sie es aus.
 
-Web Serial gibt es nicht in Safari, Firefox oder Browsern auf dem Handy. Verwenden Sie ein datenfähiges USB-C-Kabel und schließen Sie alle anderen Apps, die den seriellen Anschluss benutzen.
+Sie brauchen einen Computer mit Chrome oder Edge und ein USB-C-Kabel, das auch Daten überträgt. Viele Kabel laden nur. Mit Safari oder Firefox geht es nicht, und auch nicht auf einem Handy.
 
-</Callout>
-
-## Vor dem Verbinden
-
-1. Halten Sie das gesteuerte Gerät an und trennen Sie es.
-2. Schalten Sie die RADR ein.
-3. Verwenden Sie ein USB-Datenkabel, kein reines Ladekabel, und schließen Sie es möglichst direkt am Computer an.
-4. Lassen Sie den Tab geöffnet und das Kabel angeschlossen, bis das Tool meldet, dass es fertig ist.
-
-Lassen Sie unter **Approved channel** die Auswahl **Production (Stable)** stehen, sofern der Support Sie nicht um eine andere bittet. Daneben steht die Version, die installiert wird. Ihr WLAN und Ihre Einstellungen bleiben auf der RADR.
+Die Fernbedienung behält ihr WLAN und ihre Einstellungen. Das Tool bringt auch die Gerätebibliothek mit, die Liste der Toys, nach denen die Fernbedienung sucht. Sie müssen sich hier nicht anmelden.
 
 <DeviceFlasher device="radr" />
 
-## Prüfen oder wiederherstellen
+## Nach der Installation
 
-Schalten Sie die RADR nach dem Flashen aus und wieder ein und prüfen Sie, ob sie startet und nach Geräten sucht. Ihre Version zeigt sie nicht an. Ist sie mit dem WLAN verbunden, steht unter **Settings > Update Device** die Meldung **Up to Date**, wenn Sie die neueste Version haben. Verbinden Sie danach Ihren OSSM oder Ihr Toy wieder. Beginnen Sie ohne Aufsatz mit der niedrigsten Einstellung und prüfen Sie, dass Sie das Gerät anhalten können.
+Die Fernbedienung startet von selbst neu und sucht nach Geräten. Ihre Version zeigt sie nicht an. Ist sie mit dem WLAN verbunden, steht unter **Settings > Update Device** die Meldung **Up to Date**, wenn Sie die neueste Version haben.
 
-Wenn „Failed to initialize“ erscheint, haben Sie wahrscheinlich einen anderen Anschluss gewählt, nicht die RADR. Ihr Anschluss hat **CP2102** oder **CP210x** im Namen. **COM1** oder ein Name mit **Bluetooth** ist nie die RADR. Prüfen Sie, ob die RADR eingeschaltet ist, wählen Sie **Back** und schließen Sie das Fenster mit dem **X** in der Ecke. Wählen Sie dann noch einmal **Connect & Flash** und den richtigen Anschluss. Die BOOT-Taste, von der die Meldung spricht, brauchen Sie nicht.
+Verbinden Sie danach Ihre OSSM oder Ihr Toy wieder. Beginnen Sie ohne Aufsatz mit der niedrigsten Einstellung, und prüfen Sie, dass Sie das Gerät anhalten können.
 
-Wenn kein serielles Gerät erscheint, schließen Sie andere serielle Tools, stecken Sie das Kabel neu ein, versuchen Sie es mit einem anderen Datenkabel oder USB-Anschluss und öffnen Sie Chrome oder Edge neu. Wenn das Flashen mehrmals fehlschlägt, hören Sie auf und schicken Sie dem [Support](https://www.researchanddesire.com/pages/contact-us) den Browser, das Betriebssystem, die gewählte Version und die letzte Meldung des Tools.
+## Wenn es nicht klappt
+
+Steht die Fernbedienung nicht in der Liste des Browsers, schließen Sie die Liste, ohne einen Anschluss auszuwählen. Unter dem Knopf sagt Ihnen **Das Gerät steht nicht in der Liste?** dann, was Sie prüfen können: das Kabel, den USB-Anschluss und den Treiber, den manche Computer brauchen.
+
+Das Tool sagt Ihnen, was meistens hilft. Wenn auch das nicht hilft, schreiben Sie an [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Schicken Sie uns die Meldung, die das Tool anzeigt, und sagen Sie uns, welchen Computer und welchen Browser Sie benutzen.

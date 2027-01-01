@@ -1,35 +1,30 @@
 ---
-title: "Flasheur Web RADR"
-description: "Installez par USB le micrologiciel stable actuel de la RADR, ou récupérez une télécommande qui ne démarre plus."
+title: "Réparer la télécommande sans fil avec un câble USB"
+description: "Réinstallez le logiciel de votre télécommande sans fil (RADR) depuis un ordinateur, si elle ne démarre pas ou ne se met pas à jour par Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel de la RADR par USB-C, directement depuis le navigateur d'un ordinateur. Il installe aussi la bibliothèque d'appareils, la liste des jouets que la RADR recherche.
+Cet outil, aussi appelé « web flasher », réinstalle le logiciel de votre télécommande sans fil (RADR). Utilisez-le si la télécommande ne démarre plus, si elle ne se met pas à jour par Wi-Fi ou si notre support vous le demande.
 
-Avec **Settings > Update Device**, votre RADR redémarre-t-elle au bout de quelques secondes sans afficher **Up to Date** ? Ou affiche-t-elle **Update Complete** ? Son micrologiciel est alors trop ancien pour se mettre à jour par Wi-Fi. Installez ici une fois la version actuelle. Ensuite, les mises à jour par Wi-Fi fonctionnent.
+Avec **Settings > Update Device**, la télécommande redémarre-t-elle au bout de quelques secondes sans afficher **Up to Date** ? Ou affiche-t-elle **Update Complete** ? Son logiciel est alors trop ancien pour se mettre à jour par Wi-Fi. Installez ici une fois la version actuelle. Ensuite, les mises à jour par Wi-Fi fonctionnent.
 
-<Callout type="info" title="Utilisez Chrome ou Edge sur un ordinateur">
+Arrêtez d'abord l'appareil que vous contrôlez avec la télécommande, puis éteignez-le.
 
-Web Serial n'est pas disponible dans Safari, Firefox ou les navigateurs mobiles. Utilisez un câble USB-C compatible données et fermez toute autre application qui utilise le port série.
+Il vous faut un ordinateur avec Chrome ou Edge, et un câble USB-C qui transmet aussi les données. Beaucoup de câbles ne font que charger. Cela ne fonctionne ni avec Safari ou Firefox, ni sur un téléphone.
 
-</Callout>
-
-## Avant de connecter la télécommande
-
-1. Arrêtez l'appareil contrôlé et déconnectez-le.
-2. Allumez la RADR.
-3. Utilisez un câble de données USB, et non un câble de charge uniquement, et branchez-le si possible directement sur l'ordinateur.
-4. Gardez l'onglet ouvert et le câble branché jusqu'à ce que l'outil indique qu'il a terminé.
-
-Sous **Approved channel**, gardez **Production (Stable)**, sauf si l'assistance vous demande un autre choix. La version qui sera installée est indiquée à côté. Votre Wi-Fi et vos réglages restent sur la RADR.
+La télécommande garde son Wi-Fi et ses réglages. L'outil installe aussi la bibliothèque d'appareils, la liste des jouets que la télécommande recherche. Vous n'avez pas besoin de vous connecter ici.
 
 <DeviceFlasher device="radr" />
 
-## Vérifier ou récupérer
+## Après l'installation
 
-Après le flashage, éteignez puis rallumez la RADR et vérifiez qu'elle démarre et recherche des appareils. Elle n'affiche pas sa version. Si elle est connectée au Wi-Fi, **Settings > Update Device** affiche **Up to Date** lorsque vous avez la dernière version. Reconnectez ensuite votre OSSM ou votre jouet. Commencez sans accessoire, au réglage le plus bas, et vérifiez que vous pouvez l'arrêter.
+La télécommande redémarre toute seule et recherche des appareils. Elle n'affiche pas sa version. Si elle est connectée au Wi-Fi, **Settings > Update Device** affiche **Up to Date** lorsque vous avez la dernière version.
 
-Si le message « Failed to initialize » s'affiche, vous avez probablement choisi un autre port, et non la RADR. Le nom de son port contient **CP2102** ou **CP210x**. **COM1** ou un nom avec **Bluetooth** n'est jamais la RADR. Vérifiez que la RADR est allumée, sélectionnez **Back** et fermez la fenêtre avec le **X** dans le coin. Sélectionnez ensuite de nouveau **Connect & Flash** et choisissez le bon port. Vous n'avez pas besoin du bouton BOOT dont parle le message.
+Reconnectez ensuite votre OSSM ou votre jouet. Commencez sans accessoire, au réglage le plus bas, et vérifiez que vous pouvez l'arrêter.
 
-Si aucun périphérique série n'apparaît, fermez les autres outils série, rebranchez le câble, essayez un autre câble de données ou un autre port USB, puis rouvrez Chrome ou Edge. Si le flashage échoue à plusieurs reprises, arrêtez et envoyez le navigateur, le système d'exploitation, la version sélectionnée et le dernier message de l'outil à [l'assistance](https://www.researchanddesire.com/pages/contact-us).
+## Si cela ne fonctionne pas
+
+Si la télécommande n'apparaît pas dans la liste du navigateur, fermez la liste sans choisir de port. Sous le bouton, **Votre appareil n'est pas dans la liste ?** vous indique alors ce qu'il faut vérifier : le câble, le port USB et le pilote dont certains ordinateurs ont besoin.
+
+L'outil vous indique ce qui aide le plus souvent. Si cela ne suffit pas, écrivez à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Envoyez-nous le message que l'outil affiche et dites-nous quel ordinateur et quel navigateur vous utilisez.

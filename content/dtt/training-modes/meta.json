@@ -1,10 +1,10 @@
 {
-  "title": "Training Modes",
+  "title": "The Four Exercises",
   "pages": [
     "[Overview](/dtt/training-modes)",
-    "[Repetition Mode](/dtt/training-modes/repetition)",
-    "[Endurance Mode](/dtt/training-modes/endurance)",
-    "[Freeform Mode](/dtt/training-modes/freeform)",
-    "[Bounce Mode](/dtt/training-modes/bounce)"
+    "[Repetition](/dtt/training-modes/repetition)",
+    "[Endurance](/dtt/training-modes/endurance)",
+    "[Freeform](/dtt/training-modes/freeform)",
+    "[Bounce](/dtt/training-modes/bounce)"
   ]
 }

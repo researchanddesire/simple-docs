@@ -1,32 +1,30 @@
 ---
-title: "OSSM Web Flasher"
-description: "Installeer de huidige stabiele OSSM-firmware via USB, of herstel een besturingskaart die niet meer opstart."
+title: "OSSM repareren met een USB-kabel"
+description: "Installeer de software van uw OSSM opnieuw vanaf een computer, als hij niet start of niet via wifi wordt bijgewerkt."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Gebruik deze tool om OSSM-firmware via USB te installeren of te herstellen, rechtstreeks vanuit de browser van een computer.
+Met deze tool, ook wel web flasher genoemd, installeert u de software van uw OSSM opnieuw. Gebruik hem als de OSSM niet meer start, als hij niet via wifi wordt bijgewerkt of als onze support u erom vraagt.
 
-Met firmware 1.0.34 of ouder heeft uw OSSM dit één keer nodig: via wifi kan hij de huidige versie niet krijgen, ook al staat er "No Update Available" op zijn scherm. [Zo vindt u uw versie](/ossm#firmware-version).
+Met versie 1.0.34 of ouder heeft uw OSSM dit één keer nodig: via wifi kan hij de huidige versie niet krijgen, ook al staat er "No Update Available" op zijn scherm. [Zo vindt u uw versie](/ossm#firmware-version).
 
-<Callout type="warn" title="Flash alleen als deze handleiding of onze ondersteuning u daarom vraagt">
+<Callout type="warn" title="Maak de OSSM eerst veilig">
 
-Gebruik Chrome of Edge, een USB-kabel die gegevens kan overdragen en een stabiele voeding. Stop de OSSM en koppel de motorvoeding los voordat u USB aansluit.
+Stop de OSSM, haal de toy eraf en ga bij hem vandaan. Koppel dan zijn voeding los, en sluit die niet weer aan zolang de USB-kabel is aangesloten.
 
 </Callout>
 
-Flashen vervangt de geïnstalleerde firmware. Toont het installatieprogramma een vakje **Erase device**, vink het dan niet aan: zo houdt de OSSM zijn wifi en instellingen. Lees eerst [OSSM-firmware flashen of herstellen](/ossm/tools). Daar staan de voorbereiding, de controle achteraf en wat u doet als het mislukt.
+U hebt een computer met Chrome of Edge nodig, en een USB-kabel die ook gegevens doorgeeft. Veel kabels laden alleen op. Het werkt niet in Safari of Firefox, en ook niet op een telefoon.
 
-Na het kiezen van het USB-apparaat meet de flasher de capaciteit van het flashgeheugen en kiest automatisch de goedgekeurde firmware voor **4 MB (V1)** of **16 MB (V2)** in het gekozen kanaal. Als de capaciteit niet kan worden gedetecteerd of er geen passend installatiepakket beschikbaar is, stopt het proces voordat firmware wordt geschreven.
+Uw OSSM houdt zijn wifi en zijn instellingen, en hij blijft in uw account. U hoeft hier niet in te loggen.
 
 <DeviceFlasher device="ossm" />
 
-## Als er "Failed to initialize" staat [#failed-to-initialize]
+[Controleer de OSSM daarna](/ossm/tools#verify-success) voordat u hem weer gebruikt.
 
-Op de gekozen poort heeft geen OSSM geantwoord. Meestal was het een andere poort: de lijst van de browser toont alle poorten van uw computer, en geen daarvan heet OSSM. De uwe is die met **CP2102** of **CP210x** in de naam. Die verschijnt wanneer u de USB-kabel aansluit. **COM1** of een naam met **Bluetooth** is nooit de OSSM.
+## Als het niet lukt
 
-1. Kies **Back** en sluit het venster daarna met de **X** in de hoek.
-2. Kies opnieuw **Connect & Flash** en daarna de juiste poort.
-3. Staat uw OSSM niet in de lijst of komt de melding terug, loop dan de punten onder [Als het flashen mislukt](/ossm/tools#if-flashing-fails) na.
+Staat uw OSSM niet in de lijst van de browser, sluit de lijst dan zonder een poort te kiezen. Onder de knop vertelt **Staat je apparaat niet in de lijst?** u dan wat u kunt controleren: de kabel, de USB-poort en het stuurprogramma dat sommige computers nodig hebben.
 
-De melding noemt ook een BOOT-knop. De OSSM heeft er geen, en heeft die ook niet nodig.
+De tool zegt wat meestal helpt. Helpt dat ook niet, schrijf dan naar [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Stuur ons de melding die de tool toont en vertel ons welke computer en welke browser u gebruikt.

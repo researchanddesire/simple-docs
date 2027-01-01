@@ -7,15 +7,11 @@ import { OssmBleController } from "@repo/device-tools/ossm-ble-controller";
 
 Control your OSSM from your browser, over Bluetooth. This works in Chrome and Edge, on a computer or an Android phone. It does not work in Safari or Firefox, or on an iPhone or iPad. You don't need an account.
 
-1. Connect your OSSM to power and let it home.
-2. Select **Connect** and choose your OSSM in the browser's list. [What if it isn't there?](#not-in-the-list)
-3. Select **Simple Penetration** or **Stroke Engine**, then raise **Speed** slowly.
-
 <Callout type="warn" title="Know how to stop it">
 
-**STOP**, above the controls, stops the OSSM, also while it homes. If you close this page or lose the connection, an up-to-date OSSM stops by itself, but a homing that has begun goes on to its end. With [firmware older than 1.0.80](/ossm#firmware-version), it can restart in the middle and home again. So keep clear until it stands still, and [install the current firmware](/ossm/tools/web-flasher). In an emergency, unplug the power supply.
+**STOP** stays in sight at the bottom while you are connected. It stops the OSSM, also while it looks for both ends of its travel (homing). If you close this page or lose the connection, an up-to-date OSSM stops by itself, but a homing that has begun goes on to its end. With [software older than 1.0.80](/ossm#firmware-version), it can restart in the middle and home again. So keep clear until it stands still, and [install the current software](/ossm/tools/web-flasher). In an emergency, unplug the power supply.
 
-If a Wired Remote is connected as well, you can also stop the OSSM by holding its right knob. Its left knob [doesn't limit the speed](/ossm/how-to-use#controlling-your-ossm) that you set here.
+If the wired remote is connected as well, you can also stop the OSSM by holding its right knob. Its left knob [doesn't limit the speed](/ossm/how-to-use#controlling-your-ossm) that you set here.
 
 </Callout>
 
@@ -23,18 +19,18 @@ If a Wired Remote is connected as well, you can also stop the OSSM by holding it
 
 ## If your OSSM isn't in the list [#not-in-the-list]
 
-Your OSSM takes only one Bluetooth connection at a time. While a Wireless Remote, another app or another browser tab is connected to it, nothing else can find it.
+Your OSSM takes only one Bluetooth connection at a time. While a wireless remote, another app or another browser tab is connected to it, nothing else can find it.
 
-1. Turn the Wireless Remote off, and close other apps and browser tabs that use the OSSM.
-2. Check that the OSSM has power, and wait until it has homed.
+1. Turn the wireless remote off, and close other apps and browser tabs that use the OSSM.
+2. Check that the OSSM has power, and wait until it has found both ends of its travel.
 3. Move your computer or phone closer to the OSSM.
 4. On an Android phone, the list may ask you for a permission, or to switch **Location** on. Allow both.
-5. Still not there? Unplug the OSSM for ten seconds, plug it in again and let it home. Then select **Connect** once more.
+5. Still not there? Unplug the OSSM for ten seconds, then plug it in again. Keep clear while it looks for both ends of its travel. Then select **Connect** once more.
 
-If that doesn't help, [install the current firmware with a USB cable](/ossm/tools/web-flasher). Very old versions have no Bluetooth.
+If that doesn't help, [install its software again with a USB cable](/ossm/tools/web-flasher). Very old versions have no Bluetooth.
 
-The Wired Remote can stay connected, because it has its own cable. Its menu shows whether the OSSM is free: with small dots beside the Bluetooth symbol, it can be found. Without the dots, something is connected to it already.
+The wired remote can stay connected, because it has its own cable. Its menu shows whether the OSSM is free: with small dots beside the Bluetooth symbol, it can be found. Without the dots, something is connected to it already.
 
-## If the OSSM stopped with an error
+## If your OSSM reports a problem
 
-[When Homing Goes Wrong](/ossm/homing) explains the messages on the screen of the Wired Remote, what to check, and what to go by if you don't have one. Once the OSSM has restarted and homed, select **Connect** again.
+[When Homing Goes Wrong](/ossm/homing) explains the messages on the screen of the wired remote, what to check, and what to go by if you don't have one. Once the OSSM has restarted and found both ends of its travel, select **Connect** again.

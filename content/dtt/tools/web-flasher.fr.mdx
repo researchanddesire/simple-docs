@@ -1,36 +1,36 @@
 ---
-title: "Flasheur Web DTT"
-description: "Installez ou récupérez par USB le micrologiciel stable du Deep Throat Trainer, dans un navigateur de bureau pris en charge."
+title: "Réparer le Trainer avec un câble USB"
+description: "Réinstallez le logiciel de votre Deepthroat Trainer depuis un ordinateur, s'il ne démarre pas ou ne se met pas à jour par Wi-Fi."
 ---
 
 import { DeviceFlasher } from "@repo/device-tools/device-flasher";
 
-Utilisez cet outil pour installer ou récupérer le micrologiciel du Deep Throat Trainer par USB, directement depuis le navigateur d'un ordinateur. Terminez votre séance et retirez le jouet avant de connecter le Trainer.
+Cet outil, aussi appelé « web flasher », réinstalle le logiciel de votre Trainer. Utilisez-le si le Trainer ne démarre plus, s'il ne se met pas à jour par Wi-Fi ou si notre support vous le demande.
 
-<Callout type="info" title="Utiliser Chrome ou Edge sur un ordinateur de bureau">
+<Callout type="info" title="Ce qu'il vous faut">
 
-Connectez le Trainer avec un câble USB compatible données. Web Serial n'est pas disponible dans Safari, Firefox ou les navigateurs mobiles. Les Trainers achetés avant le 1er juillet 2025 ne peuvent pas être flashés par USB. Ils reçoivent les mises à jour uniquement par Wi-Fi.
+- Un ordinateur avec Chrome ou Edge. Cela ne fonctionne ni avec Safari ou Firefox, ni sur un téléphone.
+- Un câble USB-C qui transmet aussi les données. Beaucoup de câbles ne font que charger.
+- Un Trainer acheté le 1er juillet 2025 ou après. Les plus anciens ne peuvent pas être réparés ainsi : dans ce cas, [écrivez-nous](https://www.researchanddesire.com/pages/contact-us).
 
 </Callout>
 
-## Avant de flasher
-
-- Utilisez Chrome ou Edge sur un ordinateur de bureau.
-- Utilisez un câble USB-C dont vous savez qu'il transmet les données ; un câble de charge uniquement ne suffit pas.
-- Gardez **Production (Stable)**, sauf si l'assistance vous demande un autre choix.
-- Le Trainer garde son association, son Wi-Fi, son étalonnage et ses réglages. Rien n'est effacé.
-- Gardez l'ordinateur éveillé et le câble connecté jusqu'à la fin.
-
-## Vérifier et récupérer
-
-Après l'installation, débranchez le câble USB, éteignez puis rallumez le Trainer et attendez que « Getting ready... » disparaisse. Avant une séance, vérifiez sur son écran que le bon jouet et le bon modèle sont chargés.
-
-Si le message « Failed to initialize » s'affiche, vous avez probablement choisi un autre port, et non le Trainer. Le nom de son port contient en général **CP2102** ou **CP210x**. **COM1** ou un nom avec **Bluetooth** n'est jamais le Trainer. Sélectionnez **Back** et fermez la fenêtre avec le **X** dans le coin. Sélectionnez ensuite de nouveau **Connect & Flash** et choisissez le bon port. Vous n'avez pas besoin du bouton BOOT dont parle le message.
-
-Si aucun nouveau port n'apparaît dans la liste du navigateur, essayez un autre câble de données ou un autre port USB. Si cela ne suffit pas, fermez la liste sans choisir de port. La page vous indique alors, en anglais, ce que vous pouvez encore vérifier, avec des liens vers les pilotes USB dont certains ordinateurs ont besoin.
-
-Si le Trainer ne démarre pas après l'installation, installez encore une fois le micrologiciel. S'il ne démarre toujours pas, ou si l'installation échoue à plusieurs reprises, arrêtez et écrivez à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) avec la date d'achat du matériel, le navigateur, le système d'exploitation, le canal sélectionné et le message de l'installateur.
-
-Il existe deux versions du Trainer, V1 et V2. L'outil reconnaît celle que vous avez branchée et choisit lui-même le bon micrologiciel. S'il n'y parvient pas, il s'arrête avant de modifier quoi que ce soit sur le Trainer.
+Terminez d'abord votre séance et retirez le jouet. Votre Trainer garde son Trainer ID, son Wi-Fi, son étalonnage et ses réglages, et il reste dans votre compte. Vous n'avez pas besoin de vous connecter ici.
 
 <DeviceFlasher device="dtt" />
+
+## Après l'installation
+
+Le Trainer redémarre tout seul et vous pouvez débrancher le câble. Avant de vous entraîner à nouveau, vérifiez qu'il affiche votre entraînement et votre jouet.
+
+## Si cela ne fonctionne pas
+
+Si votre Trainer n'apparaît pas dans la liste du navigateur, fermez la liste sans choisir de port. Sous le bouton, **Votre appareil n'est pas dans la liste ?** vous indique alors ce qu'il faut vérifier : le câble, le port USB et le pilote dont certains ordinateurs ont besoin.
+
+L'outil vous indique ce qui aide le plus souvent. Si le Trainer ne démarre pas après l'installation, installez encore une fois le logiciel.
+
+Si cela ne suffit pas, écrivez à [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) et indiquez-nous :
+
+- le message que l'outil affiche
+- quand vous avez acheté votre Trainer
+- quel ordinateur et quel navigateur vous utilisez

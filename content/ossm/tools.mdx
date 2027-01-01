@@ -1,56 +1,51 @@
 ---
-title: "Flash or Recover OSSM Firmware"
-description: "Prepare, install, verify, and recover OSSM or RADR firmware with the supported browser tools."
+title: "Tools for Your OSSM"
+description: "Control your OSSM from the browser, play funscripts, set up a Gold Motor, or repair your OSSM or wireless remote with a USB cable."
 ---
 
-Flash a device to recover it, when an update over Wi-Fi doesn't work, or when our support asks you to. Everyday control doesn't need it.
+These tools run in your browser. You don't need an account for them.
 
-## Choose the correct tool
+## Choose the right tool [#choose-the-correct-tool]
 
-- [OSSM web flasher](/ossm/tools/web-flasher) for the OSSM control board
-- [RADR web flasher](/radr/tools/web-flasher) for the wireless remote
-- [OSSM Web Controller](/ossm/tools/web-controller) for browser control without flashing
-- [OSSM Funscript Player](/ossm/tools/funscript-player) for local synchronized playback
-- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) only for supported motor configuration
+- [OSSM Web Controller](/ossm/tools/web-controller) to control the OSSM from the browser
+- [OSSM Funscript Player](/ossm/tools/funscript-player) to let the OSSM move along with a video or an audio file
+- [Gold Motor Programming Tool](/ossm/tools/gold-motor-programming) to set up a Gold Motor, only for supported motors
+- [Repair your OSSM with a USB cable](/ossm/tools/web-flasher), also called the web flasher, to install its software again
+- [Repair your wireless remote with a USB cable](/radr/tools/web-flasher) to install the software of the remote again
 
-## Requirements
+You don't need a cable for new versions. The OSSM installs them over Wi-Fi: see [Updating Your OSSM](/ossm/updating). Only an OSSM with version 1.0.34 or older needs the cable once: it can't get the current version over Wi-Fi, even if its screen says "No Update Available". [Look up your version](/ossm#firmware-version).
 
-- Desktop Chrome or Edge with Web Serial support
-- A USB data cable, not a charge-only cable
-- Stable computer power and an uninterrupted USB connection
-- The exact device selected in the flasher
-- Your Wi-Fi name and password, in case you have to set up Wi-Fi again
+## Before a repair [#requirements]
 
-<Callout type="error" title="Make the machine safe before USB flashing">
+You need:
 
-Stop all motion, move people clear, disconnect OSSM motor power, and connect only the control board or remote by USB. Do not flash during a session.
+- A computer with Chrome or Edge
+- A USB cable that carries data. Many cables only charge.
+- The name and the password of your Wi-Fi, in case the device asks for them afterwards
+
+<Callout type="error" title="Make the OSSM safe first">
+
+Stop all motion, take the toy off and move everybody away from the OSSM. Then unplug its power supply, and leave it unplugged for as long as the USB cable is connected.
 
 </Callout>
 
-## Install stable firmware
+## Install the software [#install-stable-firmware]
 
-1. Open the flasher for the exact device.
-2. Under **Approved channel**, keep **Production (Stable)** unless support asked you to use another one. The version that will be installed is shown next to it. For the OSSM, also keep **Official R+D firmware**.
-3. Select **Connect & Flash** and choose the serial port that appears when the device is connected. It has the name of a chip inside the device: **CP2102 USB to UART Bridge Controller**, or another name with **CP210x**. **COM1** or a name with **Bluetooth** is not your device.
-4. Confirm the device and installation. If you see an **Erase device** box, leave it unchecked, so that the device keeps its Wi-Fi and settings. Do not unplug, close the tab, or let the computer sleep.
-5. Wait for the installer to report completion.
+Open the page for your device. The tool there shows you every step. It finds out by itself which hardware your device has, and takes the version that we recommend. The installation takes about two minutes, and the device keeps its Wi-Fi, its pairing and its settings.
 
-## Verify success
+Choose another version, or erase everything on the device, only if our support asks you to. A device that was erased has to be set up like a new one.
 
-1. Disconnect USB, reconnect the normal power arrangement, and restart with the motion path empty.
-2. Confirm that the device starts. The OSSM shows its firmware version for a moment when it starts, in the bottom left corner of the Wired Remote's screen. The RADR does not show its version.
+## Check your device afterwards [#verify-success]
+
+1. Unplug the USB cable. Keep the way of the OSSM free, then plug its own power supply in again. It moves by itself to look for both ends of its travel.
+2. Check that the device starts. When it starts, the OSSM shows its version for a moment, in the bottom left corner of the Wired Remote's screen. The wireless remote doesn't show its version.
 3. Set up Wi-Fi or pairing again only if the device asks for it.
-4. For the OSSM, let it home with nothing attached, try a slow stroke, and check that you can stop it before you use it.
+4. Before you use the OSSM, try a slow stroke with nothing attached, and check that you can stop it.
 
-## If flashing fails
+## If it doesn't work [#if-flashing-fails]
 
-- "Failed to initialize" usually means that you chose another port, not your device. See [what to do then](/ossm/tools/web-flasher#failed-to-initialize).
-- Not sure which port it is? Leave the browser's list open, and unplug and reconnect the USB cable. The port that goes and comes back is your device.
-- If no new port appears in the browser's list, or the list says "No compatible devices found", close it without choosing one. The page then tells you what to check, with links to the USB drivers that some computers need.
-- Try another known data-capable cable or direct computer port; avoid an unpowered hub.
-- On Linux, the port can be in the list and still not open. Your user then needs access to serial ports: often that means joining the group `dialout`, and signing in to the computer again.
-- Close other tabs or programs using the serial port.
-- Try **Production (Stable)** once more. Do not try one channel after another.
-- If the device no longer starts or flashing fails again, stop and email [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us) with the device, the version you tried to install, your browser and operating system, the installer's message, and whether you erased the device.
+The tool tells you what usually helps, for example another cable, another USB port or a driver for your computer. If your device isn't in the browser's list, or the list says "No compatible devices found", close the list to see it. If an installation stopped halfway, the device may not start. Install the software again: that repairs it.
 
-Browsers and firmware versions change. Last reviewed 24 December 2026.
+If it still doesn't work, write to [support@researchanddesire.com](https://www.researchanddesire.com/pages/contact-us). Tell us which device it is, what the tool says, which version you wanted to install, which computer and which browser you use, and whether you erased the device.
+
+Browsers and device software change. Last reviewed 24 December 2026.

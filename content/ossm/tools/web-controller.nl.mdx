@@ -7,13 +7,9 @@ import { OssmBleController } from "@repo/device-tools/ossm-ble-controller";
 
 Bedien uw OSSM vanuit uw browser, via Bluetooth. Dat werkt met Chrome en Edge, op een computer of een Android-telefoon, maar niet met Safari of Firefox en niet op een iPhone of iPad. U hebt geen account nodig.
 
-1. Sluit de OSSM aan op de stroom en wacht tot hij klaar is met homen.
-2. Kies **Connect** en daarna uw OSSM in de lijst van de browser. [Wat als hij er niet bij staat?](#not-in-the-list)
-3. Kies **Simple Penetration** of **Stroke Engine** en verhoog **Speed** langzaam.
-
 <Callout type="warn" title="Weet hoe u hem stopt">
 
-**STOP**, boven de regelaars, stopt de OSSM, ook terwijl hij aan het homen is. Als u deze pagina sluit of de verbinding wegvalt, stopt een bijgewerkte OSSM vanzelf. Was hij al aan het homen, dan maakt hij dat eerst af. Met [oudere firmware dan 1.0.80](/ossm#firmware-version) kan hij middenin opnieuw opstarten en weer gaan homen. Blijf dus uit de buurt tot hij stilstaat, en [installeer de huidige firmware](/ossm/tools/web-flasher). Trek in een noodgeval de voeding los.
+**STOP** blijft onderaan in beeld zolang u verbonden bent. Daarmee stopt u de OSSM, ook terwijl hij de twee uiteinden van zijn baan zoekt (homen). Als u deze pagina sluit of de verbinding wegvalt, stopt een bijgewerkte OSSM vanzelf. Was hij al aan het homen, dan maakt hij dat eerst af. Met [oudere software dan 1.0.80](/ossm#firmware-version) kan hij middenin opnieuw opstarten en weer gaan homen. Blijf dus uit de buurt tot hij stilstaat, en [installeer de huidige software](/ossm/tools/web-flasher). Trek in een noodgeval de voeding los.
 
 </Callout>
 
@@ -24,15 +20,15 @@ Bedien uw OSSM vanuit uw browser, via Bluetooth. Dat werkt met Chrome en Edge, o
 Uw OSSM staat maar één Bluetooth-verbinding tegelijk toe. Zolang een draadloze afstandsbediening, een andere app of een ander browsertabblad ermee verbonden is, kan niets anders hem vinden.
 
 1. Zet de draadloze afstandsbediening uit en sluit andere apps en browsertabbladen die de OSSM gebruiken.
-2. Controleer of de OSSM stroom heeft en wacht tot hij klaar is met homen.
+2. Controleer of de OSSM stroom heeft en wacht tot hij de twee uiteinden van zijn baan heeft gevonden.
 3. Ga met uw computer of telefoon dichter bij de OSSM staan.
 4. Op een Android-telefoon vraagt de lijst u misschien om toestemming, of om de locatie in te schakelen. Sta beide toe.
-5. Staat hij er nog steeds niet bij? Haal de OSSM tien seconden van de stroom, sluit hem weer aan en laat hem homen. Kies dan nog een keer **Connect**.
+5. Staat hij er nog steeds niet bij? Haal de OSSM tien seconden van de stroom en sluit hem weer aan. Houd afstand terwijl hij de twee uiteinden van zijn baan zoekt. Kies dan nog een keer **Verbinden**.
 
-Helpt dat niet, [installeer dan de huidige firmware met een USB-kabel](/ossm/tools/web-flasher). Heel oude versies hebben geen Bluetooth.
+Helpt dat niet, [installeer zijn software dan opnieuw met een USB-kabel](/ossm/tools/web-flasher). Heel oude versies hebben geen Bluetooth.
 
 De bedrade afstandsbediening kan verbonden blijven, want die heeft een eigen kabel. Het menu op het scherm laat zien of de OSSM vrij is: met kleine puntjes naast het Bluetooth-symbool is hij te vinden. Zonder de puntjes is er al iets mee verbonden.
 
-## Als de OSSM met een fout is gestopt
+## Als uw OSSM een probleem meldt
 
-De Web Controller meldt dan "The OSSM stopped with an error". De pagina [When Homing Goes Wrong](/ossm/homing) (in het Engels) legt de foutmeldingen op het scherm uit, wat u kunt controleren en waar u op let zonder bedrade afstandsbediening. Kies weer **Connect** zodra de OSSM opnieuw is opgestart en klaar is met homen.
+De pagina [When Homing Goes Wrong](/ossm/homing) (in het Engels) legt de meldingen op het scherm van de bedrade afstandsbediening uit, wat u kunt controleren en waar u op let als u er geen hebt. Kies weer **Verbinden** zodra de OSSM opnieuw is opgestart en de twee uiteinden van zijn baan heeft gevonden.

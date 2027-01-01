@@ -1,120 +1,104 @@
 ---
 title: "Chaster Setup"
-description: "Connect your accounts and test an empty Lockbox before using Chaster to hold your keys."
+description: "Connect your Chaster account, so that your Lockbox keeps the key for a lock from Chaster. Try it with a short lock and an empty box first."
 ---
+
+With Chaster, your Lockbox keeps the key for a lock from there. Time changes, breaks and the unlock on Chaster reach your Lockbox too.
 
 ## Before you start
 
-The person who will be locked (the wearer) needs:
-
-- A Chaster account and an R+D Dashboard account.
-- A Lockbox connected to **2.4 GHz Wi-Fi** and paired to your R+D account. New box? Follow the [Lockbox Quick Start](/lockbox) first.
-- An empty Lockbox for your first test.
-
-A Chaster keyholder needs only a Chaster account. See [Who does what](#who-does-what).
+- Your Lockbox is online and in your account. New box? [Set it up](/dashboard/first-setup#lockbox) first.
+- You have an account on [Chaster](https://chaster.app/).
+- The Lockbox is empty, because you start with a short test.
 
 <Callout type="warning" title="Keep independent emergency access">
 
-Before storing keys, read the [emergency unlock guide](/lockbox/using/emergency-unlock) and [emergency backplate guide](/lockbox/support/emergency-backplate). Confirm that the empty-box test locks and releases successfully.
+Before you lock keys away, read the [emergency unlock guide](/lockbox/using/emergency-unlock) and the [emergency backplate guide](/lockbox/support/emergency-backplate), and check that the empty box locks and opens.
 
 </Callout>
 
-## 1 Choose the R+D Lockbox in Chaster
+## 1 Connect your Chaster account
 
-Create or join a lock in [Chaster](https://chaster.app/). Under **Locking method → Smart lockbox**, choose **Research And Desire Lockbox**.
+1. In the dashboard, open **Settings** → **Chaster** and select **Connect Chaster**.
+2. Sign in to Chaster if it asks you to.
+3. Check what **Research And Desire** may do with your account, then select **Allow**.
+4. You are back in the dashboard. Check the name under **Your Chaster account**.
 
-<Callout type="info" title="A locking method, not an extension">
-
-**Research And Desire Lockbox** is a locking method. You will not find it in Chaster's list of extensions. Choose it in **Locking method** when you create or join the lock.
-
-</Callout>
-
-![Chaster locking methods with Research And Desire Lockbox under Smart lockbox](./img/01-choose-locking-method.png)
-
-Select **Link Account** in the setup panel to sign in to R+D.
-
-![R+D Lockbox setup panel showing Link Account and the pairing check](./img/02-link-account.png)
-
-## 2 Connect your Chaster account
-
-1. In Dashboard, open **Settings → Integrations** and select **Connect Chaster**.
-2. Sign in to Chaster if asked.
-3. Review the permissions for **Research And Desire**, then select **Allow**.
-4. Back in Dashboard, check **Connected** and the intended **Linked Account**.
-
-![R+D Integrations page showing Chaster as Not connected and the Connect Chaster button](./img/03-connect-chaster.png)
+![The page Chaster in the dashboard's settings: the Lockbox is set up, and the button Connect Chaster is next](./img/03-connect-chaster.webp)
 
 ![Chaster permission screen with the requested account access and Allow button](./img/04-authorize-account.png)
 
-## 3 Confirm account linking and pairing
+## 2 Choose the Lockbox on Chaster
 
-Return to Chaster. **Link your Account** and **Pair a Lockbox** should both be green. Select **Continue**.
+1. Create or join a lock on Chaster.
+2. As the **Locking method**, choose **Research And Desire Lockbox** under **Smart lockbox**. It isn't an extension, so Chaster's list of extensions doesn't have it.
 
-If pairing is incomplete, [pair the Lockbox](/lockbox/quick-start/pairing) to the same R+D account. If the checks have not updated, reload the **Locking method** panel.
+![Chaster locking methods with Research And Desire Lockbox under Smart lockbox](./img/01-choose-locking-method.png)
 
-## 4 Start the empty-box test
+Chaster now shows three steps. If the first one names your account, your Lockbox is ready. Select **Continue** below.
 
-On **Summary**, check the duration, timer visibility, and **Research And Desire Lockbox** locking method.
+![The three steps that Chaster shows: Connect your Lockbox, done, with the name of the account, then Start the lock on Chaster, then Accept it on your Lockbox](./img/02-connect-lockbox.webp)
 
-<Callout type="warning" title="Use a short test with a finite maximum">
+Does the first step have a button instead? Select it: it opens the dashboard, where you connect your account or set up your Lockbox. When you come back to Chaster, the step is done.
 
-Set a short duration and enable **Limit lock time** for the test. **No maximum lock time** can allow a misconfigured lock to run indefinitely. See [Chaster's explanation](https://docs.chaster.app/unlock-your-lock/#limit-lock-time).
+## 3 Start a short test
+
+On **Summary**, check the duration, whether the timer is visible, and that the locking method is **Research And Desire Lockbox**.
+
+<Callout type="warning" title="Use a short test with a limit">
+
+Set a short duration and turn on **Limit lock time**. Without a maximum, a lock that is set up wrong can go on forever. See [Chaster's explanation](https://docs.chaster.app/unlock-your-lock/#limit-lock-time).
 
 </Callout>
 
-1. Select **Start the lock**. The Lockbox shows **New Lock Session**. The lock waits on Chaster until you accept it.
-2. Leave the box empty for this test, close it, and press **Accept** on the Lockbox within 5 minutes. The timer starts. If you decline or let the time run out, the lock is cancelled on Chaster too, and you create a new one.
+1. Close the empty box and select **Start the lock** on Chaster.
+2. Your Lockbox shows **New Lock Session**. Choose **Accept**. Nothing is locked before that, and the time on Chaster stands still.
 3. Check that the box is really locked.
-
-**You’re all set!** and a running timer do not confirm physical locking. If the lock does not appear on the Lockbox, or you have paired more than one, see [why a lock is not on the Lockbox](/lockbox/chaster/faq#why-is-my-lock-from-chaster-not-on-my-lockbox).
-
-If the Lockbox is already holding a lock, the new Chaster lock waits. Nothing is unlocked. The new lock is offered on the box when the running one ends.
 
 ![Chaster Summary showing the R+D Lockbox and the maximum-time warning](./img/07-review-and-start.png)
 
-*This screenshot shows the no-maximum warning. Set a finite maximum for your test.*
+*This picture shows the warning for a lock without a maximum. Set a limit for your test.*
 
-## 5 Finish the test
+Without an answer, the box cancels the lock after 5 minutes, and you start a new one on Chaster. If your Lockbox doesn't ask you at all, see [why a lock isn't on your Lockbox](/lockbox/chaster/faq#why-is-my-lock-from-chaster-not-on-my-lockbox).
 
-1. When Chaster allows unlocking, unlock on Chaster, or use **Unlock** on the Dashboard or the Lockbox.
-2. Follow any device prompts.
-3. Check that the box opens, and that the lock has ended on Chaster and in Dashboard.
+## 4 Finish the test
 
-<Callout type="warning" title="Chaster decides when the lock ends">
+1. When the time is up, the box shows **Ready to unlock**. Choose **Unlock now**. You can also unlock on Chaster or in the dashboard.
+2. The box asks Chaster first, and opens only if Chaster allows it.
+3. Check that the box opens, and that the lock has ended on Chaster and in the dashboard.
 
-While a Chaster task or extension, a minimum duration, or a freeze still blocks unlocking, or Chaster's own timer is still running, the box stays locked. Dashboard and the Lockbox show **Waiting for Chaster** with the reason. The R+D timer reaching zero does not open the box on its own. See the [unlock FAQ](/lockbox/chaster/faq#why-will-the-lockbox-not-open-when-the-timer-reaches-zero).
+<Callout type="warning" title="The time is up, but the box stays closed?">
+
+Something on Chaster still holds the lock: it's frozen, a task isn't done, votes are missing, or its minimum time isn't over. Your Lockbox and the dashboard show the reason. See [Chaster's unlock guide](https://docs.chaster.app/unlock-your-lock/).
 
 </Callout>
 
-For a later session with keys, put them inside and close the box before you press **Accept** on the Lockbox.
+For a lock with your keys, put them inside and close the box before you choose **Accept**.
 
-## Who does what
+## While the lock runs
 
-| Person | Needs | Does |
-| --- | --- | --- |
-| Wearer | An R+D account connected to Chaster and a paired Lockbox | Accepts each new lock on the Lockbox. Returns the keys and relocks on the Lockbox after a temporary opening. |
-| Chaster keyholder | A Chaster account only | Runs the lock from Chaster: time changes, freezes, hiding or showing the timer, temporary openings, and unlocking all reach the Lockbox. |
-
-If a keyholder creates the lock for you, you still connect your own R+D account and pair your own Lockbox, then accept the lock on the box. See the [keyholder FAQ](/lockbox/chaster/faq#keyholders).
-
-## Optional session overview
-
-<Mermaid chart={`
-flowchart TD
-    A["Prepare the paired Lockbox"] --> B["Choose the R+D locking method in Chaster"]
-    B --> C["Connect and check both accounts"]
-    C --> D["Start the lock on Chaster"]
-    D --> E["Accept the lock on the Lockbox"]
-    E --> F["Check that the box is really locked"]
-    F --> G["Unlock once Chaster allows and confirm release"]
-`} />
-
-To view the linked session, open **My locks → Actions → Research And Desire Lockbox** in Chaster. Select **Open lockbox page** for Dashboard controls. The Chaster card shows status, can lag behind changes, and respects hidden-timer settings.
+- On Chaster, open **My locks** → **Actions** → **Research And Desire Lockbox** to see how your Lockbox is doing. **Open it on your dashboard** takes you to its page.
+- In the dashboard, the card of your Lockbox shows the lock like any other. See [Start a Lock](/lockbox/quick-start/start-a-lock).
+- Locks and changes from Chaster usually arrive by themselves. If one didn't, select **Pull from Chaster** on the page of your Lockbox, or under **Settings** → **Chaster**.
 
 ![An active Chaster session with the Research And Desire Lockbox action](./img/08-active-lock.png)
+
+## If somebody else holds the key
+
+A keyholder on Chaster needs no Lockbox and no account here. On Chaster, they can:
+
+- add time, or take time away
+- freeze the time, and let it go on again
+- hide how much time is left, or show it
+- open the Lockbox for a break, once the lock has Chaster's [Hygiene opening](https://docs.chaster.app/extensions/hygiene-opening/) extension
+- unlock
+
+The Lockbox follows. Only the person who wears the lock can accept it on the box, and put the key back after a break.
+
+Did your keyholder create the lock for you? You still connect your own account and your own Lockbox, and accept the lock on the box. See the [keyholder FAQ](/lockbox/chaster/faq#keyholders).
 
 ## Need help
 
 - [Voting with Chaster](/lockbox/chaster/voting): choose a voting link.
-- [Chaster FAQ](/lockbox/chaster/faq): unlocking, breaks, keyholders, moving locks, and Pull.
+- [Chaster FAQ](/lockbox/chaster/faq): unlocking, breaks, keyholders, moving a lock, and what to do when something doesn't match.
 - [Integration limitations](/lockbox/chaster/limitations): delays and differences between platforms.

@@ -1,26 +1,26 @@
 ---
 title: "Chaster Integration Limitations"
-description: "Understand account checks, Lockbox response delays, unlock and break rules, keyholder boundaries, and the differences between Chaster and Dashboard voting."
+description: "What to expect when your Lockbox follows a lock on Chaster: delays, timers that differ, and what each side can do."
 ---
 
-Use this checklist when Chaster, Dashboard, and the Lockbox disagree. For instructions, open [Setup](/lockbox/chaster/setup), [Voting](/lockbox/chaster/voting), or the [FAQ](/lockbox/chaster/faq).
+Use this list when Chaster, the dashboard and your Lockbox don't agree. For instructions, open [Setup](/lockbox/chaster/setup), [Voting](/lockbox/chaster/voting), or the [FAQ](/lockbox/chaster/faq).
 
 <Callout type="info" title="Check the device itself">
 
-A ready message or a timer does not prove that the box has locked or opened. Look at the Lockbox and its screen after you start or end a session.
+A ready message or a running timer doesn't prove that the box has locked or opened. Look at the screen of your Lockbox and check the box itself, after a lock starts and after it ends.
 
 </Callout>
 
 ## Before starting
 
-| Boundary | Next step |
+| What to expect | What to do |
 | --- | --- |
-| The setup page in Chaster checks your account and that a Lockbox is paired, not whether the box is online. | Check the [Wi-Fi symbol](/lockbox/using/symbols#wi-fi-icon) on the box before you start. Follow [Setup](/lockbox/chaster/setup). |
-| With more than one paired Lockbox, a new lock from Chaster is not offered on any of them. | Choose **Pull from Chaster**. [FAQ](/lockbox/chaster/faq#which-lockbox-is-used-if-i-own-more-than-one) |
-| Chaster has to share when the lock ends. With a hidden timer, it usually does not. | Show the timer, choose **Pull from Chaster**, and accept the lock. Then the timer can be hidden again. [FAQ](/lockbox/chaster/faq#why-is-my-lock-from-chaster-not-on-my-lockbox) |
-| Every new lock waits until the wearer accepts it on the Lockbox. The offer ends after 5 minutes. | Put the key in, close the box, and press **Accept** on its screen. [FAQ](/lockbox/chaster/faq#when-does-the-lockbox-lock) |
-| A new Chaster lock waits while the box holds another session. | End the running session; the waiting lock is then offered on the box. [FAQ](/lockbox/chaster/faq#what-happens-if-my-lockbox-is-already-running-a-lock) |
-| Unlocked Chaster locks may still use lock slots. | Review and archive completed locks you no longer need. [FAQ](/lockbox/chaster/faq#why-can-i-not-create-another-chaster-lock-after-unlocking) |
+| Chaster only knows that there is a Lockbox in your account, not whether it's online or closed. | Look at your Lockbox before you start. Follow [Setup](/lockbox/chaster/setup). |
+| Every new lock has to be accepted on the Lockbox. Without an answer, the box cancels it after 5 minutes. | Put the key inside, close the box and choose **Accept**. [FAQ](/lockbox/chaster/faq#when-does-the-lockbox-lock) |
+| Your Lockbox holds one lock at a time. | A new lock from Chaster waits until the other one has ended. [FAQ](/lockbox/chaster/faq#what-happens-if-my-lockbox-is-already-running-a-lock) |
+| A lock with a hidden timer can't go to your Lockbox. | Show the timer until you have accepted the lock. [FAQ](/lockbox/chaster/faq#why-is-my-lock-from-chaster-not-on-my-lockbox) |
+| With more than one Lockbox in your account, a lock from Chaster goes to none of them by itself. | Get it with **Pull from Chaster**. [FAQ](/lockbox/chaster/faq#which-lockbox-is-used-if-i-own-more-than-one) |
+| Locks that have ended still count on Chaster until you archive them. | Archive the ones you no longer need. [FAQ](/lockbox/chaster/faq#why-can-i-not-create-another-chaster-lock-after-unlocking) |
 
 ## Status and timers
 
@@ -30,51 +30,52 @@ flowchart TD
     B --> C{"What still differs?"}
     C -->|"Time"| D["Compare matching values and time zones"]
     C -->|"Release"| E["Check what Chaster is waiting for"]
-    C -->|"Session"| F["Review the Pull preview"]
+    C -->|"Lock"| F["Compare with Pull from Chaster"]
 `} />
 
-| Boundary | Next step |
+| What to expect | What to do |
 | --- | --- |
-| Device and page updates can be delayed. | Follow the prompts on the Lockbox, and check whether it's locked or open. |
-| Countdown, end time, maximum deadline, and time zones can differ. | Compare matching values. [Timer FAQ](/lockbox/chaster/faq#why-does-pull-say-already-in-sync-when-timers-differ) |
-| Chaster decides when the lock ends. The box stays locked and shows **Waiting for Chaster** while Chaster blocks unlocking. | Finish what Chaster is waiting for, such as tasks, votes, or a freeze. [Unlock FAQ](/lockbox/chaster/faq#why-will-the-lockbox-not-open-when-the-timer-reaches-zero) |
-| A box that cannot reach Chaster stays locked, even when the time is up. | Check its Wi-Fi, then try again. [Connection FAQ](/lockbox/chaster/faq#what-if-wi-fi-or-chaster-is-unavailable) |
-| Firmware older than 2.0.1 does not always ask Chaster first. The box can open on its own timer while the Chaster lock keeps running. | Update the box. If it opens early, finish the lock on Chaster when Chaster allows. |
+| A change can take a moment to arrive. | Wait, then reload the page and look at the box. |
+| The time left, the end and the latest possible end are different numbers, and time zones can differ. | Compare the same value on both sides. [Timer FAQ](/lockbox/chaster/faq#why-does-pull-say-already-in-sync-when-timers-differ) |
+| Chaster decides when the lock ends. While something there still holds it, the box stays locked, even with the timer at zero, and shows **WAITING for Chaster**. | Check on Chaster for a freeze, open tasks, missing votes and a minimum time. [Unlock FAQ](/lockbox/chaster/faq#why-will-the-lockbox-not-open-when-the-timer-reaches-zero) |
+| A Lockbox that can't reach Chaster stays locked, even when the time is up. | Check its Wi-Fi and try again. [Connection FAQ](/lockbox/chaster/faq#what-if-wi-fi-or-chaster-is-unavailable) |
+| A Lockbox with a version older than 2.0.1 doesn't always ask Chaster first. It can open on its own timer while the lock on Chaster goes on. | Update your Lockbox. If it opened early, end the lock on Chaster as soon as Chaster allows it. |
 
-<Callout type="warning" title="Check both deadlines after an error">
+<Callout type="info" title="Chaster has to agree to a new time">
 
-A vote or time change can remain in Dashboard even if Chaster rejects it. Check both deadlines before retrying.
+If Chaster says no to a vote or a change of time in the dashboard, or doesn't answer, the time stays the same on both sides, and you see an error.
 
 </Callout>
 
 ## Controls
 
-| Boundary | Next step |
+| What to expect | What to do |
 | --- | --- |
-| Chaster's Lockbox card shows status; timer visibility rules still apply. | Select **Open lockbox page** for controls. |
-| Chaster's **Hygiene opening** rules decide every break: keyholder-only, openings left, cooldown, and verification picture. | Follow the [opening FAQ](/lockbox/chaster/faq#how-do-i-take-a-temporary-opening-or-hygiene-break). |
-| Chaster decides the settings for breaks and Emergency Unlock. | Change them on Chaster. They change in Dashboard and on your Lockbox too. |
-| If Chaster refuses a break, the box stays locked and says why. Firmware older than 2.0.1 can open first and then ask you to end the break. | Update the box. [Refusal FAQ](/lockbox/chaster/faq#what-happens-if-chaster-refuses-my-break) |
-| After a temporary opening, the box is relocked on the Lockbox itself. It cannot be relocked from Chaster. | Return the keys, close the box, and press **End Break**. |
-| Acceptance or break return does not clear every freeze. | Check Chaster's freeze status. |
-| Pull has permission limits and can replace or end a session. It cannot fix every mismatch. | Review the preview and [Pull FAQ](/lockbox/chaster/faq#sync-and-pull) before applying. |
-| A lock started on Chaster cannot gain an R+D keyholder. | Start the lock from Dashboard to use an R+D keyholder. [Keyholder FAQ](/lockbox/chaster/faq#keyholders) |
-| Disconnect is blocked during active sessions and does not unlock the box. | Finish the session first. [Disconnect FAQ](/lockbox/chaster/faq#can-i-disconnect-chaster-during-a-session) |
-| Unpairing is blocked while the box holds an active session. | End or abandon the session first. [Unpair FAQ](/lockbox/chaster/faq#can-i-unpair-my-lockbox-during-a-lock) |
+| The Lockbox page inside Chaster shows how your Lockbox is doing, but has no controls. | Select **Open it on your dashboard**. |
+| Chaster decides about every break, wherever you start it, and makes you wait before the first one. | Follow the [break FAQ](/lockbox/chaster/faq#how-do-i-take-a-temporary-opening-or-hygiene-break). |
+| Chaster decides the rules for breaks and Emergency Unlock. | Change them on Chaster. They change in the dashboard and on your Lockbox too. |
+| If Chaster doesn't allow a break, the box stays locked and says why. With a version older than 2.0.1, it can open first and then ask you to end the break. | Update your Lockbox. [Refusal FAQ](/lockbox/chaster/faq#what-happens-if-chaster-refuses-my-break) |
+| After a break, the box can only be locked again on the box itself, not from Chaster. | Put the key inside, close the box and choose **End Break**. |
+| When a break ends on Chaster, the box waits until the key is back. | Put the key inside, close the box and choose **Accept**. |
+| A freeze from your keyholder stays when you accept a lock or come back from a break. | Check on Chaster whether the lock is frozen. |
+| **Pull from Chaster** can replace or end the lock on your Lockbox, and can't fix every difference. | Read what is different before you confirm. [Pull FAQ](/lockbox/chaster/faq#sync-and-pull) |
+| A partner here can't hold the key of a lock that was started on Chaster. | Let them start the lock in the dashboard. [Keyholder FAQ](/lockbox/chaster/faq#can-a-lock-started-on-chaster-get-an-rd-keyholder) |
+| You can't disconnect Chaster while its lock is on your Lockbox. | End the lock first. [Disconnect FAQ](/lockbox/chaster/faq#can-i-disconnect-chaster-during-a-session) |
+| You can't unpair a Lockbox while a lock is on it. | End the lock first. [Unpair FAQ](/lockbox/chaster/faq#can-i-unpair-my-lockbox-during-a-lock) |
 
 ## Voting
 
-- New Chaster sessions start with Dashboard voting **off**; existing settings are unchanged.
-- Pull does not copy voting settings. While a lock is running, only its R+D keyholder can turn Dashboard voting on. On a test lock, you can do it yourself.
-- Settings and counts remain separate. Dashboard votes do not meet Chaster's required Share links visits.
-- Votes work on the website, not in the phone app. Chaster may refuse a time change.
+- A lock from Chaster starts with voting in the dashboard **off**, and Pull doesn't copy the setting.
+- Only somebody who may change the [rules of the lock](/lockbox/chaster/voting#enable-dashboard-voting) can turn it on.
+- Each side keeps its own settings and votes. Votes in the dashboard don't count for the visits that Chaster's Share links require.
+- Chaster can say no to the time of a vote. The vote is used up all the same.
 
-Use [Voting with Chaster](/lockbox/chaster/voting) to choose and configure your link.
+Use [Voting with Chaster](/lockbox/chaster/voting) to choose your link and set it up.
 
 ## Connection loss and emergency access
 
-An outage does not release your keys: a box that cannot reach Chaster stays locked. Keep independent emergency access available.
+Without a connection, your Lockbox can't ask Chaster and stays locked, even when the time is up. Keep independent emergency access available.
 
-The emergency unlock setting is copied when the lock starts. A later change on Chaster can take a few hours to reach the Lockbox; **Pull from Chaster** applies it at once. See the [emergency unlock FAQ](/lockbox/chaster/faq#can-i-turn-off-software-emergency-unlock-for-a-chaster-lock).
+Whether a lock allows Emergency Unlock is decided when it starts. If that is changed on Chaster later, it can take a few hours to reach your Lockbox. **Pull from Chaster** gets it at once. See the [emergency unlock FAQ](/lockbox/chaster/faq#can-i-turn-off-software-emergency-unlock-for-a-chaster-lock).
 
-Read the [emergency unlock guide](/lockbox/using/emergency-unlock) and [emergency backplate guide](/lockbox/support/emergency-backplate) before using keys. After emergency access, check both platforms: software cleanup can fail, and a hardware opening is not reported automatically. After a software emergency unlock, the box takes no new lock for 24 hours; choose **Pull from Chaster** afterwards for a Chaster lock created in that time. See the [recovery FAQ](/lockbox/chaster/faq#connection-loss-and-emergency-access).
+Read the [emergency unlock guide](/lockbox/using/emergency-unlock) and [emergency backplate guide](/lockbox/support/emergency-backplate) before you lock keys away. After an emergency, check both sides: a message can get lost, and opening the box with the backplate isn't reported at all. After Emergency Unlock, your Lockbox takes no new lock for 24 hours, and offers you a lock from Chaster afterwards. See the [recovery FAQ](/lockbox/chaster/faq#connection-loss-and-emergency-access).

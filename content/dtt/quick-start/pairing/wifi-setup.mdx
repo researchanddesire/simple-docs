@@ -1,7 +1,80 @@
 ---
-title: "Connect Your Deepthroat Trainer to Wi-Fi"
-description: "Connect your Deepthroat Trainer to Wi-Fi from your phone so it can upload results and download your training settings."
+title: "Connect Your Trainer to Wi-Fi"
+description: "Put your Deepthroat Trainer on your home Wi-Fi with a phone or a computer, and what to do if it doesn't join."
 ---
+
+The Trainer needs Wi-Fi to load your trainings, to send your results and to get updates. You type your Wi-Fi password once, on a page that the Trainer opens on your phone or computer.
+
+<Callout type="warning" title={"2.4 GHz only"}>
+
+The Trainer can't use 5 GHz networks, or networks with a sign-in page such as in hotels. Many routers offer 2.4 GHz and 5 GHz at the same time. If yours has two names, pick the one without "5G". If both have the same name, use that name: the Trainer picks 2.4 GHz by itself.
+
+</Callout>
+
+## Connect it
+
+### Step 1: Open the Wi-Fi setup
+
+Turn the Trainer on. While the screen shows **Trainer ID**, hold the button until a QR code appears. Too late? Turn the Trainer [off and on again](/dtt/specs/charging#power-controls).
+
+### Step 2: Join the network Trainer Setup
+
+Scan the QR code on the screen with your phone's camera.
+
+No camera? Pick **Trainer Setup** in the Wi-Fi settings of your phone or computer. Then type the password that the Trainer shows next to the QR code, without the space in the middle. It's a new password every time.
+
+Your phone may warn that this network has no internet. That's normal, because it only connects you to the Trainer. Stay connected until you are done.
+
+### Step 3: Choose your home network
+
+A page opens by itself. If it doesn't, open `http://192.168.4.1` in your browser.
+
+1. Tap **Configure WiFi**.
+2. Pick your home network and enter its password.
+3. Tap **Save**.
+
+The page then says **Saving Credentials**, but not how it went, so look at the Trainer. It joins your network and closes its own. When its screen says **Setup closed**, press the button to restart it. If it finds an update, it installs that first.
+
+Is the QR code still there after a minute? Then it couldn't join your network. Connect to **Trainer Setup** again (the page calls it "AP"), and check the network and the password.
+
+### Step 4: Connect it to your account
+
+If the Trainer isn't connected to your account yet, it now shows its Trainer ID next to a QR code. Go on with [Pair your Trainer](/dtt/quick-start/pairing/pairing-guide).
+
+## Change the network
+
+Do the same steps again. The Trainer then uses the new network.
+
+## If something goes wrong
+
+<Callout type="info" title={"The setup page doesn't open"}>
+
+- Stay connected when your phone warns that there is no internet.
+- Turn off mobile data, and any VPN, Private Relay or private DNS, until you are done.
+- Open `http://192.168.4.1` in your browser.
+- Try another phone, a tablet or a laptop.
+
+</Callout>
+
+<Callout type="info" title={"It doesn't join my network"}>
+
+- Check the password. Capital letters and special characters count.
+- Is your network missing from the list? The Trainer only sees 2.4 GHz networks. Check in the settings of your router that 2.4 GHz is turned on.
+- If your router uses one name for 2.4 GHz and 5 GHz, turn on a separate 2.4 GHz network, or use its guest network.
+- If your router only allows WPA3, switch it to WPA2/WPA3.
+- Move the Trainer closer to the router, and do the steps again.
+
+</Callout>
+
+<Callout type="info" title={"The screen says Setup closed"}>
+
+The Trainer shows this when it has joined your network, and also when nobody saved a network within about five minutes. Press the button to restart it. If it then says that you're offline, turn it [off and on again](/dtt/specs/charging#power-controls) and start with step 1.
+
+</Callout>
+
+## Video
+
+This video shows the same steps. The screens of the latest software look a little different.
 
 <iframe
   className="aspect-video w-full"
@@ -29,120 +102,3 @@ description: "Connect your Deepthroat Trainer to Wi-Fi from your phone so it can
 1:07 There it is. to the internet, and will download settings. Perfect. You're all done.
 
 </Callout>
-
-The screens of the latest software look a little different from the ones in the video.
-
-## Getting your trainer online
-
-Your Deepthroat Trainer needs a Wi-Fi connection to upload your training results and download new settings. This guide walks you through the setup process.
-
-<Callout type="warning" title={"Warning"}>
-
-Your trainer only supports **2.4 GHz Wi-Fi networks**. If your router has a separate name for 5 GHz, for example with "5G" in it, use the other one. If both have the same name, use that name: the trainer picks 2.4 GHz by itself.
-
-</Callout>
-
-### Step 1: Power on and enter Wi-Fi setup
-
-  Turn on your Deepthroat Trainer. While the screen shows **Trainer ID**, **hold the button** until a QR code appears. Too late? Turn the Trainer [off and on again](/dtt/specs/charging#power-controls).
-  
-<Callout type="info" title={"Note"}>
-
-Wi-Fi is the only thing you set up on the Trainer itself. You choose your templates in the dashboard.
-
-</Callout>
-
-### Step 2: Connect to the trainer's setup network
-
-  Your trainer creates a temporary Wi-Fi hotspot called **Trainer Setup**. Scan the QR code on its screen with your phone's camera to connect to this network.
-
-  No camera? Pick **Trainer Setup** in the Wi-Fi settings of your phone or computer, and type the password that the Trainer shows next to the QR code, without the space in the middle. It's a new password every time.
-
-<Callout type="warning" title={"Warning"}>
-
-Your phone will warn you there's "no internet" on this network—this is expected. When prompted, tap **Stay connected** or **Connect anyway**. Do not disconnect when you see this warning.
-
-</Callout>
-
-<Callout type="info" title={"Note"}>
-
-This is a local network created by your trainer—it won't provide internet access. You're connecting directly to the trainer to configure it.
-
-</Callout>
-
-### Step 3: Open the setup portal
-
-  After connecting, a captive portal page should open automatically. If it doesn't appear within a few seconds, open any web browser and go to:
-  
-  ```
-  http://192.168.4.1
-  ```
-
-<Callout type="idea" title={"Tip"}>
-
-This works similarly to Wi-Fi login pages at coffee shops or hotels. If you have mobile data enabled, try disabling it temporarily—some phones prioritize mobile data and won't load the portal.
-
-</Callout>
-
-### Step 4: Configure your Wi-Fi network
-
-  Tap **Configure Wi-Fi** to see a list of available networks. Select your home Wi-Fi network from the list.
-
-  The list only shows 2.4 GHz networks, because the trainer can't see any others. Is yours missing? Move the trainer closer to the router, and check in the router's settings that 2.4 GHz is turned on.
-
-### Step 5: Enter your Wi-Fi password
-
-  Enter your network password when prompted. Double-check for typos—incorrect passwords are the most common cause of connection issues.
-
-### Step 6: Save and connect
-
-  Tap **Save** to store your credentials. The page then says **Saving Credentials**, but not how it went, so look at your trainer. It connects to your network and closes its own. When its screen says **Setup closed**, press the button to restart it.
-
-  Is the QR code still there after a minute? Then it couldn't connect. Connect to **Trainer Setup** again (the page calls it "AP"), and check the network and the password. Capital letters count.
-
-### Step 7: Verify the connection
-
-  Once your trainer restarts, it will connect to the internet and download any available settings or updates. If you haven't paired it yet, it then shows its Trainer ID next to a QR code. Go on with [Pair your Deepthroat Trainer](/dtt/quick-start/pairing/pairing-guide).
-
-<Callout type="success" title={"Success"}>
-
-Your Deepthroat Trainer is now online and ready to sync your training data.
-
-</Callout>
-
-<Callout type="info" title={"Troubleshooting: Can't see the setup portal"}>
-
-If the captive portal doesn't appear automatically after connecting to the Trainer Setup network:
-
-1. **Ignore the "no internet" warning** — Your phone may show warnings like "Connected without internet" or "This network has no internet access." This is expected. Tap **Stay connected** or **Connect anyway**.
-
-2. **Open the portal manually** — Open any web browser and go to `http://192.168.4.1`
-
-3. **Disable mobile data** — If the portal still won't load, turn off mobile data (cellular) on your phone. Some phones prioritize mobile data and won't route traffic through the Trainer Setup network.
-
-4. **Try a different device** — If your phone still won't show the portal, try using a laptop or tablet instead.
-
-<Callout type="warning" title={"Warning"}>
-
-Do not disconnect from the Trainer Setup network when your phone warns about no internet. This warning is normal—the trainer's network is only for configuration, not internet access.
-
-</Callout>
-
-
-</Callout>
-
-<Callout type="info" title={"Troubleshooting: Connection fails after entering password"}>
-
-- If your router uses one name for 2.4 GHz and 5 GHz, create a separate 2.4 GHz network, or use its guest network
-- Double-check your password for typos
-- Move the trainer closer to your router
-- Turn the trainer [off and on again](/dtt/specs/charging#power-controls), and start again with step 1
-
-</Callout>
-
-<Callout type="info" title={"Troubleshooting: The screen says \"Setup closed\""}>
-
-The Trainer shows this when it has joined your network, and also when nobody finished the setup within about five minutes. Press the button to restart it. If it then says that you're offline, turn it [off and on again](/dtt/specs/charging#power-controls) and start again with step 1.
-
-</Callout>
-
